@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>学完就忘？一考就懵？一招搞定！</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 学完就忘？一考就懵？一招搞定！
+
+> 学渣守护者 · 2025-10-21
+
+## 开场
+
+今天聊点大家感兴趣的——**上课一听就懂，做题一做就废**；平时做题还行，一考试就傻眼。这是不是你们的现状？是不是会经常有这个困扰？
+
+那么今天就来讲讲检验是不是真正学会了的最好的策略——**费曼学习法**。你到底有没有学懂？
+
+## 一、我的同桌故事
+
+先讲一个我自己的故事。
+
+我的学生时代，不光是我喜欢和倒一做同桌，倒一也非常喜欢跟我做同桌。为什么？因为只要和我做了同桌的倒一，他下一次一定不会是倒一。
+
+为什么呢？因为我这个人非常喜欢说话。说话嘛，我就给他们讲题。每一个家伙我不管你学不学、听不听、作业写不写，我都给他讲，并且都能讲得让他们听得懂。所以自然他们下一次就不会再考倒一了嘛。**这是我学生时代个人成就感的一个来源。**
+
+那么在不知不觉之中，其实那个时候我用的就是这一套方法，只不过我自己完全不知道而已。
+
+## 二、什么是费曼学习法？
+
+那么正式地展开讲一讲什么是费曼学习法。我总结了一句话，写这儿了，这是我今天上午出门得到的思路，我正好碰到了这么一件事情，叫什么呢——
+
+> 教一个急着拉屎的小孩儿找厕所。
+
+就这么一个非常抽象的事情。那么这么一件事情，它包含了什么元素？
+
+- 是不是首先有**找厕所**这么一个事情？这个事情是不是可以概括为**知识点**？
+- 那么**一个小孩**是不是个**菜鸟**？理解能力吸收能力都非常差。
+- 你教给他怎么办？是不是要**说人话**？你给他讲专业术语、东西南北多少米，行不行？不行吧。是不是要讲人话？
+- 讲了一遍他还没听懂怎么办？**反馈总结。** 然后呢，是不是把这个人话再说一遍？听懂了吗？还没听懂再总结，听懂了。
+
+那么这就是一套非常好的人话。
+
+从第一期视频到现在，你们会发现我在视频里面基本没有出现过任何的专业术语或者名词。虽然很多思想都是来自于很多专业的学术的理论，但是是不是从来没有出现过教育学或者心理学、脑科学这些东西里面的任何一个名词？为啥呀？**因为我一直试图在讲人话。** 这也是你们说愿意听我讲话的一个原因。
+
+所以这一套东西就叫**费曼学习法**。包括我刚才在给你们讲什么是费曼学习法的时候，是不是用的也是费曼学习法？所以这就是完整的一套流程。
+
+非常简单，总结成一句话：
+
+> 把我们吸收的知识，用简单的语言转化出来，教给别人。
+
+## 三、突击队与"3-(-3)=0"
+
+这个曾经我带的前几批学生里面，有一批非常优秀的**突击队**，我带他们上课的感觉非常爽。我只需要给他们提炼出重点，在他们的思路上略微点拨，他们的成绩就突飞猛进。
+
+在那段时间里，我一度认为自己非常厉害，属于**药到病除的名医**。但是后来什么让我认清了现实？我遇到了一个初中的学生，我问他："3 减负 3 等于几？"没有不知道的吧，是不是 6？他跟我讲："老师，3 减负 3 等于 0。"我说："那好，3 减 3 等于几？"说："老师也等于 0。"
+
+就是这么一个水平的家伙——3 减负 3 等于 0，3 减 3 也是 0。
+
+在教他的过程中，我深刻地认识到了自己的不足，认识到了**我说人话的能力还远远不够**。那说人话的能力不够，它背后对应的是个什么问题？是不是我们对这个知识点的理解不够深刻？或者是我们还没有办法和这个菜鸟同频？
+
+## 四、费曼学习法考验的四种能力
+
+所以这就是这个费曼学习法强调的一个重点。它考验的是我们什么？
+
+### 1. 抓重点的能力
+
+你对这个知识点理解的透不透彻，决定了你在表达的过程中你的逻辑清不清晰。
+
+### 2. 找菜鸟（同频）的能力
+
+一定要找一个菜鸟，你才能清晰地认识到你的水平。就像我刚才举的例子嘛——我以前带突击队，因为孩子们厉害，所以我觉得我自己很牛；实际上呢，等真正菜鸟来了，发现原来我也不过如此。
+
+这就是为什么我经常说我的业务能力很差的一个原因——是因为你没有碰上真正外行小白，你没有办法检验你自己真实的水平。所以一定要去找一个菜鸟，他要**足够的菜**，才能反映出你**转化或者是翻译的能力**。
+
+### 3. 表达能力（说人话）
+
+第三个就是费曼学习法最重要的地方——**说人话**。说人话考验的是什么？是不是我们的表达能力？
+
+这里我建议多使用什么样的方法？**比喻、拟人等等的修辞方法**，就像我们写语文的好的文章一样。一定要多使用这个修辞方法，要让他听得懂、理解得了，而不是在这里炫技能。一定要**站在他的角度上，按照他的理解能力去给他讲述他能够想象得出来的这么一个画面**。
+
+这就是为什么很多老师和很多家长在给一些孩子们讲题的时候，他们能够那么痛苦——"说了这么多遍了，我都已经讲成这个样了，你还听不懂"。有没有可能是**我们说的这个人话不够人**？所以这里考验的是我们的表达能力。
+
+### 4. 反思复盘总结的能力
+
+那我们说的人话不够人怎么办？是不是要总结一下？想想怎么样说才能更像人话？那这个总结的过程，我们是不是需要再回头去查资料、看视频或者去搜索一下？那么这个就是我们的**反思能力**。
+
+你们都说自己上课听得懂，到底听没听懂？你把你全班倒一倒二的家伙拉过来，你给他讲。你要是能给他讲懂了，你一定听得懂。他经常会问你一些稀奇古怪的问题。为什么？因为他基础太差了。那你能不能就他这些问题，再把你自己的这些基础问题拿起来重新咀嚼一下，想想你自己懂不懂呢？这是不是一个很好的反思的过程？
+
+**如果在给别人讲述的过程中碰到了卡点，只能说明我们自己理解的不够透彻。** 那么这个地方就考验了我们的反思、复盘、总结的能力。
+
+所以为什么说费曼学习法厉害呢？一件非常简单的事情，是不是考察了很多种能力？并且最主要的是，**它是一种能够让你清醒地认识到自己对学习知识的掌握程度的这么一个工具**。
+
+## 五、灵魂之问：我是怎么来的？
+
+那么我就想起来在我非常小的时候，我曾经问过我妈妈一个灵魂之问。什么问题？我说："**我是怎么来的？**"
+
+是不是每个人都问过？这个对父母而言是一个**终极拷问**。我们是怎么来的，你不能跟他讲是从臭水沟里捞上来的吧，垃圾桶里捡来的，还是仙鹤叼来的？还是说你把初中课本那一套东西给他搬出来——在一个几岁的小孩面前？这个时候就非常考验我们这方面的能力了。
+
+当时我的老妈怎么跟我讲的？
+
+> 等到男人和女人长到了一定的年龄，他们的身体都会孕育出一个小精灵。到了一定的年龄，两个小精灵互相一结合，就孕育出了一个小生命。这个小生命在妈妈的肚子里长大了，这就是你。
+
+是不是非常标准的一套回答？比说从臭水沟里捡来对这个孩子要更合适一些吧。所以这个就是费曼学习法的一个非常好的应用的案例。是不是首先要抓住重点？面对的是不是我这么一个**菜鸟**？讲的是不是我能听得懂的**人话**——小精灵嘛。那我相信我的老妈后面肯定也会再去总结反思一下以后怎么再说更合适。
+
+## 六、使用注意：可牺牲专业程度
+
+然后我还要提醒一点，就是在使用费曼学习法的过程中我们一定要注意一个事情——什么事情呢？**为了让他听得懂，有时候可以牺牲一部分知识点的专业程度。**
+
+这个要理解。我们有时候没有必要为了把知识点讲得那么专业那么精确，而使我们的讲述过程变得枯燥乏味。这个是给我们老师和家长们讲的，没有必要追求那么学术化那么完美，**我们的目的是让他听得懂**。
+
+那至于能够让他听得懂这么一件简单的事情，**非常考验我们个人功力的积累**。要不然双马业务能力好的老师有很多，但是能把学生教懂的并不多。
+
+## 结语
+
+那么今天就给大家简单地讲了一下费曼学习法以及它的应用。现在都听完了，也觉得自己完全理解了，是吧？特别是孩子们是不是已经觉得自己非常厉害了？好，那我现在问你们最后一个问题，问完就下课——**为什么听得懂但是不会做题？现在换你们讲费曼学习法。**
+
+我知道你们现在心里都有各种各样的想法、假设和构思，准备把它讲得生动形象又有趣。我就问一个问题：**费曼是谁？**
+
+知道自己差在哪了吧？好好思考、好好吸收一下。好了，我们下课。
+
+> 传说一键三连为猫神续杯，成绩就会像这杯水一样水涨船高。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

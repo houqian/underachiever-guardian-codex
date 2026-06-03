@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>如何面对我们惨不忍睹的成绩单？</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 如何面对我们惨不忍睹的成绩单？
+
+> 学渣守护者 · 2025-10-14
+
+## 开场
+
+今天是学习方法这一系列正课的最后一期——考完试之后，我们面对试卷应该是一个什么样的态度。还是老规矩，先讲一个我自己的故事。
+
+熟悉我的都知道，在初二那年，我曾经连续考过八次我们班的第一名。就是这样一个看起来非常风光、充满着人生得意时刻的一段岁月，其实是我个人最不快乐的一段日子。为什么这么讲呢？因为在那个时候，我每天都在惶恐、心惊胆战中度过，生怕哪一天就被人赶超了，被人撵下了全班第一的宝座。所以那个时候我对于考试、对于试卷的焦虑达到了一个人生的巅峰。
+
+那么回到这个题目：**真正让我们感到焦虑的是考试，还是名次、是排位？让我们感到不开心的到底是什么东西？** 我们对待这个试卷和考试，应该抱着一个什么样的态度？以及如何调整好我们自己的心态？
+
+如果说哪一天我们听说这场考试不排名，我们是不是这个心情就会比较愉悦？那如果又听说这场考试连分数都不打，甚至是同桌互相阅卷或者是自己阅卷，我们是不是如释重负，非常的开心？觉得考试就像娱乐一样。
+
+## 一、考试真正的意义
+
+那么到底什么才是考试真正的意义？考试真正的目的是什么？
+
+其实考试有两个作用：**查缺补漏**已经被说烂了，先放在后面。那么我认为最重要的是什么？是它可以**锻炼你的心态**。
+
+当然我相信，这个东西它不是我们这个教育去设置考试它原本的意义，它原本的意义一定是让你们去查缺补漏的。但是在当前这个环境下，考试像喝水一样频繁，排名已经成为了一种风气。没办法嘛，因为中考就是这样的，他就是按位次来的。那我觉得平时的考试他又多了一重意义，就是**磨练我们的心态**，甚至于它的重要性可以和查缺补漏划上等号了。
+
+## 二、休息还是逃避？
+
+很多同学考完试之后，把试卷一扔就放飞自我了。为啥呀？觉得想好好的放松一下嘛，这个无可厚非，这是人之常情。但是很重要的一点是什么——**你要分清楚休息和逃避的区别。**
+
+休息个一到两天是没有问题的。但是如果一两天之后出了成绩了，老师们开始讲试卷了，你还是不想去面对你的成绩和试卷，这样合适吗？
+
+是不是很多同学都会有这样的一个心理：我不愿意看试卷，我也不想知道自己哪个题错了，因为知道这个分数、知道这个排名已经够让我痛苦了，所以我更不愿意再去看到这些题目，重新揭起我过去的伤疤。是这样吗？
+
+这个只是来源于我们对焦虑、对压力的逃避，反倒让我们忽视了一场考试真正的目的。
+
+## 三、攀比心在作怪
+
+那么这个心态出现的问题还来自于什么？来自于**攀比**。
+
+这里不是说攀比不好，这是人之共性，每个人都会有和别人比较的心理。我们考得好就会沾沾自喜，享受他人仰望我们的那种荣耀感；而我们考砸了呢，就恨不得找一个无声的角落藏起来。这其中是不是攀比心在作怪？
+
+所以这就告诉我们：**首先要意识到人有这样的通性，其次才能把它克服掉**，而不是被这种情绪裹挟着，让我们始终在里面走不出来。
+
+## 四、特别强调：期末考试
+
+那么对于考试真正的作用，特别是我强调的期末考试里面，是不是很容易把它忽视掉？有多少同学是在期末考试之后把试卷一扔，直接去享受自己的美好假期的？特别又是一个非常美好的长长的大暑假。是不是这样？
+
+那么我们就失去了期末考试带给我们的所有的好处。什么好处？期末考试它是一个以学期为周期的大考，它能够把你这半年来所有的问题都暴露出来。一般来说期末考试出的题都比较正（个别地区除外），大部分期末考试的题都做得非常正。
+
+那么如果我们自己不去把自己的错误搞明白，学校老师也没有时间讲，**这一年的问题就像一颗地雷一样被埋下了**。
+
+我经常在讲理科的时候讲，我说理科是什么？是**过去的推导未来的**。那么新的学期一开始，你就抱着这几颗地雷进入了新一轮的学习，就导致了后面这几颗雷早晚有响的时候，雷响自然就跟不上了。这就是痛苦的来源。
+
+所以这里我特别强调：**一定要重视这个期末考试的试卷。** 期末考试是非常重要的，因为学校他不会讲，那么你们自己就一定要把它搞明白。
+
+## 五、面对失败的心态
+
+再回到我们说的这个心态上。对于大部分成绩比较差的同学来说，特别是那些想要逆袭、已经做出了一些努力但是在考试里面依然没有得到结果的同学，我们首先要意识到一件事情。
+
+有句老话说得好：**努力不一定会成功，但是不努力一定会失败。** 是不是一句老生常谈？这句话其实形容得不够贴切，这句话说得不够狠。我想说：
+
+> 人生的底色是失败，但是你面对失败，不同的态度把我们分成了不同的人。
+
+所以**逆袭这里面，打败仗是家常便饭**。你不能说人家两三年一直遥遥领先，你努了半年的力就把人家反超了——合理吗？是不是不合理？因为你努力的过程中，别人也在努力。
+
+那么这个时候你是不是一个急功近利的人？你能不能坦然面对在努力过程中随之而来的失败的这种打击？你能不能记得住你是不是一个**越战越勇的人**？这一点非常重要。
+
+所以不要因为某一次考试我努力了没有拿到结果，我们就说努力没有用。有可能还没有到那个点上，需要给自己一些时间。
+
+而且在这个过程里，我还是说了——**学习是自己的事情，你不要去和任何人做对比。** 因为你不知道别人背后付出的努力的过程，你只能看到别人的成绩。那么不管这个成绩是运气也好、智商也罢，或者是他真的努力过了，跟我们有什么关系吗？没有关系的。
+
+所以**意识到攀比是人性，那么就要去克服它**，并且不要让自己的这种情绪左右了我们做事情的动力。
+
+## 六、成绩好的同学也要注意
+
+那么对于一些成绩好的同学们来说呢，偶尔的一次失利可能对他们的打击是致命的。很多孩子就是因为在某一次考试里面，某种原因突然一个大的下滑就自暴自弃了。
+
+那么我想说的是什么？**失败抛掉情绪，只用理性。** 用我们玩理科的逻辑去推演——应该怎么样？是不是应该去分析一下原因？这才是我们要做的事情。
+
+看看是出在了基本功上，还是我们临考的心态上，还是一些其他的原因。但这里我更倾向于什么呢——我们认清了所有的原因，但是要**刻意忽略掉客观原因**。
+
+什么叫客观原因？就是别人的问题。什么家长啊、辅导班啊、学校老师啊、同桌啊，忽略掉这些问题，**多从自己身上找原因**，这是一个强者应该有的心态。不都讲了吗——
+
+> 弱者怨天尤人，强者反观自己。
+
+你只有去找到自己的问题，并且做出一些改变之后，才有可能对你形成一些帮助。其他的我们掌握不了。这个心态要有，要学会把问题分析出来，并且正确地看待他们。
+
+这里**正确看待很重要**——分析问题不是让你们去抱怨的。这是不是考试之后应该有的一个过程？
+
+## 七、回到查缺补漏
+
+那么最后回到老话题——**查缺补漏**。就像我讲作业那篇一样，我们抓的是什么？是**错题**，更是**错题背后对应的知识点**。在最快的速度内把这些知识点搞定解决好，不要让它成为我们后面学习之旅上的绊脚石或者是大地雷。
+
+那么这个才是一整套我们去应对考试的合理的心态和策略。
+
+## 结语
+
+最后还是我说的那句话：**不要因为一次两次小的失败就轻易地放弃。**
+
+> 人生不如意，十有八九。失败是人生的底色，但是面对失败，不同的态度把我们区分成了不同的人。
+
+那么下面几期呢，我会针对性地出一些当年我自己的一些心法，更侧重于心态上的一些学习方法，而不是一些实战里面的。因为就像学习方法对于学习的重要性一样，**我们的心态在我们这个努力过程里面是起到一个主导性作用的**。就像我说的，**很多人不是被别人打败的，是被我们自己先搞垮的**。
+
+那么接下来我就会针对磨练我们心态的一些技法做几期新的视频。学习方法的实战到这里就结束了。
+
+咱们下课。传说一键三连为猫神续杯，成绩就会像这杯水一样水涨船高。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

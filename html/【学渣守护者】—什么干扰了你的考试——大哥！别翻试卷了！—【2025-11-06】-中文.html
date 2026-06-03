@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>什么干扰了你的考试——大哥！别翻试卷了！</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 什么干扰了你的考试——大哥！别翻试卷了！
+
+> 学渣守护者 · 2025-11-06
+
+## 开场：唯一一次破防
+
+给你们讲一讲我学生时代唯一一次在考场上破防。
+
+我是一个心态蛮好的人，一般不破防。语文老师盯着我骂了一节课，我没有破防；我的初恋指着我鼻子说"看到我恶心"，唯一一次让我记忆犹新——那是一次期末考试，我的后面坐着一个家伙，他一直在干一个什么事情。听一下：（翻试卷的声音）就这么一件事情让我破防了。
+
+为什么我们在考试的过程中，别人的节奏会对我们影响这么大？从那一次开始，我就开始思考这个问题。
+
+是不是我们在考试的过程中，或多或少都会有类似这样的一种经历？不管是你的前桌、后桌、左边、右边，只要有一个做得比你快的，你是不是就会着急？是不是就会感觉时间不够用？然后自己阵脚大乱。这种现象非常普遍。
+
+那么这种现象是什么原因造成的？以及我们应该如何去解决它？这就是今天我们要讨论的问题——**什么干扰了你的考试**。我给它起了个名字叫**"别翻了大哥"**，这是来自于我当时非常真实的心路历程。那是唯一一次在我学生阶段恨得我牙痒痒——他一直在翻，夸夸地翻，导致那场考试我不出意外地考得非常的差。
+
+那么如果有一天在中考高考的考场上，我们就是点子背碰上了这么一个玩意儿，怎么办？对吧。这个是需要思考的问题了。
+
+## 一、分析现象背后的逻辑
+
+那么我讲，你们一定要养成一个看到一种现象然后去分析它背后的逻辑的这么一套能力。那么这个现象是别人翻试卷干扰了我们，我们应该从哪个角度思考？
+
+首先为什么会干扰？戳中了我们哪根神经？是不是得琢磨琢磨这个事？
+
+### 1. 时间紧迫感
+
+首先第一个，当别人比你做得快的时候，你是不是感觉自己有可能会掉下了进度？是不是有对时间的这种担忧？叫什么？是不是**时间的紧迫感**。这是第一个吧？
+
+### 2. 对比
+
+第二个呢，我说我们一定要去研究一下人性。人性是什么？每个人都有的东西。那么当别人比我们强、比我们快的时候，我们心里是不是就会**不平衡**？这一点是不是也很重要？所以导致我们节奏打乱的原因还有什么？是不是人与人之间的**对比**？
+
+**对比就是人性，无处不在。** 是这样吗？
+
+分析清楚了原因，你才能针对性地去给他找解决方案。时间紧迫，这个后面我会专门出一期视频来讲怎么去在整场考试里面卡时间，这个很简单。
+
+咱们今天重点要讲的就是这个**对比**。而这一条往往就是别人翻试卷或者发出噪音能够干扰我们最主要的原因。我们心里什么感觉？别人是不是比我们做得好？也就是说是不是他更强？除此之外还有什么？是不是别人比我们的进度快？会不会有这种感觉？
+
+你找到这两个点了吗？找到这两个点之后，我们再针对性的就这两个点去设计解决方案。
+
+这样吗？**这个东西就叫理性的思维**，而不只是说"哎呀这个家伙在我后面翻，我考完试我就打死他，真烦人"——那是情绪。我们要的是理性的分析，然后找解决方案。
+
+## 二、强怎么办：看扁他
+
+讲一个后续。他翻了一整场，我非常生气，我唯一一次破防。考完了，我就掐着他的脖子，我说"你发什么发？你手怎么那么那啥是吧？"我就巴不得要把他的头摁到那桌子里。
+
+你猜他怎么说的？他说："大哥，我啥也不会，我急得慌。"**急得慌**是山东这边的一个方言，就非常着急的意思，这是他的原话。后来我才知道，他真的是某一个班里面的倒数的家伙，他确实是成绩比较差，非常的焦躁，所以就忍不住一直在翻试卷，结果把我给干扰了。你说值不值？
+
+是不是我们去高估了身边的人？对方真的比我们强吗？是不是有可能是我们给自己的一种假象？
+
+所以针对这件事情的解决办法很简单——**我们意识到他不那么强**。做得快不见得是因为他都会，也有可能是因为都不会，很客观吗？不见得快就一定好。那有的做得快的夸夸地错呢？是这样吗？
+
+所以如果我们没有办法做到屏蔽周围声音的干扰，那怎么办？在心理上——这是心理上的技术——三个字：**看扁了**。
+
+特别是这个人如果你不认识的话，你不知道这个人到底有多大的能耐，你不知道的深浅就通通看扁他。你就默认这就是一个非常焦躁不安、无奈又可怜的全班倒一。你的心态自然就会好了。
+
+事实上确实是如此。我自从掐着他的脖子把这个事情问清楚了之后，后面的考试我都考得一帆风顺，我的节奏都把握得非常的好。为啥？因为他再怎么翻，要我也知道这家伙就那样。能理解吧？
+
+**如果你不知道他是谁，就把他看扁，通通往边里看，你就不再会受到他的影响。** 要给自己这么一个暗示。
+
+## 三、确实做得快：改起跑线
+
+那么，确实做得快——人家做得就是比你快。
+
+有些家伙甚至自己节奏都已经被打乱到，对面坐到哪他知道，完事回来看自己的不知道了。都能通过对面翻试卷的声音来判断对方做到了第几道题，是这样吗？特别是当英语的完形填空印在试卷的正反两面的时候，他翻了几次试卷，你是不是能数出来？如果你这样，你就不用考了，你给人家考得吧。而往往我们还就是容易这样。
+
+所以怎么办？如果对面手快，有一个非常好用的办法。
+
+**我们什么时候能感受到快慢的区别？** 是不是只有在**同一条起跑线**上？聪明的已经大概能知道我要说什么了——我们才能感受到快慢的分别。想一想你们跑八百、一千的时候，如果你俩对着跑呢？或者先放他跑出去一段距离，而那段距离你不知道，有没有聪明的已经能理解我的意思了？
+
+就是这——**改起跑线**。这是我当年惯用的技术。特别是当我身边坐着不是一个无名之辈，是和我实力相当的、在级部考前几名的家伙的时候，这招非常好用。
+
+啥叫改起跑线？**你别从第一个题开始做呗。** 为什么一定要跟他在同一个答题节奏里呢？语文我先把那几个古诗填空填上行不行？数学我先把计算题做了行不行？**我不跟你在一个节奏上，那么你的快慢与我而言自然就无关了。** 能不能理解？
+
+有意思啊，这个地方非常好用，但是有两点要注意。
+
+### 注意点 1：先从软柿子下手
+
+第一个，你改了起跑线，从别的地方开始做题，**一定一定不要从难题下手**。
+
+因为考试为什么把那些送分题放在前面？先让你进入一个状态。所以你在做的时候，可以改起跑线，但是要**先从软柿子下手**。
+
+可以看一看我之前出过一期"捏软柿子"的视频，同样的思路，为的是尽快地让我们进入到考试答题的节奏里。所以这个是改起跑线需要注意的第一点。
+
+### 注意点 2：重新设计时间把控
+
+第二点，因为我们不按正常的答题顺序来做，所以**需要重新设计我们对时间的把控**，否则很有可能就乱套了。
+
+那么这一招就需要在平时的模拟考试里大量的训练，训练出一套你自己的路数来。不按答题顺序来做，很有可能会导致我们的节奏错乱。
+
+但是如果你身边这些人对你干扰得太严重，还不如这么干。这就叫标准的**两害相权取其轻**，在很多学习方法里我都提到过这句话。**不要总想去追求最完美的，想去追求绝对的正确。** 如果在你已经完全都没节奏了，你都开始去跟着别人的思路做题了，那为什么不能变一变呢？
+
+所以一定要灵活地运用。改起跑线是一步险棋，但是效果非常好。想想你们跑八百、一千的时候就知道了，是这样吧？
+
+## 四、归根结底：屏蔽力
+
+那么归根结底，我们在这个过程中训练的一种能力叫什么？叫**屏蔽力**——哪三个字？**屏蔽力**。
+
+这种能力对于未来我们进入到社会里、对于我们未来做出人生的选择都是一项非常重要的能力。因为现在学生时代，我们就管着努力读书嘛；以后呢，你不知道什么是绝对的正确，也没有人能给你一个标准答案，而此时你身边的噪音会非常多——不同认知的人、不同能力的人、有着不同经历的人，都会给你一些说法，就像现在的网络一样。
+
+那什么是正确的？你是不是要有自己的打算？所以**在学生时代就及早地把这项能力练出来**，借助着这样的一些场合是一件非常超值的事情——**你犯错的成本会非常的低，而你的收获又非常大**。
+
+所以这也是考试它赋予我们不同的意义，而不单单只是那一个分数、那一个排名。
+
+## 结语
+
+好，那么最近又到了考试周了。我一直说**干比不干强**，学了再多的技术、再多的方法，在实战中去训练尝试，然后摸索出一套最适合自己的方法来。这场方法干什么事了？放在中考、高考那场决胜局里面。
+
+好，我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

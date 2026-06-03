@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>如何快速取得进步？跳出舒适区！</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 如何快速取得进步？跳出舒适区！
+
+> 学渣守护者 · 2025-11-16
+
+## 开场
+
+猫是一种神奇的生物，它们不仅仅是我们的宠物，有时候往往还是我们的导师。在观察他们为人处事的行为与心态上，能够给我们带来很多启发。
+
+那么周天下午借着这个送你们返校的时间，螺旋上升的强度太大了，讲一点轻松的——讲讲我和我的小猫们的故事，以及我们能够从他们的身上学到些什么东西。
+
+今天的话题叫**跳出舒适区**，来源于我与初二是怎么相识的。
+
+## 一、初二的故事
+
+初二这个名字是怎么来的？**我与他相逢于一个风雪交加的腊月初二的夜晚。**
+
+那天晚上，幼小的初二跟着一只巨型的金毛犬来到了我开宠物店的朋友门前。宠物店的朋友好心把他收留了下来，于是便有了今天。
+
+## 二、跳出舒适区的勇气
+
+那么我们应该从这件事情上得到一个什么样的启发？
+
+> 当我们身处在一个让我们感到痛苦的环境、当我们身处在一个令我们不安的环境，我们应该选择**拿出勇气跳出去**，还是继续沉浸在所谓的舒适区里？
+
+你想作为一只那么小的猫，跟着一只那么大的狗，这需要何等的勇气？**猫狗从来都是天敌**。但是如果初二不选择向外去求助、不选择鼓起勇气去挑战自己不敢做的事情，那他还有没有今天？还有没有今天这么膘肥体壮的日子、这么无忧无虑的日子？
+
+## 三、决心：连续失败后还敢不敢再出手
+
+这里我还想强调更重要的一点是什么？除了勇气之外，更重要的往往是做事情的**决心**。
+
+我对决心一直有着不一样的定义。什么是决心？
+
+> **决心从来不是你 3 分钟热度，想起来"我要发奋图强、我要去做出改变"——那个不叫决心，那个叫 3 分钟热度，或者叫给你打了一针鸡血**。就像你看完我的螺旋上升一下，觉得自己又行了。那个不是。
+>
+> **决心从来都是——你面对连续的失败，你还敢不敢再一次出手。**
+
+我们可以想象一下，在初二去跟着那只巨大的金毛犬之前，有没有可能他已经做出了很多次这样的尝试？比如说跟着某个动物或者是人类。我们可以想象一下他遭遇了多少挫折。
+
+但是他还是勇敢地去做了，最终成功了——是不是初二给我们的启发？
+
+就像昨天螺旋上升那期讲的嘛——**连续的失败就是用来分人的，你能不能活得过这一关，就看你面对失败的态度**。
+
+## 结语
+
+这个是初二带给我们的启示。当然后续我会出很多猫学长的故事给大家，分享一下我们从小猫身上能够学到的东西。
+
+那么这期重点就讲了这个内容。新的一周就要开始了，马上就要送大家回学校了——**变则活，不变则亡**。新的一周你准备好做出一些改变了吗？
+
+好，祝你们返校愉快。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

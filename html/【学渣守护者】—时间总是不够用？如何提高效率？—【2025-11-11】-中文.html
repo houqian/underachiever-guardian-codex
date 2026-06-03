@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>时间总是不够用？如何提高效率？</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 时间总是不够用？如何提高效率？
+
+> 学渣守护者 · 2025-11-11
+
+## 开场
+
+每当我们想要逆袭或者面对巨大的学业压力的时候，我们的第一反应是不是拉长学习时间？
+
+首先必要的学习时间是基本的保证，但是更重要的、我们第一个应该考虑的，往往应该是**优化我们的效率**。这也是为什么我录了这么多视频，一直在跟你们强调心态和学习方法。
+
+那么提高效率看似是一件很抽象、很难、很大的话题，但是**万变不离其宗**，它的本质其实非常简单。
+
+## 一、效率的本质
+
+我们可以参考物理里面的有一个概念叫**功率**对吧。功率是不是这个东西？什么意思？其实效率是不是就两个东西——一个叫**活**，一个叫**时间**？
+
+> 组成效率的元素就这两个家伙——在一定的时间内去干更多的活，同样一个活用更短的时间来完成。
+
+是不是所有优化效率的办法，都应该从这两个方面下手？这就是效率的定义。
+
+那么今天借着给大家讲一讲怎么样去合理地利用我这些视频这么一个话题，简单地从一个小点浅浅地聊一下效率。
+
+首先一开始的时候是不是没有很多视频，大家都看一看，觉得非常好。但是后来随着我们讨论的话题逐渐变多，开始变得广泛起来，是不是一定要有一个**取舍**？特别是在你们宝贵的休息时间内。
+
+## 二、第一个关键：精准
+
+那么最重要的一个点就是**精准**。什么是精准？
+
+我经常看到评论区有的家伙讲说"老登你就像在我的头上安了监控"或者"老登正好讲到我心里去了"，这个就叫精准。说明什么？说明是不是此时此刻你们正在遭遇类似的问题和处境？这个就是最精准的。
+
+### 1. 明确需求
+
+想要确保精准，首先你要有一个自己的判断——**你的需求是什么**。你首先要明确这个东西。
+
+不管是看我的视频还是看其他的网课，还是在日常的学习里，是不是首先要清楚自己的需求？
+
+我的视频大概是不是有两种？一种是调整你们的心态，一种是教你们的技术吧？那么此时如果你刚刚考砸了，你最大的需求是什么？是不是先把你的心态调整过来？而如果此时你的心态非常的好，你更需要的是不是方法论？
+
+所以这就是我强调的——**你不要每一个视频都把它完整地看完**。在有限的时间内干更多的活，有时候宁可你去把之前的视频拿出来再看一遍——只要这个视频是你的需求。
+
+比如我今天发的这个方法论，而你此时的状态非常差，那是不是应该赶紧再去看一遍破内耗？或者看一看抓大放小？是这样吧？
+
+所以我一直强调——**不要盲从，不要单纯地去接受指示，而是要有自己的思考，知道什么对你来说是最重要的**。看视频如此，学习也是如此。
+
+### 2. 知道重点
+
+第二个什么叫精准？特别是在复习过程中，是不是你要知道哪里是重点？这是不是提高效率的很好的办法？
+
+我的视频心态是重点还是方法论是重点？是不是心态？我一直强调一个东西——
+
+> 心态大于技术，技术大于知识点。
+
+这就是我们在学习过程中的重点的排序。**如果我们没有一个好的心态，再好的技术也打不出来。你学了再多的技术，是不是也是一套理论。而如果我们没有好的理论，面对海量的知识点，是不是会无从下手？** 所以这是一个顺序。
+
+那么你们看一看标题就知道哪一期视频是我想要讲的重点，是这样吗？然后再根据你的需求去结合起来，决定这一期视频要不要看，或者要不要看完。能明白吧？不要每一个都去看。
+
+## 三、第二个关键：合理调配
+
+当然了，我知道你们有一些家伙喜欢在评论区跟我互动、跟我打卡，就像每天放了学过来跟我讲一声"老师好"，是这样吗？那这种我觉得就非常好。
+
+为什么？我们讲的什么是效率？心态是不是排第一位的？**如果我们这一个互动能够让你今天心情非常好，能够快速地给你调整出一个好的状态，这是不是非常高效的一个动作？** 你发一个表情包，我发一个表情包，咱俩加起来一共用了一秒，甚至有可能比看完那期破内耗更有用。
+
+这就是为什么在你们初中、高中这两个放学节点的时候，我会在评论区高度活跃。这是**性价比、效率非常高**的一件事情。
+
+那么第二个，很多家伙我知道喜欢拿着我的视频下饭，或者是助眠——我也不知道是睡前调整心态还是催眠，都很好。还有拿来洗澡的、上厕所的，都很好。这个叫什么？是不是合理地去分配了你的时间？
+
+**同样一个时间干两个事情，那不就纯白挣的嘛**，对不对？所以要学会把你的工作合理地调配。
+
+学习里面是不是也这样？那些碎片化的时间是不是应该好好思考一下怎么穿插工作？怎么去利用起来？上学放学的路上、每天中午那会儿、每个课间，是不是都可以好好地利用一下？这叫**合理**，来提高你的效率。
+
+## 四、第三个关键：迅速
+
+最后再讲一个**迅速**——尽可能的同样一个活，把时间压缩一下。这个特别是说给高中的那些家伙们，因为你们的时间是不是要靠抢？你们的时间是不是非常的稀缺？
+
+所以有时候我看到你们晚自习放学回来还在紧着看我的视频，那是不是应该考虑一下用**二倍速或者三倍速**？是不是应该考虑一下去拉到我分的那个你需求最大的段上？
+
+如果你说你是来寻求心态的调整，我看有些家伙讲，听我的声音就觉得很舒服。说实话，我在录视频之前没想到能有这样的功效。如果是这样，那随便点开一期效果都很好，这个确实是意外之喜——竟然还有这样的功效。
+
+如果你是来寻求方法论的，效率速度一定很重要，是不是可以考虑开二倍？不仅是看我的视频，看网课是不是也可以这样？看书是不是也能去抓重点、抓你自己的需求那块？
+
+特别是你们每天晚上的时间，这个一定要合理地去利用好这些工具。二倍三倍是个工具吧？我给视频分的每一期每一个节点和它的对应的介绍，是不是也是工具？
+
+所以**学会加速**，这一点也非常重要。
+
+## 结语
+
+这个就是我讲的——通过今天咱们聊如何去使用我的视频，带你们去感受一下，面对任何一件事情，不管是学习还是生活，如何最大化地去调整你的效率。
+
+> 千万不要总是想着去按部就班，一定要灵活起来。
+
+怎么灵活？要有你自己的思考。有了思考，你才会知道什么是需求、什么是重点。
+
+好，那么今天晚上你准备怎么去优化你的效率呢？还是那句话——**干永远比不干强**，马上行动起来。好，我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>复习时间不够用？什么才算"准备充分"</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 复习时间不够用？什么才算"准备充分"
+
+> 学渣守护者 · 2025-11-09
+
+## 开场
+
+是不是每次考试前都觉得准备得不够充分？每次复习的时候都觉得时间总是不够用？
+
+我经常收到这样的问题——问我离某场考试还有多少多少天，来不来得及？这是不是你们比较喜欢问的问题？
+
+首先借着下周或者下下周期中考试吧，聊聊这个问题——**什么叫准备充分**。我知道高中很多应该就是下周考试吧，那么周天的下午，在你们临走之前再好好嘱咐一下你们，一个非常重要的心态——什么是准备充分。
+
+## 一、"准备充分"本身是个伪命题
+
+首先，当我们追求这样一个问题的时候，我们内心会有什么感觉？当我们考虑来不来得及的时候，是不是会充满了**焦虑与紧迫感**？
+
+**准备充分本身就是一个伪命题**，就像我说在抓大放小那一期里面提到过——**完美的东西存在吗？是不是不存在？而不存在的东西，你如果把它设置成了自己的目标去追求它，结果是不是一定会让你失望？**
+
+所以首先在考试前，不论是备什么样的考——最近的期中考还是未来的中考和高考——先把一个心态调整过来：**准备充分，没有绝对的充分。** 你就是准备得再好，我问你，你做题的熟练度是不是没有上限？对吧？
+
+## 二、什么是相对的充分
+
+那么什么是相对的充分呢？记住一句话——
+
+> **相对的充分，就是在有限的时间内做有价值的事情。**
+
+我问你，你搁那儿焦虑来不来得及，脑子里在想你这些杂念，对于这场考试有没有任何的价值？回归到准备充分的定义——有没有价值？是不是完全没有价值？
+
+那有限的时间内什么样的东西有价值？我这边写了四个时间，就以最近的期中考试为例。我知道有一些是不是还有一周多。一周多、三天、明天回去就考、现在正在考着的——是不是任何时候都有它对应的策略？因为任何时候，你都能做一些对考试有价值的事情。
+
+### 1. 还有一周：宽裕复习
+
+还有七天可不可以回去挖一挖漏洞、找一找断层？可不可以做一些你相对弱势的专题训练？可不可以把所有的学科都复习一遍？这种比较宽裕的复习，大家都会。
+
+### 2. 还有三天：错题与漏洞
+
+还有三天了，满脑子想"哎呀，来不及了"。那三天能做什么有价值的事情呢？
+
+我最强调的一个东西——**错题看完了吗？** 觉得自己三天不知所措，我就问你，所有学科的错题都看完了吗？够看了吧。错题看了吗？对应的，如果是知识点的漏洞，有没有再回去把知识点复习一遍？
+
+### 3. 还有一天：调整心态
+
+还有一天，明天就考试了，什么是有价值的事情？
+
+考试是什么——**七分靠实力，三分靠心态。** 你这一天相对有价值的事情，是不是**调整你的心态**？我前面出了好几期关于考前、考中、紧张爆了这样的视频，是不是在给你们讲心态？心态是不是也很重要？
+
+那么如果我能用这一天，或者是考前最后的一个晚上，把我的心态调整到一个相对平静的状态，你说值不值？你说来不来得及？所以这一天、这一个晚上，是不是应该拿来调整心态？
+
+不知道怎么调整心态的，去看我**破内耗**那一期，还有**不惧考试合集**里面的**紧张爆了**——把这最后一天的时间利用好。
+
+### 4. 考前 10 分钟：稳住情绪
+
+还有 10 分钟就考试了，就已经搁考场外面站着了，这时候还能复习吗？还能准备吗？当然可以。
+
+但是这个时候最有价值的准备是——你再去抢着看那一道两道错题、或者是一个两个知识点，**还是让你的情绪更稳定**？是不是要思考这个问题？
+
+如果你的情绪现在起伏很大，手都敢哆嗦，是不是应该想办法利用这 10 分钟把它调整好？**那这是不是也是在做充分的准备？**
+
+### 5. 两场考试之间：调整自责心态
+
+两场考试之间是不是还有时间？当你意识到上一场考试你犯了非常愚蠢的错误，开始陷入自责的时候，那么**两场考试之间的 10 分钟，可不可以是你为下一场考试做充分准备的时机**？把你这个自责懊恼的心态调整过来。
+
+怎么调啊？还是参考那个**紧张爆了**那一期里面提到的两个方法。
+
+## 三、永远不要关心"来不来得及"
+
+所以我想说的是什么？
+
+> **永远不要关心来不来得及。任何时候你都能够做充分的准备。充分与不充分，相对的是你有没有利用好这有限的时间。**
+
+所以我讲了考试的技术，平时训练，未来我们面对的终极挑战是谁啊？是不是中考高考？那这一次期中考试是不是就是你们去应用自己应试技巧的一个很好的时机？
+
+**不要再去关注时间的流逝，而是要去关注你现在还能做什么事。**
+
+## 结语
+
+这个就是期中考试前给你们——特别是高中的这些家伙们的一个嘱咐。因为我知道有很多住校的，可能一周我们都没有办法再见面了，也就是这个周末最后的嘱托。
+
+把视频里面学的技术，借着为数不多的正规的大考试的机会训练出来。我们最终的目的一定是中考和高考。
+
+所以这两天，如果有考砸了的，先提前给你们打个预防针——如果有考砸了的、已经出了分的或者已经知道了差不多的结果的，**不要去内耗**。可以哭两天，或者是考好了高兴两天，但是考完了到底应该怎么干——两期视频，分别就你们考好和考砸都给你们准备了对应的药方。
+
+好，那就祝你们这些家伙新的一周学习愉快。下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

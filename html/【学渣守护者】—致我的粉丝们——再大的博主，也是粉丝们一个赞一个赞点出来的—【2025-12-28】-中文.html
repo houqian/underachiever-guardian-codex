@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>致我的粉丝们——再大的博主，也是粉丝们一个赞一个赞点出来的</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 致我的粉丝们——再大的博主，也是粉丝们一个赞一个赞点出来的
+
+> 学渣守护者 · 2025-12-28
+
+## 开场
+
+再大的博主，也是粉丝们一个赞一个赞点出来的。两个月近 30 万，非常感谢来自你的每一份支持。这一期重点聊几个你们比较关心的问题。无论你是一个新粉还是一个老粉，无论你在哪个平台关注了我，我相信这一期对你而言都非常重要，因为它直接挂钩了我们的沟通效率和你看我视频的质量。
+
+## 一、评论区
+
+我非常重视评论区，特别是主阵地大音符的评论区。我一直有回复评论区的传统，并且如果你们跟我干的久，应该知道是**高强度回复**。在这个过程中，我发现评论区形成了一种非常良好的风气——它不仅仅成了我们之间沟通的方式，更成了一个你们在里面交流学习、互相鼓励的地方。我看到了有很多非常优质的提问与回复，这个让我感到非常欣慰。能够在视频本身确保质量的前提下，再给你们创造出这样一个空间来，是一件非常幸福的事情。
+
+所以你们如果想要找到我，如果想要有一些疑问，**一定要学会跑到新视频的评论区下面**。这个我强调过很多次了。注意，是新的视频，当天刚发的视频，我会在底下高度活跃。并且因为有很多老兵知道我有这个习惯，也会在评论区高度活跃，所以你们很多问题和困惑就能够得到解答。即便是我没有看到，也会有其他的灯宝们去帮助你们。这是我讲的最重要的第一点。
+
+### 新策略：赞到人到
+
+因为有时候评论的量过大，可能我会看不过来，但是为了尽可能地让你们感受到被关注、被回应、被在乎，所以现在采用一个新的策略，就四个字——**赞到人到**。这是我对我自己提出的一个要求：看到你们发的每一条评论，不管你是来打卡还是提问或者是分享，当我没有办法做到每条都回的时候，我都会点一个赞。如果看过我之前那期"致粉丝们"，就会知道这个赞的含义是什么——代表我拍了拍你们的肩膀，告诉你们好好干。
+
+刚才说了，再大的博主，也是粉丝们一个赞一个赞点出来的。那么我就用这种办法，把你们给我的赞如数地还给你们。我认为这是一个非常好的办法。如果你有些问题我当时没有回答，但是给你点了一个赞，就代表我看到了，有可能在未来的视频里就会出现。
+
+如果你是来自其他平台的粉丝，有机会一定要来大音符感受一下评论区的氛围。很多你们类似的问题，在评论区翻一翻别人的提问和我的回答，或者其他优秀的灯宝们的答案，也许就能让你找到思路。
+
+## 二、私信问题
+
+上周六一天我收了将近 800 条私信。那个私信的强度就是：我正在回上一条，余光瞥见下一条好像在夸我，说看了我的视频什么什么考试多考多少多少分，隐约是这么个意思。我回完准备去下面表扬一下这位灯宝，结果卡了一下再进来，那一条就再也找不到了。已经到了这么一个强度。
+
+所以很多时候私信也许我回不过来。对于那些没被我回到私信的灯宝们表示一下歉意，消耗了你们的热情，特别是洋洋洒洒写了一篇小文章的，如果我没看到，我觉得真的非常可惜。
+
+所以怎么办？**学着把你们私信的内容干到新视频的评论区里。** 为什么我这么在乎这个东西？因为在这里不仅我能看到，别人是不是也能看到？有没有之前也有过类似问题的灯宝们能够去帮着你回答一下？翻一翻评论区，有没有可能你的问题也迎刃而解？
+
+而且一定要**学会脸皮厚一点**。什么叫脸皮厚一点？第一天没看到我没关系，我复制粘贴跑到第二天的视频底下再发一遍，我连发上三遍，卡好点——在我刚发视频或者是晚上人最多的那一会儿，9 点 10 点。我不相信连着干上三天，你还能得不到我或者其他灯宝们的帮助。
+
+私信如果你真的想给我发，一定要谨慎。
+
+## 三、群的问题
+
+大音符 20 个群已经满了，满了之后没有办法建新的群。所以最近我也会再想一想办法，看看怎么样扩张，或者是把群主转让掉，或者是在别的地方再建群。这个统一回答一下，我最近正在想办法。
+
+## 四、赞赏一律不要
+
+上周看到大音符的收入，我突然发现多了几笔赞赏，如果没有看到这个东西，说实话我都不知道它还有这样一个功能。这里统一讲一下——**不要赞赏，不要赞赏。** 不管你是家长有经济能力，还是你是一个孩子，都不要给我打赏。
+
+虽然我知道这是表示对我的认可，或者是对我的支持。那么首先表示支持的方式可以有很多种，比如把能点亮的是不是都给我点亮一下？这就够了。
+
+**把钱花到刀刃上。** 也许未来有一天我会开通线上的一对一，也许未来有一天录播课就做出来了。如果你是家长，你的经济能力强大，有没有可能我们未来有一对一的机会？如果你是一个孩子，为数不多的那两个子儿，是不是把它收好了？如果你是我的铁粉，是不是还有这个东西在这？有没有可能你把这几块钱省下来，买成一块巧克力或者是一个元旦的小礼物，送给你喜欢的女孩子，你俩就成了就差这一点？
+
+所以一定要学会把钱花到刀刃上，一定要学会节约，用更合适的方式去表示你的支持。
+
+## 五、录播课与防骗
+
+讲这个东西之前有一个非常重要的提醒要先给大家讲。最近我收到了不止一条私信跟我讲：有冒充成我或者是我的助理的家伙，在群里面给你们讲，有一波**内测的资格**优先释放给一部分灯宝们，让你们看，然后给你们一个相对较低的价格，算是体验价 **1999**。
+
+我就非常好奇：第一个，我还没录出来呢，那边就先开始卖了；第二个，这是一件这么重要的事情，怎么会用这么儿戏的方式还搞内测？打游戏吗？
+
+**所以只要是这样的一些言论，一律都是骗子。** 我在每个群置顶地讲——不要轻易相信私聊的内容，小心上当受骗。这句话不是一句空话，是因为真的在其他的群里面，或者是别的人的群里面发生过很多这样的事情，所以一定要擦亮眼睛。
+
+这么重大的一件事情，依照我的做事风格，我会专门拍一期视频来说，并且会进行一段时间的预热。那么现在连一个字也没提，是不是因为我还没有录？所以擦亮眼睛。
+
+并且 1999 这个价格是不是有点太离谱了？为了这个东西，我专门去连夜买了很多各种各样的录播课，下至 299 的试听课，上至近万的整课，大概了解了一下，差不多做到心里有数了，也让我感受到来自不同地区的教育资源相差确实真的很大。来自很多贫困地区的孩子，也许他们一个月的生活费都不够去买一场试听课。那么有一些真正教得很好但是又定价特别高的课程，对于这些孩子们只能是望而却步。所以这个会成为未来我衡量它定价的一个标准。
+
+第二个，还是那句话——**再大的博主，也是粉丝们一个赞一个赞点起来的。** 这两条标准未来会影响它的价格定位。
+
+这个到时候会专门再出一期视频郑重其事地来讲。你们不是觉得我讲的这些公开课很干吗？让你们知道什么才是真正的硬货。我会大概提前一周来讲这个事情，在它正式推出之前。所以在此之前，不要相信任何私信。
+
+### 其他形式的诈骗
+
+除了有这样形式的诈骗之外，还会有什么样的形式？当我的评论区太过火热的时候，就会引来一些**在电线杆上贴小广告**的家伙，比如这个样子——这些打着分享他的经验、分享笔记的旗号，实则是为了引流。如果他真的能够提供一些好的东西也无妨，但是请记住一句话：
+
+> 用这样偷鸡摸狗的手段去做的营销，他卖的东西又能有什么真材实料？
+
+哪一个讲得好的老师，不是坦坦荡荡地把他的收费项目列出来，甚至专门出视频去讲，而不是跑到别人下面去蹭？所以一定要学会擦亮眼睛，分辨出这些东西。他们普遍出现在各种学习视频的评论区里，或者是给你发私信。
+
+不要相信。我看到有很多灯宝们真的傻乎乎地去回复说"我想要，可以发我一份吗"——不要信。很有可能后面就是一个陷阱。虽然我也没有跟他们有过深入的交流，但是手段摆在这了，东西一定好不到哪去。
+
+## 总结
+
+这是最近要讲的几个非常重要的内容，最后总结一下：
+
+1. **评论区**：尽可能多往评论区去分享你们的问题与感受，我会在这里高度活跃。注意，是**新视频**的评论区。
+2. **赞到人到**：记住这四个字。
+3. **私信尽可能少发**：因为很有可能会看不到，我不太想让你们辛辛苦苦码了那么多字，到最后一点着落也没有。
+4. **公开群**：我想想办法。
+5. **赞赏一律不要打赏**：钱花到刀刃上。
+6. **录播课不要相信任何私信**：我会专门出视频来讲。
+7. **防受骗**：这个最重要。不要轻易相信任何人，当你察觉到有点不太对劲的时候，那么就是真的不对劲儿。
+
+## 结语
+
+今天是周末，我还想问一下你的周末计划完成了吗？如果没有完成，**不要内耗，不要让你的情绪再浪费你的时间。**
+
+记住，学习这东西讲究一个什么？
+
+> 任何时候都不晚，但是除了明天。
+
+回到学校就这几天，马上元旦保持劲头好好干。元旦会有一场重量级的视频等着你们。
+
+我们下课了。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>比成绩更重要的，是我们的生命（一场不讲废话的安全教育）</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 比成绩更重要的，是我们的生命（一场不讲废话的安全教育）
+
+> 学渣守护者 · 2025-12-10
+
+## 开场
+
+给你们分享一下我离死神最近的一次经历。
+
+这节课咱们不聊学习方法，也不讲考试心态。20 万粉的节点给你们准备了一期特别节目——**比成绩永远重要 100 万倍的东西，你们每个登宝的小命。**
+
+我知道讲这个流量肯定不会好，但是我希望能够让每一个我的小登宝们都听到，它的重要性永远胜过我讲的每一堂课。
+
+我们这么多年来一直受到的安全教育，就是"自己一个人不要独行""女孩子一定要注意安全""太晚了在外面要小心"——这些泛泛而谈。而我今天要讲的是——**在完全满配的安全因素下，我们依然有可能去遭遇危险**，那么这个时候我们又该怎么办？
+
+## 一、亲历：离死神最近的一次
+
+你们可以看到我是一个非常瘦的人，所以从小我的交友原则就是找这样五大三粗的家伙们和他们做朋友。
+
+那么就是和他们在一起的过程中，大概 3 年前，在我们当地的公园里，群里那全部都是成年男性，并且是一个艳阳高照的大白天，我遭遇了最危险的一个时刻。
+
+当我们走在公园的街道上，迎面过来了一个看起来非常猥琐、手里不知道端着一个什么东西的中年男性，一直冲着我们坏笑。而几年前刚刚事业有成、血气方刚的我心里就想——我要看看这个家伙想搞个什么事。年轻嘛，年轻气盛。便习惯性地一晃，人往那边走。
+
+直到走到距离他 2 米的位置上，才看到那个人手里端着的是**一把螺丝刀**。而当他看到我们走近的时候，那一把螺丝刀已经从这样的姿势换到了这样的姿势。
+
+你们知道这是一种什么样的感觉吗？几个五大三粗的成年男性，转过头去，后背发凉，当作什么都没发生，快速地像老鼠一样逃窜。**如果我们再慢半拍，也许那把刀穿过的就是我的胸膛。**
+
+这是发生在我自己身上最真实的故事——一个艳阳高照、全是成年男性群行的白天。
+
+那么我想讲的是，如果说在现实生活中、在我们的身边，**如何杜绝这样的情况发生**？如果类似的情况发生了，**我们应该怎么办**？这个东西是我活了这么多年，从学校到工作，很少听到有老师会教给你们的。那我们这节课就好好的讲讲到底应该怎么办。
+
+## 二、总原则：一个"怂"字
+
+讲正课。首先在社会上，为了确保自己的安全，把握好一个字的原则——主旨啊，就一个字——**怂**。
+
+我知道你们很多正值青春、血气方刚的男孩子们可能不认，可能觉得当怂包丢人，面子上过不去。这一方面是来自于你们的青春热血，另外一方面更多的是因为你们一直被校园这个环境保护得比较好，对于社会上一些阴暗面和人性的黑暗没有机会去了解。所以一旦进入到社会里，首先为了确保自己的安全，这个字一定是放在第一位了。
+
+以后讲人际关系的时候我也会讲——叫**千金之子，不与土匪同命**。这句话什么意思啊？用一个专业一点的术语就叫**幸福者退让**。因为我们的命值钱，所以不能选择和土匪同归于尽吧。
+
+这也是一开始在给你们讲我自己的故事的时候，为什么我们会掉头逃窜，而不是选择上去一较高下。能不能理解？后面我专门会讲，这个幸福者退让。
+
+那么把握好这个怂的原则之后，有这么个意识之后——
+
+> **预防永远要大于对抗。**
+
+因为很多危险的情况原本可以不发生，根本没有发生的必要，但是因为我们的意识不到位，因为我们那些疏忽，有时候会让自己置身险境。那么——
+
+> **逃跑大于胜利。**
+
+这是什么原则啊？一般来说在你们这个年纪，即便是再强壮的男孩子，毕竟也是孩子。特别是碰上刚才你们看到的这种二三百斤的超级壮汉，能够胜利的机会并不大。并且产生冲突的或者想要加害于你们的，**往往是有备而来**。
+
+所以一旦真的出现了危险，**想尽一切办法逃跑**，或者是给自己创造逃跑的机会，而不是想着如何取胜。能不能明白？一些觉得自己很强的男孩子们，你们觉得自己很厉害，那看看刚才这两个家伙，一只手可以提起一个 140 公斤的成年男性，你们还有什么胜算？特别是处在被偷袭的情况下，是这样吗？
+
+所以把握好这个原则。
+
+## 三、四个对策：如何保持安全
+
+那么如何让自己在社会中保持安全的环境？四个对策。
+
+### 1. 保持警觉
+
+第一个叫**保持警觉**。
+
+什么叫保持警觉？我这么多年来一直有一个习惯，就是在走路的过程中，我会观察周围 50 米甚至 100 米之内有怪异表现的人。
+
+什么叫怪异表现？比如说到处乱瞟、走路晃来晃去或者非常张扬、飘飘乎乎的，这样的人——100 米之内，最起码 50 米之内要把他们筛出来。特别是在人相对较少的晚上或者是空间里面，一定要把这类人像扫描仪一样扫出来。
+
+很多人觉得这个步骤可能有些过于的繁琐，但是久而久之你养成了习惯之后，非常容易判断这些容易发生危险的人群。并不是讲他们一定就是坏人，可能只是某一个家伙喝多了或者心情不好，在那垂头丧气，但是**这类人往往发生危险的可能性会更大**。能不能理解？
+
+所以要对他们保持警惕。**很多时候人们产生恶意，并不见得一定是他们的理性所为。** 能不能理解？当一个人情绪非常冲动、压力很大的时候，特别像当下的环境，大家心里都不太开心，那么如果这个人已经压抑到表现到外在上了，那么有没有可能非常危险？
+
+这一点一定要引起重视。走路的时候不要傻直直的，觉得自己就是天下的主人。随时观察身边的情况，特别是一些女孩子们。
+
+### 2. 拉开距离——君子不立危墙之下
+
+那么第二个，在第一个的基础上，如果发现了这样的人群，要和他们**一定一定拉开距离**。
+
+我这么多年谈了这么多女孩子，有一点非常受到他们的认可——就是我经常会跟他们讲"来，走到我另一侧"。这些傻乎乎的小姑娘并不知道我为什么要这么做，直到走过去之后，我会跟他们讲："刚才那个家伙看着不太对劲啊。"于是他们就觉得我是一个非常贴心的男人。当然这个并不是什么值得吹嘘的东西，只是说既然你已经保持了警觉了，那么为什么不再多加一道防火墙呢？
+
+适当拉开距离，是不是我们有更多的反应的机会？有人觉得太过多余，但是老话讲的好啊，叫什么——**君子不立危墙之下**。
+
+什么意思啊？这个墙马上就要塌了，或者讲摇摇欲坠，那么如果你是一个明智的人，你不会选择站在这个墙的旁边。能理解吧？为什么？因为保不齐这个墙是不是就会塌呀，会把你砸倒。这个就是一定要和危险保持一定的距离。特别是有些情况下，如果空间有限，我们是不是都可以绕路或者掉头？
+
+### 3. 让人望着——动向让亲人知道
+
+第三点，**换人望着**。
+
+为什么有时候我们出去玩儿，我们的父母会喋喋不休的会问这问那？除了有一些父母确实是控制欲比较强之外，但是更多的往往是担心我们的安全，特别是回家比较晚的那些。
+
+而当你的行踪被自己人掌握的时候，如果真的发生了危险，那么他们是最容易第一时间察觉得到的，就能够在一个相对及时、相对快速的时间段内给我们帮助。能理解吧？而不是莫名其妙的好几天了还什么事都不知道，是这样吗？
+
+所以**我们的动向一定要让我们的亲人知道**，一方面让他们心安，另一方面我们自己是不是也相对更安全一些？
+
+### 4. 相信直觉——宁可错杀，不要放过
+
+第四个，如果我们感受到身边有危险的存在，那就**相信他**。记住这句话——**人的直觉往往非常精准。** 当你犹豫的时候，那么就选择相信。
+
+这种情况往往发生在让你帮忙去给指个路、帮忙去带个东西等等。这种情况下，如果你觉得对面这个想过来跟你产生接触的人不是个什么好鸟，那你就选择相信，就叫——**宁可错杀，不要放过**。
+
+为什么？错杀一个是不是并没有什么太大的影响？无非是少交一个朋友而已，甚至连一个朋友也算不上。但是如果他是一个危险分子呢？我们是不是没有办法承担得起这样的代价？
+
+所以**相信直觉**——如果你觉得对面不是个什么好人，那么你就当他不是个好人。
+
+## 四、真的发生了危险，怎么办？
+
+如果真的发生了危险，如果真的在社会上有人来找我们的麻烦，记住——就一个原则：**动静搞得越大越好，什么也不要管。**
+
+什么叫动静搞得越大越好？那个时候面子、钱什么都不重要，**嗷嗷地喊**。不管你是喊救命还是救火还是抢劫都不重要，关键是你的嗓门要喊得大。这个是第一个。
+
+第二个，**尽可能地把周围的人牵扯进来**。这点有很多讲安全教育的博主们都说过这招非常有用——比如砸了路人的手机、砸了路人的车，对不对？这个时候就不要管那么多了。当我们发生危险的时候，如果牵扯进来的人越多，是不是我们就会相对越安全？
+
+## 五、对男孩子和女孩子的分别嘱咐
+
+然后再分别嘱咐一下你们这些中学阶段的男孩子和女孩子们。
+
+### 对男孩子：不要逞英雄，见义勇为不是你们该干的事
+
+如果你是一个自认为自己非常强大、孔武有力、这样血气男儿，**不要为了逞一时口舌之快或者为了一时的面子，让自己付出不必要的代价。**
+
+你们要记住——什么是最重要的？面子是最重要的吗？成绩是最重要的吗？还是说未来的钱是最重要的？**都不是最重要的，是你们的小命。**
+
+记住刚才我说的那句——**君子不立危墙之下**。不要给自己找麻烦，能不能理解？
+
+不要轻易地去尝试当出头鸟，或者是见义勇为。**见义勇为不是你们这个年纪应该干的事情**，反而容易给自己招来很大的麻烦。
+
+见义勇为谁干的事情？是刚才这两个家伙干的事情。我们有一个习惯，晚上喜欢一起喝点小酒或者吃点夜宵，三五好友享受一下生活——这是我们多年以来的一个传统。那我们遇到的这样的情况，可能一年有十余次，那我们选择出手制止的可能也有三五人。这是我们这些人应该去做的事情，而不是你们这些孩子们。
+
+能不能理解？当自己的能力不够强大的时候，帮助别人有可能会让自己身陷险境。特别是对自己的能力认识不清楚、对社会的险恶认识不清楚的时候。可以选择**帮助别人报警**，但是不要轻易插手。
+
+一些做着英雄梦的热血好男儿们——**报警就不是好男儿吗？是不是也是在帮助别人？** 记住，非常重要。
+
+### 对女孩子：不要轻易释放自己的善意
+
+对于女孩子们讲一个非常重要的原则——**不要轻易释放自己的善意**，特别是对于一些陌生人。这条非常重要。
+
+**不要轻易地相信任何人**。把每一个来接近你的人都当做他有利所图，去提防他；把每一个来找你求助的人都当做一个陷阱。
+
+我知道这么讲可能会有人喷我，但是**我们承担不起那 1‰、万分之一或者 1/10 万判断失误的代价**。能不能理解这个东西？这个概率我们不允许它发生。所以这种情况就直接 e 到前——一旦出现另外一种情况，承担的代价太重太惨。
+
+老话说得好——**没有雷霆手段，怎么着，莫施菩萨心肠**。我们这些家伙为什么能去见义勇为？为什么能去帮别人？是不是因为我们有雷霆手段？这些家伙一个手可以拎四个小姑娘。他们能不能见义勇为？有没有资格见义勇为？有没有资格去帮助别人？对吧。即便这样，碰上一把螺丝刀，是不是还得掉头就跑？
+
+能理解吧？所以女孩子们**不要轻易释放善意，不要轻易相信任何人**。在社会上把人想得坏一点是没有错的，为了自己的安全起见。
+
+## 六、举个最近的例子：恶念只是缺一个机会
+
+那么这一期就是给你们讲的最重要的安全教育。
+
+危险不仅仅是在独行、深夜或者是女孩子身上发生的，**任何情况下都有可能**，特别是在现在这样压力比较大、人们心里都不太痛快的时候，往往容易出现一些极端思想。而这样的事情很多时候我们是听不到的，所以就会觉得自己的身边好像很安全一样。
+
+第二个，重点——**一定一定要怂**。怂有时候并不是代表我们技不如人，而是没必要去抖。能不能理解？
+
+第三个，**预防的重要性永远大于发生了之后怎么去处理**。这四条是不是都是在讲预防？**90%的危险情况原本是可以避免得了的。**
+
+我最后再举一个例子，就是最近一周刚发生的。我和这些家伙们吃完夜宵、喝完酒散场，在回来的路上就看到了两个穿着短裙的小姑娘，好像在录抖音还是什么乱七八糟的东西。那个时候应该是深夜的一点左右。有一个喝多了的家伙就在后面晃晃悠悠的，**始终保持着匀速尾随着他们**。
+
+知道吗？那么我们就在这个家伙的后面看着他，我就看看他想不想下手。**很多时候人的恶念只是没有一个机会去释放。**
+
+什么叫恶念？比如说借着酒劲，借着夜黑风高。能不能理解？**好人也有可能变成坏人。**
+
+那么还好，最后这个家伙什么也没有干，但是我们相信她一定是盯上那两个小姑娘了。这一点我们非常确定——始终保持匀速跟在后面，后来超过去之后，也不断地回头去看。
+
+那么这种情况就非常危险。即便是在淄博市中心的最宽的大马路上，那么如果换成一条小道呢？对不对？所以提防的心理，这四个原则一定要把握好。我们不希望用得上那些逃跑的技术。
+
+## 结语
+
+那么这一期就是借着这个节点给你们讲的一个我认为非常重要的东西。以上的这些内容在线下，我带的所有的学生基本上我都跟他们讲过了。今天能够有这个机会，当着几万人的面给你们讲出来，我觉得实在是我作为一个老师的中心（应做之事）。
+
+这也是我觉得自媒体不管你在讲什么样的东西都应该去表达的东西。**这才是自媒体原本应该有的意义。**
+
+所以最后，希望所有的登宝们永远不要用得上这些技术，但是如果真的有危险的存在，我们应该要知道怎么去办。
+
+那么这就是这一期所有的内容。
+
+> 如果你们的成绩不够好，我希望你们能够快乐；如果你们不能够每天快乐，那么祝你们**一生平安**。
+
+登宝们，下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

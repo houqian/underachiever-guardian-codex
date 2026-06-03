@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>考场生死抉择！交卷前发现疑似错题！改？还是不改？</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 考场生死抉择！交卷前发现疑似错题！改？还是不改？
+
+> 学渣守护者 · 2026-01-28
+
+## 开场：考场的生死抉择
+
+考试交卷前 5 分钟，突然发现一道疑似错题，手忙脚乱了 5 分钟也没能确定正确答案，但是就是看之前写的那个越来越不顺眼。
+
+那么这个时候就叫**考场的生死抉择**。那面对这种情况，你选择改还是不改？
+
+这是我们经常会在大型考试高压之下遇到的情况吧。那么你的选择是什么？一般人是不是都会改了？**到最后那往往是当我们改了，我们就错了。**
+
+## 一、回忆这个肾上腺素爆棚的时刻
+
+现在让我们来回忆一下，考试中的这个肾上腺素爆棚的时刻。
+
+一场考试，你已经早早地做完了试卷，在那里无所事事、悠然自得。但是当老师说还有 5 分钟交卷的时候，你突然无意中瞥到了某一道题的选项，**好像不是那么的正确、不太合理**。这个时候你大脑的警报是不是猛然地拉起？
+
+于是 5 分钟疯狂地进行推理，也没能确定另外一个选项到底对不对。那么在经历了无数次来回改动之后，**在考试的最后一秒钟，还是选择了划掉原本自己填的答案，改上了新答案**。
+
+考完试一对答案怎么样？**发现自己第一次填的就是对的。**
+
+那么为什么会出现这样悲惨的情况？特别是有一些蛋宝们在听完我的"无铁证不改"这个原则之后，还是选择在这种抉择时刻改掉了答案。
+
+> **这个情况真实地发生在我在线下带的兵去年的中考里。这个孩子就是因为改动了数学选择题的最后一道，导致离梦想的高中就差了一分，就折在了最后这一秒钟的改动上。**
+
+那么为什么会出现这样的情况？是不是要分析一下原因？在这个时刻我们心里到底在想什么？这是一件非常有趣的事情。讲一讲它和一般改错的区别。
+
+## 二、五个心理原因
+
+### 原因一：倒计时的紧迫感
+
+最后时刻是不是有一个**倒计时的压力**？
+
+我在很早的时候讲执行力的时候，我讲过一个非常着名的战术叫**五秒启动法**。我特意强调了，就五秒一定要是**倒计时**。为什么？因为**倒计时一旦结束，我们就会想要做一些改变，就会有一种心理上的紧迫感去驱使我们行动**。
+
+那么这个东西，交卷前 5 分钟，这 5 分钟是不是就是倒计时？**这就是为什么你们会在最后一秒做出了改变。** 即便是在心里面前面 5 分钟都坚持住了没有改，但是最后一秒你们变了。
+
+这是第一个原因，来自倒计时的紧迫感。**而时间一到，你就想动。**
+
+### 原因二：过度纠偏（高压下的疑神疑鬼）
+
+第二个，在这样的紧迫的心情下，你就会**疑神疑鬼**。
+
+你们本来的平静的心态就像那湖面的倒影一样，是不是把倒影反的非常的清晰？你看自己、看这个世界都是波澜不惊的，都是原本的样子。但是在这种压力下，相当于狂风暴雨，那那个水面还够平静吗？不平静了吧。
+
+不平静，那水面反映出来的东西还是真实的样子吗？不是。所以你看什么都觉得拿不准、不确定。
+
+有时候这样的题在平时做，在我们心态正常的时候来看，是不是一清二楚？但是一考试就觉得好像有点问题。所以这个叫**我们大脑的过度纠偏的心理**，这是高压导致的结果。
+
+### 原因三：疲惫导致判断迟缓
+
+第三个，当你已经做完了一整张试卷的时候，到了那最后一秒已经**非常的疲惫**了。这个是我们有理性吗？有，但是它也非常的迟缓。所以它就容易去做出错误的判断。
+
+### 原因四：遗憾厌恶
+
+第四个，这个也是一条关键。为什么我们最后一咬牙改了？因为我们总是会想：这个错误我在最后把它锁定了，我已经找到他了。**如果因为我没改，导致这个题能拿的分没拿到，多么遗憾的事情啊。**
+
+这个叫**遗憾厌恶**。我要没找到它，那无所谓；但是我已经锁定它了，结果却没改过来。会不会有这个心理？
+
+那这个是不是也是重要的原因之一？这个也是为什么你们在听了我的无铁证不改之后还改。是不是不想给自己留遗憾？
+
+特别是越大的考试越是这样。为什么平时不这样，到了中考、高考容易出问题？**太在乎那个分了，太想拿到手了。**
+
+### 原因五：成功的幻觉
+
+第五个，**成功的幻觉**。
+
+这种情况往往出现于在推导新的选择的时候，**非常的通畅**——只是因为没有时间把它推完了，所以直接改上了。
+
+刚才讲了，因为在过度纠偏的情况下，你看原来的选项是不是越看越觉得不对劲？而新的推理过程呢，我只是因为没有时间推完，但是在有时间的这段里面，我推的都是对的，所以我就会**默认后续推过来一定也是对的**，那我就把它改了。
+
+这就是和一般改错的区别：
+- **一般改错**两难的选择，是因为我觉得哪个都推不到底；
+- **但是这个**呢，我推不到底是因为时间不够了，有情可原，所以我认为这个就可以改。
+
+是不是常见的心理？那么这个情况就会导致我们在最后一秒把本来能拿到的分**拱手相让**。
+
+## 三、永远不变的原则：无铁证不改
+
+我还是那句话——考试的原则什么原则？**无铁证不改。**
+
+为什么这些都不成立了？对于一场考试来说，你到最后在这么多种复杂的情绪的裹挟下，和你一开始非常理性、平静地拥有着充沛的精力下，做的选择能一样吗？哪一个更可信一点？
+
+所以这些东西一律不影响我们的"无铁证不改"。
+
+特别是——**最后一动就错。**
+
+> **记住，这句话是给你们未来中考、高考讲的：最后时刻一动就错。情绪太复杂了，太多了。**
+
+## 四、最后 5 分钟应该干什么？
+
+那么最后 5 分钟就不要再做任何这样的变动。那有的蛋宝问说："那 5 分钟干什么呢？我总不能在那干耗着等死吧？"不，我们可以有一些选择。
+
+### 第一：检查答题卡
+
+检查一下你的答题卡有没有涂错，你的姓名和你的准考证号有没有涂好。
+
+**不要觉得这是一句老生常谈。** 昨天视频的评论区里面不少讲涂错了的吧？那我说了，**考试技术平时训练**。你想把这样的习惯带到中考、高考里面，平时就养成检查的动作，你到了那一天你才会下意识地去干这件事情。
+
+### 第二：检查有没有漏题
+
+看一看有没有漏下的题没有写。我相信一定有漏过题了，因为当年我也漏过。
+
+### 第三：检查答题卡填涂错位
+
+看一看在答题卡里面，你的题和你的选项和你填的内容有没有对上位，**有没有第五题填到第六题上去的**？常见吧。
+
+就干这个事，这个事就够你干 5 分钟的了。
+
+### 第四：检查错字错符号
+
+如果你还有多余的时间干嘛呀？检查一下有没有写错的汉字、有没有写错的符号。这些东西是**铁证**吧？这一定会找到铁证的。
+
+并且哪怕就是你在最后一秒看出来了，**也能百分之百给它改上**。那咱就干这个事情，**咱打有把握之仗，而不是在最后当一个赌徒。**
+
+## 五、把技术带到考场
+
+那么这个东西，把这个技术带到未来你们中考、高考的考场里面去。记住——
+
+> **要相信自己经过了长期的理性训练和肌肉记忆，拿下的结果就是我们的第一遍的答案，哪怕在最后也不要摇摆。**
+
+## 结语：本质是高压下的理性
+
+讲这个话题，其实它的本质就是——**我们在紧迫的短时间内、在高压之下、在有限的信息、模糊的信息条件下，还能不能够保持理性，做出一个最合适的选择。**
+
+这个东西不仅仅在考试里会有，**在未来你们的人生里，在你们面对事业上、亲情、爱情上、人际关系上，也会出现这样的生死抉择时刻——短时间、高压、信息不全**。那这个时候你会不会在这种压迫之下改变你的主意？这才是值得我们思考的问题。
+
+那么这就是这一期内容。我希望这一期能够真正地走到大家的心里去，在未来中考、高考的考场上真正地发挥出它的价值，不给我们的学业留下遗憾。
+
+我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>高考倒计时三十天，来不及？请你为尊严而战！</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 高考倒计时三十天，来不及？请你为尊严而战！
+
+> 学渣守护者 · 2026-05-05
+
+## 开场
+
+今天距高考还有 30 天，到了最考验心态的时刻。
+
+我知道最近大家纠结最多的问题就是——**到底还来不来得及**？这个问题会给我们制造大量的焦虑，并且随着考试倒计时的逼近越发强烈。
+
+那么今天 5 分钟的视频给大家解决掉这个心病，保证我们最后一冲到底。今天的题目就叫——**必败之战，请你拔刀。**
+
+## 一、把心理预期压到最低
+
+在百日冲刺那期里，我讲过——不要考虑来不来得及，只考虑今天干没干活。但是随着时间的逼近，这个思路好像不太管用了。
+
+那么我们现在应该拿出一个全新的心态来把心理预期压到最低。**我现在就可以告诉大家——来不及了，已经没有机会了，我们什么也改变不了了。**
+
+那知道了这样一个结果，你接下来会选择怎么做？是继续战斗还是直接放弃？
+
+如果大家对这个问题心存疑惑，那请现在思考一下——30 天之后当我们走出考场的时候，我们心里想的是：
+
+- 这 30 天我尽了全力，我不后悔；
+- 还是这 30 天我早早就放弃了，然后在出了考场之后的每个日日夜夜里面，都在懊悔"如果我最后拼一把，会不会结果不一样"？
+
+**这两个结局你想选哪一个？** 就这么简单。
+
+这就是现在，即便是我们知道了已经来不及了，但是**还要继续战斗的原因——这就叫无悔，又叫给自己一个交代，这就叫打完全场**。明白吗？这个心理预期先压低到这个份儿上，我们再考虑后面怎么干。
+
+带着这样一个心态，你就不会再被这个问题困扰。因为你知道，不管来不来得及，我都要继续战斗。**我战斗的目的不是为了考一个多么高的分、考一个什么样的学校，而是为了不给自己留遗憾。**
+
+明白吗？这种遗憾的感觉，我相信你们很多家伙在中考里面已经体验过一次了。那么你还想把它带到高考、人生的一辈子里面吗？
+
+## 二、每天提一分，就是来得及
+
+所以现在我们考虑应该怎么做事。**来不来得及，取决于最后你想要什么。** 你说我 30 天考上清北，我本来只能考 200 分，那是不是痴人说梦？
+
+但我请问——**30 天提一分有没有可能？** 没有人敢说没有可能吧。
+
+那既然是这样，请问——**100 分是不是由 100 个一分组成的？那 1000 分是不是也是由 1000 个一分组成的？** 那你怎么敢说提这一分没有用呢？对不对？
+
+**每天能不能给自己提一分？** 就这么简单。一分还不好办啊，不就是搞定一个理科的知识点吗？
+
+这就是百日冲刺讲的——**不要考虑来不来得及，只考虑今天做没做事**。当你不考虑来不及的时候，你就来得及了。这句话放到任何时候都应用，哪怕距离考试还剩下三天。
+
+## 三、决胜的不只是三分心态
+
+三天的时间能不能把我们的备考心态调整好？跟过我的老兵打过——去年期末、今年期中都应该知道，**状态对一场考试有多么大的影响**。
+
+我们讲**七分实力，三分心态**。这句话说得还是太谦虚了。到最后，决胜性的考试绝对不只是三分心态这么简单。
+
+- 如果你带着一个必败的心态、你带着一个低迷的心态进考场——你本身就紧张，你就恐惧，这样的心态会放大你的恐惧感，**你发挥的只会比平时差得多**；
+- 而你带着一副"我完全就是光脚不怕穿鞋的，我进去能换一个算一个，我就是要给自己的人生一份完美的答卷"——那我相信不只是三分心态这么简单。
+
+各位现在把自己的成绩乘上个 0.7，看看不带的三分心态能差多少；再乘上 1.3，看看当我们状态爆棚的时候，我们又能考多少？这个算法很不严谨，但是——**你相不相信？你相信他就有，他甚至会胜的更多；而你不相信，他就到最后一定会让你尝到苦头。**
+
+明白吗？**我们最后的 30 天是被自己打败的，不是被时间打败的。** 大多数情况下，我们的自责、内耗情绪随时伴随着我们，而在最后他格外的严重，对我们的影响格外大。这就是为什么明明很多人有改变命运的机会，但是从 100 天、50 天、30 天，最后十天、五天、三天，他都把握不住。
+
+## 四、每一天都是独立的一天
+
+所以接下来应该怎么做？是不是**每天把它当成独立的一天来看待**？
+
+从 100 天开始就是那个样，到了现在还是那个样——每天都是独立的，每天都有自己的计划，都有自己的收获，就这样心平气和地等到上战场的那天。
+
+## 五、为尊严而战——拔出你的刀
+
+这里最后讲——如果我们现在特别差，我们知道不管付出再多的努力也拿不到回报了，就是真的来不及了。
+
+那因为这场战斗必败，但是你**依然敢于拔出你的刀，向敌人迎头痛击**——那这是一种什么？这是一种精神。
+
+这种精神它不仅仅在你的高考里会体现出来，**更在你的人生里**——在你未来遇到所有的困难的事情的时候、遇到所有的那些看似不可能完成的任务、那些无人能做到的奇迹，但是你也有这样的精神，你就能做到。最起码你没有逃。
+
+很多时候人这一生为什么会失败？就是因为**在该拔刀的时候，他选择了逃跑**。这世界上大多数失败的人都是这个样子——明明有很多机会，只是这些机会看起来很难获得，他就跑了，他就逃了，他就害怕了。
+
+这里讲，害怕是人的本能，但是**我们的勇气不允许我们退缩**。我们就是手抖着也要把那个刀拔出来。我们知道拔出刀也改变不了我们必死的结局，但是**如果不拔刀，是不是太窝囊了？连基本的尊严也没有。**
+
+那么如果你现在已经知道无力回天了——**今年的高考请为你的尊严而战**。当你带着这样的心态的时候，你就不再是一个被别人和自己瞧不起的学渣，**而是成为了真正的勇士**。
+
+所以现在——
+
+- 不要内耗，不要自责，停止你的一切负面情绪，停止你的一切胡思乱想；
+- 把你的心理预期压低；
+- 把每天都当成单独的一天去对待。
+
+这个是我们在最后 30 天里面要保持住的思路。
+
+现在请问你还纠不纠结来不来得及？下次脑子里再冒出这样的想法的时候，告诉你的大脑——**我要给我自己一个交代，我要有尊严地战斗，即便是我知道此战必败。**
+
+## 六、具体的复习策略
+
+那么具体的复习策略——
+
+- 如果你现在手里有录播课，第十场、第 16 场，把它吃透，做好笔记，马上去行动起来。
+- 没有录播课的，大音符一直卡我们上不来，没关系，**小红书**马上行动，不要等，就这两场就让你把录播课拿回来。
+- 如果说我实在就是没有录播课，来**短视频性价比复习**，这里面能够大概替代掉录播课 1/5 的内容，能够让你先有一个暂时的方向。我们不需要方向多么精准，先动起来。
+
+这里是我们的复习策略。因为后面还有很多内容来讲，所以今年中高考前，也许我不会再出非常详细的复习方法，这就是为什么让你们尽快去小红书把录播课拿下来。
+
+## 结语：必败之战，请你拔刀
+
+那最后我们讲为什么这期的题目叫"拔刀"。
+
+它指的**绝不仅仅是中考、高考这样一场小小的考试**。我们的态度更是未来——我们在翻过了这座山进入了社会之后，你会遇到更多的让你无奈的事情，让你感到自己渺小无力的事情，让你感觉基本无法实现的东西，你会感受到那种深深的无力和痛苦。
+
+那请问此时此刻你该做出什么样的选择？面对必败之战，我们可以选择逃避，也可以选择冲锋。那么此时你准备怎么选？
+
+> **必败之战，请你拔刀。**
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>又笨又懒基础差还想逆袭？有没有这种好事？做对这一点，还真不是不行</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 又笨又懒基础差还想逆袭？有没有这种好事？做对这一点，还真不是不行
+
+> 学渣守护者 · 2025-10-09
+
+## 开场：什么阻碍了你的逆袭？
+
+每当我们立下宏图大志，准备在新的学期或者新的假期去做一番大事业，给自己的对手们一点颜色看看，让老师们知道我们自己有多么大的能力——往往最终都以失败告终。
+
+那什么阻碍了你的逆袭？
+
+- 是你不够勤奋吗？
+- 还是你发的愿不够大、决心不够强？
+- 还是你不够聪明？
+
+都不是。
+
+那么接下来就是我要开这期视频的主要目的——**差在哪里了？学习方法。**
+
+今天我们单开一个系列。这个系列老少皆宜，不论你是小学、初中、高中、大学还是幼儿园，都能够给你们提供一些好的建议和思考，包括未来去工作之后。
+
+## 一、故事：吃毒芸豆考全校第一的神话破灭
+
+什么阻碍了你的逆袭？还是老规矩，给大家讲一个我自己的故事。
+
+很多同学都听过我讲这个——初中的时候，**吃毒芸豆中毒，在家躺了一周，回学校联考考了全校第一**的故事。从那以后，我就认为自己天赋异禀，我认为自己就是学习奇才。大家口中的"学神""学霸"都不足以来满足我内心的这种成就感。在家玩了一周电脑，结果回去考了个全校第一名——那不是天赋异禀吗？
+
+但是后来这个神话、我这种美好的幻想，被一个**突然出现在我生命中的男人**打破了。
+
+一个什么男人呢？是我的挚友、我的好朋友。这是我们班的倒数第一，一个不学无术的纨绔公子哥、小胖子。
+
+这个家伙，当时在我们流行帮扶制度的大环境下，那第一名自然和倒一成了同桌嘛。成了同桌之后，我惊奇地发现：在学新课、学新知识的时候，**他做题竟然比我快**。这种挫败感非常的强烈——在他好好听课、认真学的时候，他做题竟然比我快，甚至做得比我对。
+
+那么这个就说明什么？说明当年我学习成绩好，**跟聪明沾不上半毛钱的关系**。
+
+那么有时候我们就需要好好考虑一下：在初中阶段，智慧真的是影响成绩的关键因素吗？有没有其他的可能对于提高我们的成绩有帮助？那么那些看似成绩差、比较笨的孩子们，有没有逆天改命的机会？**答案完全是有的**，特别是初中阶段。**初中的知识并不需要太多的智商。**
+
+## 二、学生的三种类型
+
+那么在这个教学过程中，我把我接触的孩子大致可以分为以下三类，同学们可以看一看自己属于哪一种：
+
+### 1. 天赋型
+
+如果放到打游戏里面（我现在比较喜欢打游戏），这个天赋型就**开挂了**——开个挂玩的，或者是**氪佬大金**，氪金的嘛。这种的没有太大的讨论的必要，这种基本是无敌的存在。
+
+### 2. 勤奋型
+
+勤奋型非常常见。是不是就**肝呗**——挑灯苦读，是不是就是肝帝、非常内卷？卷毛。
+
+### 3. 方法型（版本答案）
+
+那么什么是方法型？放到打游戏里，就是一些非常喜欢思考、讲究策略战术的——这个就叫方法型。
+
+> 在我的认为里面，**方法型就是目前中学阶段的版本答案，是大家目前最好的出路**。
+
+## 三、磨刀不误砍柴工
+
+那么回到题目，这是一个已经被大家谈烂了的话题，但是我还是要拿出来重新说一遍。这个东西是我认为应该要做在所有的工作前面的，而不是你现在欠下多少知识点、想着抓紧时间去补。
+
+有一个著名的教育家讲过一句话叫什么——叫"**工欲善其事**"，下一句啥？有人知道吗？"**必先利其器**"。这句话是谁说的？不是我说的，我没有这么高的文化。这句话说得太精辟了，这句话是我们的**至圣先师孔老夫子**讲的。这个孔老夫子的教学能力没人能质疑吧？
+
+工欲善其事，必先利其器。这个"器"是什么意思？就是**工具**的意思嘛。是不是就咱们这个俗语讲的"**磨刀不误砍柴工**"？
+
+也就是说，我们在立大志、发宏愿，开始准备寒窗苦读、逆天改命之前，是不是应该**先优化一下我们的武器**？
+
+很多同学们在上了初中、上了高中或者上了大学之后，适应不了、衔接不过来，觉得非常疲劳，往往是因为我们**把过去的武器带到了现在**。不同的学习阶段，我们要采用的学习策略和方法是完全不一样的。
+
+## 四、学习方法到底是什么？
+
+那么我要强调的是什么？这个**学习方法一定不要把它当做一个模糊、笼统的概念或者口号**。虽然我们家长老师成天讲"学习方法、学习习惯"，是不是有时候没有人给咱们明确地指出来——到底什么是学习方法？我们怎么去改进？
+
+那么学习方法讲细一点，可以分到哪些部分呢？
+
+- 平时我们是怎么**预习**的？
+- 上课是如何**听课**的？
+- 考试前是怎么**复习**的？
+- 考完试我们是怎么对待我们的**试卷**的？
+- 包括平时我们是怎么去**写作业**的？
+
+是不是不同人有不同的处理方法？那么这些不同的处理方法，最终导致了不同的乘积——**这个东西就叫学习方法**。
+
+而学习方法经过我们长时间的积累，形成的就叫**学习习惯**。这个最终决定了我们的位次。
+
+> 这就是为什么从初一到初四，很多时候学习好的一直名列前茅，而学习差的同学们呢永远在后面吊车尾。差的是勤奋和天赋吗？并不是。差的是这个东西。
+
+## 五、本系列预告
+
+那么接下来出的一系列的视频，我就会就我自己当年的学习方法以以下五点逐一展开，给大家作为一个参考。
+
+这里我要强调：**每个人不同性格、不同天赋，他们擅长的不一样。那么不要去照抄任何人的学习方法。任何学霸的思路都只是作为一个参考**，最终我们要集思广益，得到一套属于自己的合适的学习方法。
+
+那么在真正的逆袭之前，把这个武器准备好，我们的逆袭才能够顺顺利利。
+
+那么下一期视频我就第一点——**预习**——给大家提供一下我的思路以供借鉴。
+
+好，咱们下课。
+
+> 传说一键三连，为猫神续杯，成绩就会像这杯水一样水涨船高。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>写作业又累又枯燥？试试"邪修作业法"，戏精上身停不下来</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 写作业又累又枯燥？试试"邪修作业法"，戏精上身停不下来
+
+> 学渣守护者 · 2025-12-08
+
+## 开场
+
+有一种非常邪门的高效作业法，它不仅能够加快我们进入学习状态的速度，而且能够极大地延长我们有效作业的时间。
+
+我一般不太喜欢用"邪修"这样的题目作为我视频的主题，但是这一招在我第一次遇到他的时候，它实在是邪得让我终身难忘。所以破一次例给大家分享一下——从我小学那会儿深受其害的**戏精上身学习法**。
+
+## 一、我是怎么了解到这个技术的？
+
+当年我的身后坐着两个学霸，而小学那会儿我还是一个不折不扣的学渣，连英文有多少个字母我都分不出来。但是那两个学霸，每次都能在考试里考出非常高的成绩。
+
+与一般的学霸不同，他们是十足的话唠。每当写作业或者上课的时候，我总能听到两个人一直在嘀嘀咕咕、自言自语。我到现在都能记得，我左边的家伙一直在重复一句话——叫"有点意思啊"。而我右边那个家伙更该死，他一直在叽里咕噜地说着一些日语。就是这样两个神经病，每次考试都能考出非常高的成绩。后来我实在忍不住去请教他们，于是就得到了这样一个技术。在实战中，我发现非常的好用。
+
+那么这期视频我们就重点来讲讲**戏精上身的操作办法，以及它背后的逻辑，还有防出戏的最佳策略和有奇效的一个场景**。
+
+## 二、戏精上身的操作办法
+
+### 第一步：选一个人物
+
+当我们在写作业开始之前，先把自己想象成某一个人物。什么样的人物都可以——不管是你们喜欢的历史角色，还是看的动漫小说里面的人物，或者是打游戏喜欢的 NPC 或者是主角，或者是现实里面真实存在的你的偶像都可以。而且不管他是一个正派还是反派，完全无所谓。
+
+### 第二步：人物要有鲜明的特点
+
+这个人物一定要有鲜明的特点，最重要的就是**他要充满了斗志**。刚才为什么讲正派反派是无所谓的呢？因为往往在很多情况下，反派的斗志比正派更充沛，反派的抗挫能力、解决问题的能力比正派更强——在一些动漫电视剧或者游戏里。所以只要你喜欢的人物，只要他充满斗志都可以。
+
+然后他一定要有一个自己的特殊的能力，异于常人。要把这项能力深刻地印在你的脑海里。因为你喜欢他，所以是不是非常的容易？他还要有做事情的风格和习惯，是不是提前把这些东西了解好？
+
+### 第三步：明确做事目标
+
+明确你的做事目标。今天晚上的作业就是你要去完成的挑战，是你的秘密行动，或者是你某一个强大的对手。
+
+这在干嘛？**这是在进行代入的过程。** 不要认为这个事情很中二很傻。当年那两个家伙坐在我后面，一个一直在讲"很有意思啊"，一个在另一边说鸟语，烦得我头都大了，但是他们完全沉浸在自己的世界里面了。不要去管别人怎么看你，特别是当你们晚上或者自习自己在那里写作业的时候，不需要在意别人的感受，在不打扰别人的前提下，先把自己带入到这么一个场景里面，实现戏精上身。
+
+## 三、戏精上身后的感觉
+
+一旦你进入了这么一个状态，你会有一种什么感觉？你会感觉你在写作业的过程中，**就像是带着使命感去执行任务**。
+
+如果不好理解的话，再举一个具体的例子。后来我偷学了这招，我就总想把自己想象成一个**带兵打仗的指挥官，攻城拔寨**。什么叫攻城拔寨？我总是习惯于把作业分割成不同的区域、不同的部分（其实就是教你们列计划里面的 1、2、3、4，一条一条写出来）。只要我完成一个部分，我就会在它对应的地方插上一面旗帜。
+
+这是一种什么感觉？这叫**征服感**。当把旗帜插满的时候，你会不会有一种满足感？而当你的版图上四个旗子都插满了，只有这一个没有插上旗子，有没有强迫症？想不想把最后这个事办了？
+
+为什么我讲戏精上身能够极大地增强我们的学习时间？强迫症啊，是不是人性？我就一定要把这个事也办了。如果你代入的角色是一个特工，你是不是想解密所有的秘密情报？而如果你代入的角色是一个医生，你是不是想把每一个坏掉的零件、坏掉的躯体都给他修好？
+
+**把繁重的任务化解成你要攻克掉、要征服他、要挑战他的对手，你会在这个过程中获得一种极大的满足感，而且这种满足感会推动你完成到最后一步。**
+
+## 四、背后的逻辑
+
+它背后的逻辑其实非常简单。
+
+### 1. 主动学习
+
+我们是不是一直在强调主动学习？那么当你代入到这个角色中的时候，你是不是就是主动地去完成任务，而不是被迫的、被要求着写作业？
+
+### 2. 兴趣的力量
+
+第二个，为什么要选一个你喜欢的人物？**我们永远不要低估了兴趣的力量。** 当这个人附到你身上的时候，你会感觉你的身体充满了能量、充满了斗志。为什么？因为你喜欢，你站在他的视角去完成他的任务。这个就要**用兴趣来增加你的专注度和耐力**。
+
+### 3. 代入感降低启动门槛
+
+第三个，我们在执行任务或者去征服全世界的过程中，是不是会有一种满足的代入感？这种代入感就会快速地让你行动起来，从而**降低你的启动门槛**。为什么讲能够快速地进入学习状态？代入感强啊，气氛都到这了，是不是就要马上行动起来了？所以你的起步会非常的快。
+
+那么这个就是来自于我小学时代的**戏精上身学习法**。
+
+## 五、注意事项
+
+### 1. 防跳戏
+
+它有两个需要注意的事项。第一个，演戏嘛，扮演人物是不是要防跳戏？跳戏有两种：
+
+- **第一种：被打回原形了。** 比如碰上强大的对手，特别难的题目。
+- **第二种：碰上了一些让你浮想联翩的题目。** 是不是就在"我打断"的那章里提到过了？你本身就演着戏，你就进入了另外一个世界，完全忘了自己还在写作业了。
+
+对于这两种办法，有一招非常管用——之前提过吧，哪一招？**卡时间。** 写作业嘛，你一定要有这个意识。而且卡的要怎么样？**相对宽一点**，给自己一些回旋的余地，也让自己保持那种领先的感觉。老技术不能忘。
+
+### 2. 对哪些情况有奇效
+
+第二个，戏精上身作业法对于哪种情况有奇效、立竿见影的效果？写什么样的作业的时候特别有效果？**枯燥的任务。**
+
+- 比如说抄写类的
+- 比如说简单的计算
+- 比如说重复性的背诵
+
+在这种情况下，一定要尝试着把这种策略打出来。
+
+## 六、关于"作业的艺术"
+
+最后再讲一个非常重要的事情。我有一期我非常喜欢的上古神作，是我的前几期视频，叫**《作业的艺术》**。这一期一度在我的置顶上盘踞了很久，它是所有作业方法的统一指导性视频。
+
+那么这篇也许是因为讲得过于真实，不太符合旋律，所以出现了违规。违规之后我就把它隐藏起来了。这绝不是说我准备把这种强干货扯片撤下来，加到以后的录播课里——不会。放心，所有的公开视频，你们未来都能够一直看得见。这个我在之前的视频有提到过，**我不会把公开的视频撤掉改成录播课**。
+
+那么既然因为过于真实出现了违规，后面我就再讲一期更真实的**《作业的艺术 Pro Max》**，让所有的家伙们都知道，作业这个东西到底应该怎么写。
+
+## 结语
+
+那么今天讲的这期**邪修作业法——戏精上身**，借着这个枯燥的周一晚上，是不是在我们的作业中去实践起来？选择好一个你喜欢的角色代入进去，马上干吧。
+
+> 干永远比不干强。
+
+马上去实践起来。我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

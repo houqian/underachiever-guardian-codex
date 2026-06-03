@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>如何拥有超强的学习能力——有效重复！</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 如何拥有超强的学习能力——有效重复！
+
+> 学渣守护者 · 2026-03-12
+
+## 开场
+
+你相不相信有一种神奇的学习方法，能够让你拥有持续不断的动力、过目不忘的记忆力、指哪打哪的学习方法？你相信吗？
+
+不相信就对了，因为它根本不存在。既然知道它不存在，为什么还指望听一节课就会做题，做两道题就能考好？试学一个方法就马上能够药到病除，状态调整好了一次就永不复发呢？
+
+今天聊一聊学习过程中绕不开的步骤——**重复**。昨天在你们师母那期视频里面提到了**"没有天赋，那就重复"**这句话。
+
+我们都知道应该去不断地重复记忆知识点，但是很少有人告诉我们：除此之外，具体应该怎样去高效地重复？除了重复记忆之外，我们还能重复什么东西？
+
+有些话如果不深挖，它只停留在表面含义，那它更像一句鸡汤，而不是具体的方法论。是这样吧？那么今天这期讲透它。
+
+## 一、什么叫高效的重复
+
+我们首先讲一下什么叫高效的重复。
+
+**重复并不是我们一般意义上理解的把一件事情不带脑子地干上无数遍**，这种叫**盲目的劳动**，在进行机械的重复，这个不是我们提倡的。
+
+我们提倡的叫**精准的进化**——虽然都是一直在干这一件事情，但是我第二次做的一定要比第一次好，要比第一次拿到更多的收获。
+
+那么精准进化和盲目劳动之间差了个什么东西？记住，这二者之间有一个关键的差距，多一个步骤叫**反思**。
+
+> 所谓的"没有天赋，那就重复"，不仅仅是不断地做一件事情，而是做一遍想一下，做一遍想一下，这样一个循环的过程。
+
+我们只强调了重复，而不强调反思，那就是在做盲目的机械劳动。能不能理解？这是关于重复的第一条——如何区分低级的重复和高效的重复。
+
+## 二、除了知识点，还能重复什么？
+
+那么讲一下，除了重复知识点之外，我们还能重复什么内容？
+
+### 1. 重复知识点（训练量和语感）
+
+在知识点上，我们在理科里面喜欢强调一个什么东西？叫**训练量**。这是不是我们经常能听到的词汇？我们做题目如果不以训练量为基础，那么在考试里面就很难发挥出稳定的水平。是这样吗？
+
+而重复这个过程在文科里面体现在哪里？体现在它的**语感**上。这是不是都是老生常谈？
+
+### 2. 重复尝试方法
+
+重复的意义除了体现在知识点上，还体现在我们研究一个具体的学习方法上。
+
+在平时讲方法的时候，我经常给你们讲：**不要因为做了一次尝试没拿到结果，就觉得一个方法没有用或者不适合自己。** 方法是在实践中摸索出来的。所以这里叫什么？叫**重复尝试**。
+
+重复尝试研究的是什么东西？一个普适性的方法往往是一个标准的理论，这个理论就像一个圆球一样，不见得符合每个人的实际，因为我们每个人的学习情况都不相同。所以我们的实际情况可能是一个不规则的形状。那如果想要让圆球把不规则形状覆盖掉，是不是需要不断地修剪它，把它修剪得基本上一模一样？这个过程就是我们不断尝试的过程。
+
+比如说在往期的视频里教过你们怎么做计划。那做计划一开始因为拿不准，导致给自己定的目标太大，根本启动不起来，计划失败。那下一次是不是就应该相应地把计划调得小一点？结果又因为把计划整得太小，做完了之后毫无价值感，那下一次是不是应该把计划做得再大一点？
+
+这样不断反复、不断摸索的过程，是不是就相当于在拿着理论去对你的实际情况，在为这个五角形去勾这些边框？能不能理解？
+
+### 3. 重复磨练反思能力
+
+那同样的，对于我们的反思能力而言，并不是大家都天生就有着完美的反思能力。
+
+我们一开始不会反思，所以晚上睡觉前做了一场复盘，发现越复盘越烦，心情越差，搞成内耗了。那这个时候下次我们就要提醒自己，应该多想一点正面的积极的事情。结果第二天晚上想的全是好事情，把自己整得心浮气躁、心高气傲，那是不是就应该再冷静下来去想一想我们可以优化的地方？
+
+**在两个极端之间不断地做平衡**，是不是就是去打磨实际和理论中间的这个差距？能理解吧？
+
+所以这是对于方法的意义——叫**寻找实际情况和理论之间的配合度**。
+
+### 4. 重复磨练状态
+
+那么重复对于我们磨练自己的学习状态也有着很重要的作用。这里记住四个字，叫**重复磨练**。
+
+我们都知道**状态是对学习影响最大的因素**。而想要有一个持续稳定的状态，是不是不可能？因为状态受到很多因素的影响。那我们在这个不断磨练状态的过程中，锻炼两个字，什么呀？叫**自己的韧性**。
+
+举一个最常见的例子：考试考砸了，这是不是我们经常容易状态出现波动的时刻？那如果你是第一次出现这种情况，你调整的过程是不是会非常慢？但是如果你出现的次数多了，并且你每次都在试着做调整，那你是不是就能很快地发现影响你的因素到底是你自己的自责、是同学的嘲讽、家庭的压力，还是那一份排名？
+
+找到这个点，下一次针对性地带着问题再进行重复，是不是就一定会比上次更快？这就是为什么我经常讲——
+
+> 高手是你调整的速度要比别人快。
+
+## 三、师母讲话紧张的例子
+
+另外昨天你们师母发的那些视频讲，第一次成为自媒体，当着百万人的面、当着你们的面讲话，非常的紧张。
+
+我说了，**讲话紧张就一个原因——重复的不够多**。有两个思路：要不然就是你每天不断地重复地讲，要不然就是你总是在讲那些你重复过无数遍的内容。是这样吗？
+
+所以你们可以观察一下，等到你们师母更到第十期视频的时候，你看看他还会不会有半点紧张——一定没了。**这就是重复的力量。**
+
+## 四、卖油翁的故事
+
+在初中的语文课本上有一篇让我印象非常深刻的文章，叫**《卖油翁》**，都学过吧。拿这个油壶，拿这枚铜钱放在口上，那个油能够顺着铜钱的孔一滴不落地滴进去，是不是非常的厉害？
+
+那那老头说了句什么话，我记到现在——**"无他，唯手熟尔"**。是不是没有什么任何其他的东西？只要你重复得足够多就好了。
+
+只是这里我们给它优化了一下，叫什么？叫**一定要每次做一个反思，再进行下一步的重复**。是这样吗？
+
+## 结语
+
+所以如果此时此刻你对知识点存在着模糊，对某些学习方法摇摆不定、拿不出主意来，你的状态一直处在低迷之中，是不是应该马上实践起来？
+
+知识点记不住、方法使不明白、状态调整不好，这都是非常正常的人之常情。**关键是你做事情的频率够不够高。**
+
+最后记住：
+
+> 在任何事情没有重复到一定次数之前，永远不要认为自己或者是这件事情不行。
+
+想不明白那就去干，现在马上行动起来。好，我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

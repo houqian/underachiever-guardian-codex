@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>考试焦虑症？复习无从下手？教你最后一弯绝地翻盘</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 考试焦虑症？复习无从下手？教你最后一弯绝地翻盘
+
+> 学渣守护者 · 2025-10-13
+
+## 开场：被自己打败的人
+
+我发现你们有个什么心态？经常容易听到别人聊一些知识点或者自己的困惑的时候，哎，无意中发现自己也不会，好了，心态崩了。
+
+跟过我的都知道，我一直强调——**中考只是一场考试，它不是考你所有的课本**。那么但凡是考试它就有个轻重缓急。当年我自己总结不了这么清晰的一套东西，但是我知道考试前就要看错题，这个是万年不变的真理。
+
+> **在面对中考的压力的时候，很多人不是被考试和别人干掉的，是被自己的放弃情绪打败的。**
+
+都有机会。不管你现在还剩下几天的时间，把注意力放在自己身上——还是那句话，**学习是给自己学的**。
+
+## 一、我当年的考试焦虑心路
+
+讲一讲我自己当年这个考试前的心态。其实在这个初二之前，我一直都是一个非常快乐的小男孩。那从什么时候每次考试我都非常焦虑呢？就从**初二那次我考了全校第一以后**，我每次考试压力都非常大，我都很痛苦。
+
+这痛苦的来源主要是两个方面：
+
+1. **对于名次的焦虑。** 我相信很多学习好的同学们都深有体会，对于名次的焦虑，害怕别人超过自己这种痛苦。
+2. **考试前总觉得别人比自己复习得好，总觉得别人准备得比自己充分**。特别是看那些女孩子勤奋的埋头苦干，然后我们自己又感觉没怎么努力，觉得下次考试一定考不过人家这种心态。
+
+这种心态让我们这个考试变得非常痛苦。
+
+你像我们当年这个考试频率还很低，大概一年有两次吧，期中和期末吧。**那现在大家高频率的考试，动不动月考、周测，人都考麻了。** 那如果我们没有一个好的应考策略的话，那我们的学业生涯就会充斥着痛苦和焦虑。
+
+所以这次我们就讲一讲考试怎么去应考——不管是平时的小考、期末，甚至是中考。
+
+## 二、考试的组成：七分实力 + 三分心态
+
+那么考试它的组成成分是什么？影响我们考试成绩的两个方面是什么？是不是**七分靠实力，三分靠心态**？无非就是这两个板块嘛。所以我们备考就是从这两个方面来给我们自己的水平做一个提升。
+
+## 三、提升实力的三大办法
+
+首先讲一讲怎么样去把我们的实力搞起来。
+
+### 办法一：盯错题，不要大面刷题
+
+我非常反对大面地去刷题，**特别是考前，特别是考前**——不要去大面地刷题。那去找什么题呢？**搞错题。**
+
+这个就非常考验我们平时的积累。这个错题不管你们用什么办法把它留下来，**考前是不是都是一个宝藏**？因为每一个错题，它背后代表的是不是我们知识点的漏洞？
+
+那么这个东西就是考试前最重要的。这也是我当年一贯的策略。当年我自己总结不了这么清晰的的东西，但是我知道考试前就要看错题，这个是**万年不变的真理**。
+
+#### 我整理错题的办法：夹在课本第一页
+
+那么说到错题了，你们平时是怎么整理自己的错题的呢？是找一个本子把它抄下来？还是从学案里剪下来？
+
+这里我提供一下我自己的思路。像当年和我玩得好的都知道，**我学生时代的课本是没有皮的**。为什么没有皮？因为我总喜欢把这个学案夹在这个课本的第一页。那么加多了之后，是不是它这个就会顶起来？顶起来慢慢地课本第一页就被顶掉了，就断了。那断了之后怎么办？第二页；第二页完了怎么办？第三页。一页一页往上顶。
+
+结果就导致我这个期末，我的这个书翻开第一页就是讲知识点，什么封皮啊、目录啊一概都没有。这是我当年整理错题的一个办法——**把做过的学案、试卷统一加在课本的第一页**。你这样就不会丢了。考试前是不是就可以拿出来一个个看？
+
+为什么我这么干？还是说**效率为王**。上节课我讲了效率很重要。我并不排斥和反对咱们去把错题抄下来或者剪下来去贴到错题本上，这样显然是更清晰的，并且在抄的过程中你们也会对这个题目有更新的认识。**但是我认为太慢，速度太慢了。**
+
+特别是高中了，我们要考虑到高中的问题。在初中就去展望高中，把好的学习方法一脉继承下去。**高中你有这么多时间抄题吗？还是说有这么多时间去捡手工？**
+
+这里我不排斥，如果你觉得这个方法可取、对你来说合适，没有问题。但是我更提倡，或者说我自己更喜欢把这些错题统一地整理起来。有的同学用一个文件夹也很好，有的同学像我一样夹在书里面也没有问题。**但是切忌把这些学案乱丢乱扔**。那平时不上心，考前不就傻眼了吗？在需要这些错题的时候，你的备考的这个环节就没了。
+
+这个非常重要。不管用哪种办法把你的错题保留好，这是考前的复习的核心。
+
+#### 不仅看错题，还要看"画圈"的题
+
+那么除了看错题之外，我还要特别强调一点。线下课同学们，我要求你们在做题的时候**在做的过程中就把拿不准的题目用圈圈出来，把它题号圈下来**。
+
+这是在干嘛？防止有一些题目你明明拿不准，但是还是蒙对了或者做对了。那么对答案的时候，你是不是就跳过去了？
+
+打成个圈是什么意思？**是我拿不准。** 那么这种带圈的和错题没有区别，**它背后反映的都是你知识点掌握不牢**。
+
+所以最后呢，除了看标红的错题之外，还要看我们日常的学案、试卷、练习册里面**画圈**的题目。这一点很重要，要养成好的习惯——拿不准的题目打上个圈。你们平时写作业的时候也可以顺便把这些题的解析给搜出来。**圈和错题和标红是一个级别的东西。**
+
+### 办法二：补断层
+
+然后那么有些同学说我看完错题了怎么办呢？我去翻书吗？还是看知识点整理的手册？**都不是。**
+
+特别对于成绩差的同学们来说，重点攻哪个点？**断层。**
+
+在考试的范围里面，总有你非常薄弱的地方。那么考前属于大家自己的复习时间，是不是就应该去找到这些断层重点突破？
+
+因为你像平时的考试，它的范围就那么大，那如果你存在一个断层，可能就会掉很多的分了。所以这个断层平时没有时间去弥补，考试前就是个很好的机会——**哪一章、哪一节、具体到哪个知识点，把它找出来，针对性地看例题、做训练。**
+
+### 办法三：抓重点、卡范围
+
+第三个，任何考试它都是有一个范围的，所以我们是不是要去注意它的范围？这点很容易被忽略。**不要去做一些无用功。**
+
+除了平时考试要注意范围，这里我特别强调，跟过我的都知道，**我一直强调中考只是一场考试，它不是考你所有的课本**。那么但凡是考试它就有个轻重缓急。
+
+为什么我能做到带着很多考化学的十天，每天两个小时打翻身仗，从十来分考到四五十呢？因为中考的化学只是一场考试，只是那一张试卷儿，**它涵盖的范围是有限的，它的重点是有限的**。
+
+所以你们要一定要学会去找到这场考试的要点。比如说 8 年级和 9 年级的化学哪个更重要？哪个在我们中考里面出现的频率更高？或者我具体一点说，酸和碱和水分子这两个板块，哪个在中考里出现得多？是不是一目了然了？
+
+> **备考要讲策略，一定要学会去抓它的重点、卡它的范围，抓住主干，抓大放小。这就是打翻身仗的要领。**
+
+而不是从第一章开始全盘复习。结合上第二点断层——你特别薄弱的点，这两个点就是你复习的重中之重。**要有明确的目的性，而不是漫无目的像一个无头苍蝇一样。**
+
+结合上这三点，你就会发现你的复习时间既充裕又明确的目标性。这也是为什么在我初中的时候，我总觉得大家很勤奋，我总觉得考试前我很闲，我不够用功，但是到最后我明明是这个最不用功的人，考得最好。**这里不是我凡尔赛，我是在讲大家要要有自己的策略和针对性，要学会思考。**
+
+这是我们提升实力的三种办法。
+
+## 四、心态的三大要点
+
+那么那 30% 的心态，你也不能放任不管。心态啊，给大家讲最容易搞心态的——
+
+### 要点一：不要盲刷
+
+叫什么？**盲刷。**
+
+什么叫盲刷？什么也不管，弄上一本题哐哐地做，这就叫盲刷。
+
+盲刷会出现一个什么问题？你总有错的题吧。那这个时候你在错题考试的时间步步紧逼，你的心态是个什么变化？你是不是想"我的天啊，我竟然还有这么多不会的题"？是不是很搞人心态？
+
+所以一般来说，我们是非常抵制这个盲刷的。**好像觉得刷了很多题就会考得很好一样，殊不知把你的心态搞得一团糟。**
+
+中考前刷真题除外，这个另当别论，因为它有真题和我们今年要考的这个题目的这种相似性的成分在里面。那么小考试盲刷就等于**搬起石头砸自己的脚**，费力不讨好的活。
+
+### 要点二：别乱打听
+
+第二个就是这四个字——**别乱打听**。
+
+在和你们打交道的过程中，我发现你们有个什么心态？经常容易听到别人聊一些知识点或者自己的困惑的时候，无意中发现自己也不会，好了，心态崩了。然后到处去问，问了一知半解，你有用吗？
+
+**没有用。不要胡乱打听。把你的耳朵堵起来——我不听我不听。** 不要随便听别人说什么。
+
+你这种行为就像考试之后当场对答案一样，你不给自己找不痛快吗？**别人的盲点、别人的疑惑，那是别人的。要有我们自己的思考和节奏。**
+
+所以不要乱打听，不要去做一些无谓的交流。
+
+### 要点三：不要放弃
+
+第三点最重要——在心态上，现在不管你是考全班第一压力很大，还是考全班倒一准备自挂东南枝，都不要放弃。
+
+特别是成绩差的同学们，在面对中考的压力的时候，**很多人不是被考试和别人干掉的，是被自己的放弃情绪打败的**。
+
+我们都知道，特别是你像我们专门干中考的，你有什么结论？怎么样判断这个孩子有没有可能打翻身仗？**信心。** 当他觉得他行了的时候，他就真醒了——信心。
+
+那么很多孩子们中考为什么能华丽转身、来逆风翻盘？就是在前面的某一场考试里给了他信心。**任何时候不要放弃。中考前十天都能改命呢，你现在还有多少天？五天能不能改半条命？那三天能不能改 3/10 条命？那还剩一天对吧，我好吃好喝，我把这三成的心态搞好，有没有可能我提上 30% 的分？**
+
+不要放弃，特别是成绩差的。
+
+#### 成绩差的两个优势
+
+**优势一：性价比高。** 你拿掉一个知识点，你有可能就会涨很多的分，它的性价比很高。学霸 100 分的题平时考 99，你说他再怎么复习，他那一分好往上顶吗？不好顶。但你考 53 呢，有没有可能你多学一个知识点下次就考 75 呢？所以你的这个性价比是非常高的。
+
+**优势二：心态更平稳。** 已经这么拉了，还能怎么再拉呢？**无所顾忌。** 老话说得好——**光脚的不怕穿鞋的**。不拼一把你怎么知道行不行？你就甘心当一个咸鱼吗？
+
+所以不要放弃。Never give up，英语是这么说的吗？永远不要放弃。
+
+> **当你觉得你行了的时候，你就行了。**
+
+记住这句话。不管你现在成绩上游、中游还是吊底都不要紧，都有机会。不管你现在还剩下几天的时间，**把注意力放在自己身上**。还是那句话——**学习是给自己学的，最大对手是谁？是自己。和别人没有半毛钱的关系。**
+
+## 结语
+
+针对于中考的这个应试策略，我以后会专门做一期考前视频来给大家进行进一步的分解。那么对于平时的考试，养成这些习惯就足够了。
+
+这里哪一个点比较重要呢？
+- 实力上：**错题必须要重视起来**。这个和我们平时的学习习惯有很大的关系，是一个积累的结果。
+- 心态上：**信心决定一切**。
+
+那么下节课呢，给大家讲一讲考完试之后我们应该有什么样的一个处理方法和心态。咱们下课。
+
+> 传说一键三连为猫神续杯，成绩就会像这杯水一样水涨船高。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

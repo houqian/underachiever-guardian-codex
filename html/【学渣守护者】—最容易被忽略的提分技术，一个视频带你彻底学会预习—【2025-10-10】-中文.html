@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>最容易被忽略的提分技术，一个视频带你彻底学会预习</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 最容易被忽略的提分技术，一个视频带你彻底学会预习
+
+> 学渣守护者 · 2025-10-10
+
+## 开场
+
+今天给大家讲逆袭的第一课——**预习篇**。
+
+还是老规矩，先讲一个我当年的故事。
+
+## 一、笔者亲身经历：交朋友的"一回生两回熟"
+
+在初中阶段，我这个人非常喜欢交朋友，各种朋友——男性朋友、女性朋友。我经常采用的一种策略，成功率非常高——就是**在我们认识之前，尽可能地多在他的视线里面晃一晃，多创造一些见面的机会，然后再去结识他**。这样一来成功率相当可观。这是我一贯的套路和策略。
+
+老话说得好嘛——叫**一回生，两回熟**。
+
+那么这一套方法除了用在交朋友上，**用在学习上也非常的合适**。
+
+## 二、灵魂之问
+
+那么开始正题，在我讲之前，首先**灵魂之问**——如果被我说中了，现在马上退出去一键三连。
+
+大家一定会有这样一个想法：
+
+> 预习作业等于没有。
+
+这不只是我了解你们，这是**我了解我自己**。因为这么多年来我就是这么过来的，并且我尝了这句话的甜头，也吃尽了这句话的苦头。
+
+初中阶段，特别是初中低年级，很多家伙们仗着自己聪明，理解能力强，学校进度比较慢，在中间摸了不少鱼。但是等到了高中，如果我们还不进行这个步骤，**我们就会自食恶果**。这是我自己当年的亲身经历。
+
+## 三、预习有多重要
+
+那么预习到底有多么重要？很多老师喜欢强调说——学习方法里最重要的是什么？是听课。**我不这么认为**，我一直以来都不这样认为。我认为最重要的就是**预习**——前置工作。
+
+所谓**兵马未动，粮草先行**——在打任何大战之前，是不是前置工作是最重要的？
+
+这里并不是说听课不重要，只是说**如果我们的前置工作做得好，那么我们后续所有的听课、作业、复习都会顺理成章的非常轻松**。而如果这个工作我们不做或者做不好，那么后面遇到障碍也是情理之中。
+
+既然说到预习了，很多老师喜欢布置预习型任务，但是往往是没有人真正地去教大家怎么样合理、正确、高效的预习。这里我分享一下我自己的思路。
+
+作为一个**理科型选手**，以下的预习思路仅适合于理科——数学、物理、化学。
+
+## 四、预习五步法（理科）
+
+### 第一步：浏览课本，一字不落
+
+第一步，不用多说，是不是浏览课本？你每次在学新的东西的时候，是不是一定要把课本给过一遍？
+
+这个过课本怎么过呢？有很多人讲，课本里面有很多废话，有很多没有用的东西——什么"小明又和小红在研究什么什么东西"，然后他提出了自己的假设和设想，觉得这些东西没有用。
+
+**不要这么想。** 课本上的废话是用来**引申我们的思路**的。所以第一遍在过课本的时候，**一个字不要落**，不要只去挑着捡着那些重点去看。因为如果只挑重点，你的思路就会衔接不上。
+
+而所有的理科它的逻辑是什么？是**过去的知识推导新的知识**，是这样吧？所有的理科无一例外。那么课本上的废话就是用来引申我们思路的，让我们保持一个逻辑的连贯性。
+
+所以这里它的重点是什么？叫——**一字不落**。注意，第一遍浏览课本，废话也要读。
+
+### 第二步：抓概念、定义和定理
+
+第二遍的时候再去捕捉其中的重要信息——什么信息呢？**概念、定义和定理**。这是不是我们要学的新东西最重要的成分？这个是必须要抓的。
+
+我发现很多同学在后续的学习中吃力或者知识有断层，是哪里出的问题？**之前的概念没有搞懂、没有搞透。** 特别是初中，他考的题目难度不大，难度不大他就喜欢去深挖一下这些基本概念。
+
+#### 例子一：物理杠杆的"力臂"
+
+我在这里举个例子。比如说我们物理学过杠杆，在杠杆里面大家很发愁的一个点叫**画力臂**。这个中考里面也非常喜欢考这样的题目。那我现在请问——**力臂的定义是什么**？有多少人能够不假思索第一时间回答出来？
+
+如果你能够知道力臂的定义是什么，我相信所有的力臂的题你都能画得出来。力臂的定义——**支点到力的作用线的距离**，是不是这样？
+
+那么这个图，请你画出力 F 的力臂，你只需要卡住这个定义，是不是非常的简单？支点在哪里？力的作用线在哪里？什么叫力的作用线？是不是这一条？距离呢？做垂直。所以这就是我们要的力臂。
+
+是不是只要卡住概念和定义，很多题就迎刃而解了？
+
+#### 例子二：混合物和化合物
+
+再举一个例子，化学里面是不是很多人搞不懂混合物和化合物这两个谐音梗？那什么是混合物？什么又是化合物呢？这也是大家常犯的错误。还是回到它的定义上。
+
+- **混合物的定义**：两种及以上**物质**混合成的，并且这两种物质保持着原有的性质。注意是**物质**。
+- **化合物的定义**：两种及以上**元素**构成的物质——是不是构成的是一个物质？两种及以上的什么？**元素**。
+
+那么卡住它们的定义，你还会搞得混吗？那现在我问，食盐水是哪一种？氯化钠又是哪一种？答案不就很清晰了吗？
+
+所以说很多时候，我们在做题遇到卡点、遇到易混淆的点，很多时候是我们的**概念和定义没有记牢**。所以这个非常重要——**在预习的过程中就熟练地去掌握它们的概念和定义**。最好是在理解的基础上能够把它背过，这是最好。
+
+#### 关于定理：要看推导过程
+
+定理这个地方我强调一下——我们在理科会接触很多新的定理，而**课本一定会给我们一个推导的过程**。这个过程才是最重要的，而不是这个定理具体说的是什么，咱们去把它背过。
+
+在初中阶段你可以背过所有的定理，但是如果你不够理解，你不知道他是怎么推导出来的，到了高中一定会吃亏。
+
+那么我就请问了——数学里面有个常见的定理，**三角形的内角和是多少度**？180 度吧。这是个定理吧。定理又是怎么推出来的呢？
+
+那么**勾股定理**这个数学最常见的著名定理，有几种方法你能说得出来，而不是只是知道 A 方加 B 方等于 C 方？
+
+这就是我强调的——**在预习过程中，对于定理的把握要做到会推导**。哪怕就是你不会推导，你也要看一遍他的推演过程。
+
+现在中考的理科考题里面，对于这些东西的考察越来越多了，就是因为发现大家**知其然而不知其所以然**。
+
+### 第三步：抓例题（母题）
+
+第三遍干个什么事呢？去抓一下课本上的——**例题**。
+
+像我们研究中考，研究什么东西？除了研究中考的原题，还喜欢研究些什么？研究**母题**。
+
+什么叫母题？如果把题目比作题海，把它比作一个蚁穴，那么母题就是它的源——后是由这些母题生出来了源源不断、无数的题目。
+
+那么例题就有这方面的性质——去抓住例题，你就相当于抓住了这一新章节考察的核心。
+
+所以很多同学在读课本的过程中，他们经常会犯一个错误——说这个例题上面都有明确的推导过程和答案，就没有必要看了。**那你就错过了一个亿。** 你后面玩题海刷再多题也没有意义。
+
+所以宁愿什么题都不做，不要去放过这些例题和母题。他们是对于咱们预习的第二条——概念、定义和定理的最好的诠释。
+
+把例题抓一下，这是**从学到做的第一步**——把你的知识点转化为你的解题能力的第一步。
+
+### 第四步：做课后习题，当场对答案
+
+然后第四个是什么？课本后面是不是有习题？把课后习题给做一下。这个我们追求的是什么？习题往往是例题和母题的延伸，去**巩固强化我们的知识点**。
+
+把课后的习题做一下，如果我们手上有搜题软件，有机会的话，**做完当场把答案对出来**，不要说只是停留在做完这么一个过程中。我说过：
+
+> 做完题目不知道对错，毫无意义。
+
+所以做完了课后习题，把答案搜出来，当场改掉。
+
+### 第五步：做配套资料的"课前练"
+
+第五步呢，如果还有余力，我们身边是不是有配套的资料？现在的这些配套资料出得都非常好、非常人性化，分层分得很明确。我经常看到有很多辅导资料里面有**课前练**这一项，这个非常好——课前练。
+
+把我们手边上的辅导资料里面的课前练部分搞定它，并且把答案对出来。这个和第四步起的是同样的作用——都是在做题的过程中强化我们对知识点的理解。
+
+---
+
+那么以上五个步骤完成，你一定会有一些或多或少的疑惑，或者是错误的题目。那么**带着这些问题走进第二天的课堂，我相信这一场课你听的质量会相当的高**。
+
+这五个步骤逐层递进，至于我们的能力能够做到哪一步，这个结合大家自身情况，没有任何强制要求。不是说一定要去完成这五个步骤才叫一场完美的预习，这个是完全是根据大家的个人能力来的。
+
+## 五、再好的思路也不如去做
+
+那么在学习方法这个过程里面，我一直强调——**再好的思路与策略也不如去做。**
+
+什么意思呢？就是你们学了很多非常好的方法，天花乱坠的，并且非常的丰富，但是如果你不去执行，那么**还不如最蠢笨的办法**。
+
+我知道，很多同学预习就是只是单纯地浏览课本，只是单纯漫无目的地看课本。那么两个学生——一个只会傻傻地看课本，另外一个学了天花乱坠的方法但是不去用——毫无意义。
+
+> 去做是最重要的。
+
+不管你做到哪一步，这五步里面按顺序来，你不管做到第三步也好、第五步也好，还是你只做了第一步，一定都会对你第二天听课有很大的帮助。
+
+## 六、几点提醒
+
+### 1. 预习不能代替听课
+
+不要觉得你们前些天自己预习了，什么都很懂，就可以不认真听课了。这个千万不要有这个心理。**我们预习的目的是为了辅助我们的听课，而不是让我们直接不听**。
+
+特别是一些比较聪明的男孩子，经常会犯这样的错误。现在很多地方的课本都非常反人性地添加了**防自学功能**，所以我们从课本上吸收的知识和老师上课讲的重点，有些时候并不相同。
+
+所以明确我们的目的——**是辅助，而不是代替**。
+
+### 2. 预习不耽误时间
+
+最后我再补充一点——很多人觉得预习很耽误时间，就像这期视频一开始我讲的"预习作业等于没有"——省出来的时间可以用来去多做两个题。**不要这么想。**
+
+你把前面的工作做好了，你后面不管是听课还是第二天写作业，一定会更加丝滑。**把苦吃在前面，你后面省出来的时间一定会比你花在预习上的时间更多**，并且会更加的舒适。
+
+这么一套流程，把苦吃在前面，真正拖延你们写作业效率的事——**做不懂、这不会**——这个是最痛苦的，而且是最煎熬的。而不是你们花出一点额外的时间来，就觉得好像这些时间没有办法用来做题、耽误了。
+
+还是那句话——**磨刀不误砍柴工**。特别是到了高中，有这个习惯和没有这个习惯，在第二天的课堂表现上完全不同。
+
+## 结语
+
+那么说到课堂表现、听课，下一期我就给大家讲一讲如何高效的听课。
+
+传说一键三连为猫神续杯，成绩就会像这杯水一样**水涨船高**。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

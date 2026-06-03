@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>间歇性努力？没关系，没有一步路是白走的！</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 间歇性努力？没关系，没有一步路是白走的！
+
+> 学渣守护者 · 2026-03-02
+
+## 开场
+
+"间歇性努力，就是对之前所有努力的清零。"
+
+不好意思，**这句话我不认**，因为它本质上就是在制造焦虑。
+
+这一期寒假最后一期，讲一讲如何正确看待我们的间歇性努力。毕竟开学季，我不会让你们任何一个家伙带着自责的情绪回到学校。
+
+## 一、间歇性努力是人之常情
+
+间歇性努力大家应该不会陌生。我们常常会有这样的感觉：时而觉得自己斗志昂扬，激情满满，恨不得挑灯夜读，一天学他十个小时；而大多数时候我们看到课本就头疼，看到题目就手足无措，恨不得一天玩上十台设备来缓解一下自己焦躁的心情。这是不是我们常见的情况？
+
+那么这个东西首先讲四个字——**人之常情**。
+
+谁能不焦虑？谁能做一件事情从来不内耗？谁能一直保持高昂的斗志？可能吗？那他不是超人，就是一台永动机。
+
+我之前在多变的状态那集里面讲过：我们的斗志只是外在的表象，它底层逻辑是不是受到我们状态的影响？那既然我们的状态会受到多方的影响，**那努力也一定是间歇性的**。
+
+所以这个东西是人人都会存在的，包括我。我今天就很不想录这期视频，这句话听我说了很多次了。**因为我经常间歇性努力，我就是一个标准的间歇性努力式人才。** 但是并不妨碍最后我们把这期视频录出来。
+
+这也是为什么我要给你们讲：**不要去自责。当你察觉到自己存在这样的情绪的时候，是不是做事就完了？并不妨碍最后的结果。**
+
+## 二、这句话的来历：被断章取义的论调
+
+那么这句话第一次见到它，我是在我的爱徒"曲奇饼"在我某一期视频的评论区打卡的照片里看到的。他拍了他的书桌，上面有很多我说过的金句，但是这句话我看着眼疼。
+
+于是我去网上搜了一下，没想到这个居然是一种主流论调。调是不是太高了点？谁能不内耗？谁能不间歇？
+
+于是抱着这样一个批判式的心情，我去搜了一下它的出处。所以为什么我们有时候讲，**听话一定不能听一半**。我在认真地读完了那期文章——讲的是要**保持惯性和手感**，这是不是我经常在前面执行力的视频给你们讲过的？不要完全打断你，下一次的启动成本会特别高。而且还强调一个叫**量变引起质变**。它的本意是鼓励我们坚持。
+
+没想到这一句话被拿出来大做文章，甚至在后面添油加醋，改成了"间歇性努力甚至不如不努力"。这不是扯吗？
+
+我经常讲一句话叫**干比不干强**——一分钟有一分钟的收获，一道题有一道题的心得，一件事有一件事的思考。这里有句话——
+
+> **没有一步路是白走的。**
+
+## 三、烧水案例的荒谬
+
+在网上拿这句话作为主要论调的，经常还会配上一个蹩脚的例子，叫**烧水案例**。指的是一壶水放在那里，每次把它烧到 80 度就关火，等水凉了又烧，最后是不是一直在做无用功？
+
+这个例子非常的生动形象，**且没有逻辑性**。
+
+### 学习和烧水不是一个维度的事情
+
+学习和烧水是同一个维度上的事情吗？
+
+**烧水只有一个变量**，就是它的温度。
+
+**而学习呢？** 影响学习的因素是不是有非常多？光状态、方法、知识点就有三个，还不牵扯到我们周围的环境、我们自身的性格，诸如此类，是不是都会影响我们的状态？
+
+那这两个能放在一起类比吗？拿这样一个例子来制造焦虑，**不仅对教育学和心理学没有一点研究，并且连基本的数学和生物也没有学好。**
+
+### 学习不是可逆过程
+
+在数学里面有个概念叫**可逆**。烧水的温度变化、冷却下来，这是一个可逆的过程吧？**学习呢？可逆吗？**
+
+有一个东西叫**肌肉记忆**——你学来的方法、你的手感、你答题的节奏，这些东西会退化吗？不会。
+
+你的知识点会退化、会遗忘，但是会完全忘掉吗？这个叫**最底层的知识沉淀**。也是为什么我一直强调：只要干就比不干强。
+
+你知识点与知识点形成的关联，在你的大脑中，生物学地形成了神经元之间的链接，**这个东西会退化吗？**
+
+这就是为什么烧水案例制造焦虑，我用了三个大字——**不至于**。
+
+## 四、真正可怕的不是退化，而是状态的波动
+
+退化的是什么？退化的一方面是部分知识点的遗忘，为什么要强调这件事情鼓励大家坚持的原因。
+
+**可怕的是我们状态的波动。** 不是那个水退回了那个室温，**而是你坐在那里一直焦虑——"我到底能不能烧得开啊"，这个才是影响最大的。**
+
+这也是为什么这期视频我要讲——不要自责，不要内耗，马上该干啥干啥。
+
+就像我们度过了这个欢乐的假期，啥事没干，回到学校，如果你现在在自责、在纠结，那是不是相当于你面对着那个冷却下来的水，在那里嗷嗷地浇啊？现在应该干什么？**把火打开呀。** 不就是这么简单的一件事情吗？
+
+## 五、成长就是螺旋上升的过程
+
+最后讲我们的成长过程是什么样的？是不是就是在这样不断的间歇性努力、不断地和自己搏斗的过程中慢慢成长起来的？
+
+我们努力了一段时间，陷入到摆烂之中，再通过我们自己不同办法的调整，恢复到努力的过程里。这是不是就是一段一段的**螺旋上升**？
+
+只是：
+- 我们**每次调整比下一次的更快**；
+- **每次努力的时间比上一次更长**；
+- **每次摆烂的时间比上一次更短**——
+
+不就可以了吗？
+
+所以如果此时此刻你现在正在某些负面情绪当中，是不是马上提醒自己？怎么办？**马上行动。**
+
+## 结语
+
+那么希望这期视频能够快速地帮你调整好焦虑的心情。
+
+如果你下一次再陷入了焦虑之中，又开始摆烂了，不要忘了这个循环。**不要被"间歇性努力"吓到，记住它就是一个人之常情，人人都会有。** 只是我们要做的就是增加我们的调整速度。不管你用什么样的办法，只要你在调整，你就在前进的路上。
+
+那么祝各位顺利开学，尽快找回学习状态。我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

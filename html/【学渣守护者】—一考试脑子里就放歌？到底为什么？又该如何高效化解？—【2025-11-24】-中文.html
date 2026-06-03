@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一考试脑子里就放歌？到底为什么？又该如何高效化解？</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 一考试脑子里就放歌？到底为什么？又该如何高效化解？
+
+> 学渣守护者 · 2025-11-24
+
+## 开场
+
+我相信很多人考试的时候都经历过一种很晦气的情况——考到一半，脑子突然开始放音乐了，正做着题呢，BGM 就响起来了。是不是常常会经历这样的情况？
+
+那么这个时候我们就开始怀疑：是自己心理有问题、专注力不行？是不是开始内耗？并且它严重影响了我们考试的节奏。最近的期中考试有没有遇到过这样的情况？
+
+那么今天这一期，就给大家讲一讲这种现象出现的原因，以及我们怎么去把它解决掉。
+
+## 一、不要内耗：这叫"耳虫效应"
+
+首先还是说，不要内耗，不要去自责。这个东西是人之常情，它在医学上有一个专业的术语叫——**耳虫效应**。什么叫耳虫？非常形象嘛，是不是耳朵里像有小虫子在钻一样？
+
+那么那些繁杂的医学报告咱们看不懂，但是是不是可以通过**人性**去分析一下这种常见的情况，然后再去思考怎么解决？还是去玩玩逻辑嘛。
+
+## 二、三大原因（按人性分析）
+
+### 原因一：压力逃避（最主要）
+
+首先第一个，为什么这种情况往往发生在考试、或者我们集中注意力做题的时候、或者听课的时候？你打游戏的时候怎么没有突然放起 BGM？是不是要思考这个问题？
+
+所以第一个是不是**压力逃避**？在很早的时候我讲拖延症的时候，是不是就给你们讲过——我说人是什么动物？是不是**趋利避害**？能躺不坐、能坐不站。
+
+大脑也是一样，那么他感受到压力的时候，是不是就想往安逸的环境去跑？听歌是不是非常的安逸？所以我们大脑他就不想去做那张试卷，太难了；他就不想去听那个课，太累了；是不是太想听歌了？
+
+**这就是为什么会放音乐的一个最主要的原因。**
+
+### 原因二：好奇心——追求完整
+
+第二个，人是什么一种动物？是不是好奇？
+
+在放音乐这种情况下，常常会出现那些我们耳熟能详、听过某一个片段但是叫不上名字来的。比如说当你刷黑色大音符的时候，有一些经典的 BGM，你虽然不知道叫啥，但是听着很有感觉。考试的时候，哎，就特别喜欢放这类的——是这样吗？
+
+啥原因？是不是人**好奇**？想去追求一个完整的。当你听了一半的时候，你的脑子就不断地想去处理它，把这个完整的给它剥出来。就像你看某一段非常精彩的电视剧，看到一半或者最精彩的部分停了，你是不是一直在那琢磨？听歌一个道理。
+
+精彩的部分是不是都是副歌？就是一首歌的高潮部分。放的是不是也是那一部分？所以这个是第二个原因——**我们的大脑想去追求完整，对这首歌产生了浓厚的兴趣**。好奇是不是人性？
+
+### 原因三：平时习惯的投射
+
+第三个，还是说到我在讲那个拖延症的时候——**5分钟保持法**，那其靠的是什么？是不是我们人性里面的**惯性**发动起来的，给自己找的这个状态？
+
+那么平时我们在学习考试，如果你非常喜欢听一点音乐，是不是形成了在攻克难题的时候伴着 BGM？考试又碰上了同样的处境再发生，是不是 BGM 也跟着投过来了？所以这是平时的一种**投射**。
+
+三个比较大的角度，其中哪一个是主要原因？**压力逃避**，这是最大的原因。
+
+## 三、对应的解决方案
+
+那么分析完这个之后，是不是就可以找它对应的解决方案了？我们就琢磨事一定要这么去干，而不是只是在情绪里面在那里烦，或者在那内耗。
+
+### 1. 针对"追求完整"：听歌识曲
+
+首先讲一下底下这两个，这两个好办。追求完整嘛，很多音乐软件上都有这个**听歌识曲**。你一定要当你遇到了喜欢的音乐，是不是一定要把它搜出来自己听一遍？要不然自己心里是不是也觉得像个疙瘩一样？
+
+### 2. 针对"平时投射"：考试附近减少音乐摄入
+
+第二个，为什么有时候不太建议你们在学习的时候听音乐？是不是也是为了防止这种情况出现？这个后面我会专门出一期讲，就是我们学习到底要不要配上一点 BGM。
+
+但是在考试附近的时候，是不是尽可能地要减少音乐的摄入？在考试附近一个周的作业里、考试睡觉前、或者是平时上学放学的路上，是不是尽可能的少一点？虽然我知道他有个放松的作用，那是不是为了避免这种情况的出现？还是要做一个取舍。
+
+### 3. 针对"压力逃避"（核心）：转 + 止
+
+这两个好说，关键是讲哪一个？讲这个**压力逃避**。当考试的时候，他就是想起来了怎么办？
+
+**首先有一个误区。** 这个东西是不是对于我们而言是个**杂念**？很多人面对杂念的第一反应就是去跟他**硬刚**——非常抗拒，努力地想"不要想了、不要想啦"。这么干没有用。
+
+破内耗那一期有老兵的话，是不是都见过这两个字？**内耗是不是也是杂念？BGM 是不是也是杂念？** 当我们有杂念的时候，**不要去跟他正面交锋，以念止念是没有用的，他只会越来越大**。考场带 BGM 的同学们，是不是尝试过去跟他正面对抗？没有用。
+
+所以两个思路，跟破内耗一样一样的。
+
+#### 第一招：转（转移）
+
+什么叫转？就是**转移**。
+
+最常见的当年我用过的办法：当脑子想起歌来的时候，**去把你眼前最近的那个题目的题干，一个字儿一个字儿地单蹦着读一遍**。效果非常好。
+
+注意，那个时候你脑子什么也不要想，你不要去试图理解这个题目，你去单蹦着读那几个字，把你的注意力从音乐放到那几个汉字上。这是第一种。
+
+第二种怎么办？不打草纸吗？**把副歌最感染你的那一句歌词写下来。** 写这个字是不是也是我经常强调的一个字？这什么？是不是从**感性到理性**最好的办法？
+
+写——这个歌放起来之后，我不是要把他推走，我**接纳**他，我**化掉**它，能理解吧？
+
+这个是你们最常犯的错误——去硬刚他，不要这么干。
+
+#### 第二招：止（深呼吸 + 自我暗示）
+
+如果说"转"转不掉，这两招都试了没用怎么办？还是要解决根本问题——是不是破内耗里面的**以动止念**那一套？
+
+那考试这个过程中怎么止？我在"紧张爆了"那期里面提到过一个最常用的技术，老生常谈——**深呼吸**。
+
+那"深呼吸"那期你们一定要看。为什么说你们的深呼吸没用？我是不是说过：你一边疯狂地呼吸，一边脑子还搁那琢磨事，你的深呼吸能有用吗？
+
+**深呼吸的关键是什么？是不是清空？** 把眼一闭，把注意力专注到你的呼吸上。为什么很多医学里面讲深呼吸要吸几秒、呼几秒？当你在读秒的时候，你的专注力在哪里？是不是在呼吸上？
+
+所以"止"这一招最好的办法就是深呼吸。
+
+我后面还讲了一个什么？是不是马上再肝一招——**自我暗示**？写上一句特别中二的话。哪一句话紧张的时候写——是不是"我可以"？或者"get it"这种带点中二性质的自我鼓励言论。
+
+那放歌注意力不集中怎么办？深呼吸完了加上一句话——"我的注意力回来了"，或者是"继续干吧"，是不是加上一句这种比较中二的鼓励自己的话？管用。这个**深呼吸一定要和自我暗示配合起来**。
+
+## 四、举一反三
+
+如果这期视频你看了感觉云里雾里了，觉得我说得太快，一定回去把那个"紧张爆了"这期刷完。我跟你们强调的一个东西是什么——**一定要学会举一反三**。
+
+你像这期视频对付这种情况，用了哪几个视频里的技术或者是思路？
+
+- 是不是有**5分钟保持法**那一期，来分析了什么？是不是分析的这个地方的人性？
+- 还用了什么？**深呼吸和自我暗示**，是哪一期了？是不是"紧张爆了"这一期？
+
+所以一定要学会举一反三。
+
+## 结语
+
+那么这个就是这几天我在这个考试系列的视频底下看到的出现最多的一种情况——所谓的医学上的**耳虫效应**。
+
+还是那句话：**他从来都不是一个什么严重的心理问题，或者是我们专注度有问题。这是一种普遍的人之常情。** 那么对于这种情况，我们只要分析出它的原因、找到解决方案，是不是就不是什么大问题？
+
+最后还是讲，当考试的过程中出现一些意外情况，然后我们复盘的时候把它找出来了，核心的思路是什么？是你下一次考试再去尝试吗？不是。
+
+> 卡时间的艺术那期总共就讲了八个字，最重要的八个字——**考试技术，平时训练。**
+
+所以存在这些问题怎么办？今晚上就去练练了。
+
+那么我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

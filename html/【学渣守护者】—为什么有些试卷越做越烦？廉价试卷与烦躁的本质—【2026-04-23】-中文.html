@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>为什么有些试卷越做越烦？廉价试卷与烦躁的本质</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 为什么有些试卷越做越烦？廉价试卷与烦躁的本质
+
+> 学渣守护者 · 2026-04-23
+
+## 开场
+
+在考试过程中，你有没有经历过这样一种奇怪的现象——那就是如果一张试卷的纸质和排版特别烂，就会让我们答得非常烦躁，从而干扰我们考试的状态，影响最后的成绩。有这样情况的扣 1，没有的扣 2。
+
+特别是本来是一份和真题一模一样的题目，就是因为没有按照中高考标准的出题方式和纸质来排列，所以你做起来感觉它就特别假、特别 low。
+
+那么我作为一个当年深受其害的家伙，今天我们就来聊聊**廉价的试卷**为什么会产生这样的原因，是什么样的心理在发力，我们应该怎么把它处理好。最后通过这样一个小小的有趣的话题，引申到对我们日常学习和生活的启发。
+
+## 一、什么叫廉价的试卷？
+
+首先讲什么叫廉价的试卷。廉价的试卷一般具有以下几个特点：
+
+- **外观小气**：纸张比较小，颜色非常普通，像我们日常做的作业和学案；
+- **排版非常紧密**：行间距基本没有，每个题都特别的紧凑；
+- **图片很混乱**：有可能第一道题的图片在下面 4、5、6 甚至更往下的地方都找不到。
+
+总体就是**混乱化**。
+
+那么什么叫贵重的试卷？拿过来一看就感觉心旷神怡，就有一种神圣的感觉。
+
+- **外观非常大气**：整个纸就像中高考一样非常的大，它的颜色是护眼色，有点偏原木色；
+- **行间距非常标准**：题与题之间排列非常的合理，留足了空白。
+
+那么它的标准就是**规范化**。这两种我们就叫它廉价与贵重的区别。
+
+## 二、为什么廉价试卷会让我们烦躁？三大心理原因
+
+那么在做这两种试卷的时候，为什么我们心理上感觉会那么大？明明是一模一样的题目。
+
+### 1. 视觉疲劳，注意力被消耗
+
+第一个，在录播课第一场里面，我上来就讲到**注意力**——注意力是一种**珍贵的、稀缺的、消耗性资源**。
+
+如果你没有办法全部用来做题，需要拿出一部分放到去分析这张廉价的试卷上，形成了所谓的**视觉疲劳**，那它就一定会掉得特别快。它掉得快了，你就很快会受到噪音的干扰，不论是来自周围的还是你的内心的。
+
+这是第一个最重要的原因。
+
+### 2. 仪式感不足
+
+第二个叫**仪式感不足**。
+
+很多时候我们会形成一种联想——当这个试卷出得特别廉价的时候，他长得特别像什么？特别像我们日常的作业和学案。我们就会联想到出错、联想到被批评、联想到我们那些乱七八糟的烦心琐事。
+
+而如果这个试卷特别贵重、特别规范，像正规的中高考一样拿过来，你就感觉到一种神圣的仪式感。这种仪式感背后代表的就是**庄重、公正、严谨、公平**，会给你一种你来到了一种重要场合的感觉。
+
+这就叫仪式感不足。
+
+那为什么我说你们在考试前一定要学会给自己做一个**自我暗示**？是不是每次自我暗示后面都会跟上重要的考试？久而久之，你的自我暗示的仪式感是不是就拉满了？你考试的仪式感是不是就拉满了？
+
+### 3. 打草空间被压缩
+
+那第三个，就是当一个试卷它的留白排版特别密的时候，你就会失去你打草的空间。
+
+我知道很多家伙喜欢把简单的题目在试卷上稍作打草，我也提倡这么干，为了增加我们答题的效率。但是如果它排得特别密，你的打草和试卷的排版混为一体，那你就看着特别烦、特别乱。这样的心情就会直接干扰你的正确率，就会形成粗心的原因。
+
+这也是为什么我不提倡你们在大题里用试卷来打草，而是像之前讲的规范的、按照**打草纸**的使用方式进行打草。
+
+这是它的三个原因。所以**并不是因为这个试卷廉价我们就考的差，而是我们背后有三重心理作用**。
+
+## 三、三个对策
+
+一招破一招，给三个对策来。
+
+### 对策一：视觉导轨——用好一把尺子
+
+第一个叫**视觉导轨**——学会用好一把尺子。
+
+一个试卷之所以会让我们看着心烦意乱，就是因为它的排版有问题。那你就要**人工地给他校正**，把你的注意力锁回来。他想分散消耗你的注意力，你就要减少它的消耗。
+
+所以拿一把尺子对好每一行，把下面的字都给挡住。这叫**眼不见为净**。你的注意力重新被留在了这一道题目上，而不是去用余光分析剩下这些廉价的成分。不管是用本子还是用你的打草纸都可以，这叫眼不见为净。
+
+### 对策二：合理的自我暗示
+
+第二个叫**合理的自我暗示**。
+
+很多时候我们之所以会形成这样的感觉，也是因为长久以来每次遇到廉价试卷都考不好、或者都考得没有平时好，形成的负面印象——那就是"试卷差等于考的差"。所以我们必须要进行适度的干涉来打断这种**自完式**。
+
+负面自完式最好的办法就是把它改成正面了。所以再遇到类似的情况，在试卷发下来的一瞬间，**在旁边给自己写上"试卷差，但是我可以搞得定"**。是不是暗示自己的能力？就打断了这种长期以来形成的负面循环。
+
+### 对策三：善用打草纸
+
+那么第三个，老生常谈。前几期刚出了关于如何规范化使用**打草纸**——分区、标好题号，是不是要一目了然？
+
+试卷已经很混乱的情况下，那我们的打草如果继续混乱，双乱之下，你的一场考试哪还有什么好的心情？而心情差了，分数自然不可能高。
+
+学会善用你的打草纸。关于打草纸，有很多灯宝给了非常好的反馈，说尝试了之后马上拿到了效果。那你还在坚持用你的试卷打草吗？还是去尝试一下新的技术？
+
+## 四、引申：清晰的力量
+
+那么我们重点讲的是——通过这样一个小小的话题，能够引申出什么样对我们有启发意义的思想。
+
+为什么会烦？是不是因为乱、廉价？所以整体看着就很乱。**那乱想破掉它就是两个字——叫清晰。**
+
+你清晰了，你看着就心情愉悦，你就有仪式感，你又觉得规范，你又觉得庄重，你自然就会好好的发挥。
+
+那平时呢，我们在做计划的过程中，是不是应该也要让自己的目标清晰起来？我们在复盘的时候，是不是也要找到那个清晰的因素？这是指的我们的学习方法。
+
+再往小里说，想要让我们的学习状态好、想让我们心情愉悦——**你的书桌有没有收拾干净**？当你心情特别不好的时候、当你特别没有状态的时候，能不能先把桌面清理干净？这不是很明显的道理吗？和我们答题一样的吧？那你的书包呢？里面是藏着各种各样的宝贝，还是非常的整洁？有没有可能也会影响到你目前阶段的学习状态？
+
+这就是关于这期内容能够给我们引申出来的什么样的启发。
+
+这个能力在录播课的第三场**连接力**里面叫**洞见**——通过一个非常简单的、不值一提的学习上的小事情，从而衍生到对整个人生的思考。这种能力在学科上也至关重要。
+
+## 结语
+
+那么学到的东西现在马上实践起来。
+
+那么后天周六不出意外，我们的超级核弹录播课就要登场。这个我准备了整整半年之久、重复录制了四遍的超级核武器，即将与大家见面。
+
+那么周六那期，我会用一期长视频来解答大家关于录播课的所有问题，特别是关于录播课的内容和定价。它的定价这件事情我和我自己斗了整整三个月，我会给大家讲一讲这个完整的心路历程——他是怎么样从一开始有一个想法到最后诞生出来与大家见面了。大家可以期待一下。
+
+今天的东西马上实践起来。我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

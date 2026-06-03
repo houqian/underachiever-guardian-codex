@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>学习还是休息？课间十分钟全方位实战指南！</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 学习还是休息？课间十分钟全方位实战指南！
+
+> 学渣守护者 · 2026-01-20
+
+## 开场
+
+如何高效利用好**课间 10 分钟**？这 10 分钟不仅仅是两节课之间承上启下的重要转折点，关乎到上下两场的听课质量，更是我们在学校为数不多的可自由支配的时间。
+
+我们都讲**差距是课后拉开的**，那么是不是很少有人跟我们讲怎么利用好这短短的 10 分钟？那么这一期就重点的系统的分析一下，这黄金时间怎么样把它把握好。**高手过招，只在毫厘之间。**
+
+所以可以看到我在白板上画了很多这样的图。上一次出现这种情况是不是还在"复盘成绩单"那期？再上一次"再告别粗心"。那么刚才提到的两期都可以搬进录播课里。这个话题因为小一点，所以把它从录播课里提出来了作为一期干货，含金量还是够的。
+
+那我们重点从四个方面来讲：
+1. **休息**
+2. **学习**
+3. **10 分钟的忌讳**
+4. **如果上一场的老师拖堂了怎么办**（非常贴心地为你们准备好了）
+
+## 一、休息：课间的"防守"
+
+正式开始。首先讲一下休息。为什么把休息放在前面？**因为这就是这 10 分钟最应该干的事情，叫做防守。**
+
+那么休息又可以具体到两个方面来分析：第一个是**身体**，第二个是**精神**。
+
+### 1. 身体方面
+
+**头号大事：趴下睡觉。** 特别是高中的家伙们和初中毕业班的，如果在前一天你的睡眠不够，那么如果有时间，头号大事——趴下睡觉。
+
+如果你是一个在学校经常犯困的家伙，或者是你前一天熬过一场大夜，你就会知道这课间趴的这 5 分钟，所谓的**欺骗性睡眠**，看似短，实则对下一节课像吃了救命稻草一样，有着巨大的作用，**灵丹妙药**。哪怕就睡 5 分钟、就闭一会儿眼，可能你都不确定自己睡没睡着，但是下一节课效率就会一下上来。
+
+这里有个动作——如果你经常在课间犯困睡着了，但是下一节课醒了之后迷迷糊糊的，**清水洗脸**，最简单粗暴的办法——把水杯拿起来倒手上，脸上一抹完事。这个啊，**睡眠是头号大事**，所有视频里他都是排在第一位的。
+
+**第二个：闭目养神。** 如果你睡不着，我趴那睡周围又乱又吵，我睡不进去怎么办？闭目养神也很有用。这一点我是不是在午休那期里也强调过？我不是常说**干比不干强**吗，**睡比不睡强**——哪怕只是一个趴在那里的欺骗性的动作。
+
+**补充：吃点东西。** 这里再补充一点，如果你没有吃早饭，或者因为种种原因没有吃午饭，那么课间是不是可以吃一点补充能量的小零食？这个不要管什么学校允不允许，**两害相权取其轻**，上有政策下有对策，你总有办法能吃一点。你都饿得不行了，你怎么可能专注得了？
+
+### 2. 精神方面
+
+**站起来动一动。** 作为一个具有灵魂的课间，是不是一定要先做的怎么样——站起来动一动？一个长期坐在那里工作的人、长期坐在那学习的人，他的血液循环会很不流畅，那么大脑会变得卡顿。而站起来做一下简单的运动，哪怕就是围着屋里、围着外面的走廊转两圈，也能够起到一个很好的**提神醒脑、打断**的作用。
+
+**远眺。** 下一个，一定要学会在课间适当的看一看远处，看一看远处的风景、蓝天，哪怕去看一只飞翔的小鸟，是不是也会给我们带来精神上的愉悦感，**缓解我们视觉上的疲劳**？因为眼睛盯着白板长时间是非常消耗专注力的。为什么你们有时候不能做到专注？也和视觉的疲劳有很大的关系。这是远眺的意义。
+
+**社交。** 下一个就是我们最喜闻乐见的——社交。很多时候课间的社交聊天起到一个什么样的作用？**精神上的放松和对上一场思维上疲劳感的调整。** 适度的玩耍放松一下，和朋友们交流一下，就像给我们的手机充电一样，为了我们下一场能够有更好的效率和状态。可以一起结伴上个厕所、聊一聊游戏、聊一聊八卦——只要是和学习无关的，是不是都能起到一个很好的**打断**的作用？
+
+如果你上一节课听下来感觉非常的疲劳——不用讲非常，哪怕有一点点疲劳——那么我认为最该考虑的就是**做防守**。如果这个时候你还在做进攻的话，那么是不是会直接影响下一场的效率？你会越来越累，效率越来越低，形成**恶性循环**。
+
+## 二、学习：课间的"进攻"
+
+那么什么时候应该去做进攻？**当你精力状态非常好的时候。** 你听完了上一场课觉得"哎呀小意思很轻松"，或者上一场课很水，老师在划了一场，你也跟着划了一场——那这个时候课间是不是可以适当的做一做进攻？
+
+怎么做进攻？三个方向。
+
+### 1. 复习
+
+**什么时候我们会选择复习？** 一般是上一场强度比较大的时候、比较重要——比如说老生常谈理科的数学、物理这样高强度的重难点讲完了，有些东西是不是还听不太懂？那么做一场复习。
+
+复习有**四个重要的方向**：
+
+**第一个：这节课的题目有没有全搞懂。** 如果没有，课堂的题目都没有搞懂的话，这个优先级一定是排第一号的。为什么？因为课上一般讲的都是例题和基础题。特别是对于一场新课来说，我讲了例题、母题都没有搞明白，那么你还指望着作业能写得懂吗？头一号，把它研究明白。
+
+**第二个：做一场复盘。** 如果你在课上的题目都已经搞懂了，没有其他的问题，那么大概的做一场复盘。怎么复盘？
+
+- **理科：** 把书合起来，理科的东西在脑子里过一遍——我在这节课里学到了什么新的概念？这些概念之间和以往的有没有什么关联？是不是玩**逻辑推理**？把你的脉络理清。
+- **文科：** 把你的书合起来，想一想这场课里面讲到了什么样的情境。在你的历史、地理、政治里面，理科是不是讲究**感性**？这种感性主导的东西，那么你能回忆起多少来？像**过电影一样在你脑海里过一遍**，放画面。
+
+理科文科的玩法是不一样的。能想起多少来就想起多少，这就是一遍很好的复盘。当然如果你愿意打开书再给自己查缺补漏一遍，这就是一场非常好的当堂复习。就这么简单的一个小动作。
+
+**第三个：标记困惑。** 那么这个东西过掉之后，注意——如果在这个过程中你产生了新的困惑，或者在课上有一些点我听着就云里雾里、不是很明白，这些困惑一定要把它**标记好**。因为有时候连续上课一天下来，当时的困扰是不是就忘得一干二净了？把它标出来，你就不会忘掉它，后面是不是就能拿出时间来重点解决？
+
+**第四个：提问。** 而最好的策略是什么？**提问。** 前两天我刚出了一期鼓励你们去找老师提问，那期有很多登宝的反馈非常好——鼓起勇气问老师，发现没什么大不了的。如果你还没有迈过那道坎儿，再把那一期刷一遍。**下课别让老师跑了，逮住他，把你的困惑当场问明白。** 问题拖得越久越难解决，越快处理你思路的连贯性就会越好。
+
+这个是做复习的四个步骤。
+
+### 2. 预习
+
+什么时候需要做预习？一般来说是**下一场是一场重头戏**的时候——那老生常谈还是理科，或者是你下一场没有做充分的准备，比如说昨天作业没写。那是不是应该提前把下一场重点准备一下？
+
+**第一件：作业。** 刚才提了，如果你作业没写怎么办？不要觉得作业没写是什么很丢人的事情，到了高中强度上来了，写不完作业也是家常便饭。
+
+那没写怎么办？是要疯狂地去补作业吗？认真地赶吗？这个地方我就不强调你们认真了。为什么？我们要考虑**性价比**。10 分钟你能认真多久？就 10 分钟，是不是来不及？来不及就要找最有性价比的策略——三个字：**抄、蒙、搜**。这里没法搜，没法带手机，那就那两个字：**抄和蒙**。不是教你们学坏，听话一定要听全。
+
+最快的时间把它干掉，然后怎么办？**浏览这份作业。** 为什么作业没写？有可能老师要拿一半的时间来讲这个作业，而如果你没有把它浏览一遍，有没有可能你跟不住他的讲课进度？那就会丢东西。即便我没写，但是我都看了，他讲什么我也知道，就能跟得上。
+
+而你要认真写呢，可能就写了五个题，行了，上课了，后面怎么办？就会被拖着拽着往前走。这个地方不要听话听一半。**你抄和蒙的目的是为了给浏览抢出时间来。**
+
+**第二个：热场。** 在所有的学习环节里，我最强调的就是**预习**这部。因为我是一个带理科的，特别是到了高中，理科的强度非常大。这个东西你提前做没做了解再来听课，完全不一样。
+
+所以哪怕就是简单地翻一翻课本，大概看一看他讲个什么事儿，你听出课来效果也完全不一样。所以如果下面是一场重头戏，**热场这个动作必须要有**，不管你热到一个什么样的深度。预习这个东西，后面在视频里我还会再去强调它——非常的重要。要有这个意识。
+
+### 3. 两场重头戏夹击怎么办
+
+这个时候有一些登宝们可能讲：那如果是两场重头戏加在一起呢？一场高强度的数学加上一场高强度的物理怎么办？
+
+这里注意，**一定要学会做取舍**。想要同时兼顾复习和预习两个步骤，在短短的 10 分钟之内，那么我们只能有所选择。怎么样把这个和这个？
+
+- **留出来复习：** 做好困惑的标注
+- **预习：** 做好热场，最快的速度，不追求深度，只追求这个动作
+
+有时候我说了，**这个动作的意义比完成更重要**。这个已经讲得有一点偏深了，有点高手过招毫厘之间的感觉了，去感受。两场重头戏夹着，能理解吧。
+
+### 4. 作业
+
+最后讲作业。如果说两场都没什么含金量都很水，或者你听起来都很轻松，我想写一写作业为晚上抢时间——很好，也可以这么干。
+
+但是注意，短短的 10 分钟，我们有时候很难进入到一个好的学习状态，所以怎么办？**你写的作业一定是重复的、无脑的、抄写类的作业。**
+
+为什么？因为下课在一个嘈杂的环境，短时间内会经历很多打断——过来的同学说"走，陪我上个厕所""别学啦，休息休息吧"，那你的思路是不是常常会受到干扰？而这些它**不吃思路、不吃你的 CPU**。
+
+> 把这些任务安排到碎片化时间来处理。
+
+这也是之前我在评论区经常回复的课间的用法——**把大块的时间抢出来，留到晚上给那些重难点准备了，给那些需要思考的任务准备了。**
+
+## 三、10 分钟的三大忌讳
+
+下一个再讲，10 分钟之内最忌讳的是什么东西。
+
+### 第一忌：八卦嗨了
+
+什么叫八卦嗨了？在社交、在防守休息这里，我们休息的目的是不是为了**放松心情**？我们和别人八卦一下，是不是为了让自己开心一点？而如果这个八卦深度太深，你上课还在琢磨这个事，是不是得不偿失？
+
+比如说："我听说那个谁好像喜欢那个谁来着……"这时候老师说"好了，上课了"，回去没说完啊——不知道喜欢的是谁，但是这个话已经放出来一半了，行了，这一节课都在琢磨这个事——他到底喜欢谁啊？他怎么还会有喜欢的人啊？经常有这样的情况吧——**下课讨论的话题没结束被打断了，但是还一直念念不忘**。
+
+这个非常忌讳。**重要的八卦一定要拿出专门的时间进行深刻的讨论，而不是用碎片化时间。** 和学习一个道理。所以要**保持对重要八卦的尊重**。这个下课第一大忌。
+
+### 第二忌：剧烈运动
+
+我们当年这些男孩子喜欢下课去打打篮球，作为一种放松，进行高强度的对抗。那么打完之后会不会觉得非常累？或者非常亢奋？那如果下节课是需要你深度思考的，有时候就很难能沉下心来。
+
+所以后来我们就改成**站在那里玩投篮比赛**，既能起到一个放松身体精神的作用，也不耽误下节课的专注度。那么经常有一些家伙喜欢下课疯跑，跑得回来喘得像条狗一样——那能起到一个放松的作用吗？
+
+所以休息，为什么说**走动而不是跑动**？**不要让自己感到疲惫**。别忘了我们是来做防守的，不是让你下课做身体上的进攻。
+
+### 第三忌：单挑重难点
+
+第三个，给一些下课喜欢做进攻的家伙们准备的。我刚才在这里强调了，写作业写什么样的作业。那有一些就偏偏喜欢去**单挑重难点**。不是说不可以去研究难题，这里也说了，有困惑可以提问，**但是不是单挑**。
+
+知道吗？当你单挑的时候，如果你没想出来，你想想下节课你心里烦不烦躁？想了 10 分钟，不仅没休息好，也没学出任何东西来，怎么样？就下节课了。好了，就像刚才我说的八卦嗨了是一个道理吧——脑子里念念不忘，而且还带着一点挫败感，还不如这第一条。
+
+并且**过度的用脑、过度的思考也会影响下节课的效率**。这个非常忌讳。**学会合理分配好你作业的位置，也是我们提高效率的一个重要技术。**
+
+好，三个忌讳一定要记好，这都是我们在实践里非常容易出现的问题。
+
+## 四、碰上拖堂老师怎么办？
+
+那么最后讲，如果碰上倒霉的拖堂老师怎么办？有些老师他就偏喜欢拖堂，拖到下一个老师站门口等着他，他才走，两场无缝衔接，怎么办？
+
+如果这些都没有办法去做了，有两个东西我们还是要把它抓好。
+
+### 1. 防守：动起来
+
+第一个要什么？在防守这块——**动起来！** 一定要动一下。两场之间如果唯一做一个防守动作，那就是**站起来动一动**。他就是再无缝衔接，也允许你上个厕所吧？他就是不允许你上厕所，站起来跟老师说："不好意思老师，我有点困了，我起来活动一下，放松放松。" 要动。
+
+### 2. 进攻：热场
+
+第二个，如果你一定要做一点进攻的话，下一场是场重头戏，哪一个动作？给下一场热好场。什么时候热？没时间啊——**在他拖的那会儿热**。
+
+> 一般来说拖堂不会是什么重要的事情。
+
+记住这句话。一般是有些题目没有讲完，而没有讲完的题一般都挺难，这个时候性价比是不是就出来了？或者是这个老师讲得实在是太啰嗦了，所以导致在正常节奏内没有讲完。
+
+下一场是重头戏，必须热场。**宁愿把他拖堂那部分舍掉。**
+
+## 结语
+
+这个就是关于课间四大环节如何好好的去利用起来。
+
+最后还是讲：**凡事无绝对。** 每个人所处的环境都不相同，自身的学习情况也不同，不要一概而论。这只是一个整体的系统的思路，具体怎么干，你们要在实践中不断的去探索，找到最合适的方案。
+
+最后还是回到开头那句话：
+
+> 高手过招，差距只在毫厘之间。
+
+讲这一期的目的，把它从录播课里拖出来给你们分享出来的目的，是要告诉你们：**要学会去在每一个学习环节里做优化，哪怕是小到这样一个短短的课间 10 分钟。**
+
+好，这就是这一场所有的内容。如果你有一些疑惑、有一些问题，或者有一些心得、有一些喜悦，一定要学会来抖音的评论区找我，特别是来自粉色小电视和红色小课本的粉丝们。
+
+最后再说这个私信——**私信一定要慎发**。因为这个周末又有大几百条私信，我不希望你们辛辛苦苦码了这么多字，结果最后我却没有看到，让你们失望。所以私信慎发，多在抖音的评论区留言、赞道、艳道。
+
+这期信息密度很高，那么想要真学到东西，是不是就要马上实践起来？不管你是已经放假了，还是正在学校里备考，这些技术马上实践起来。
+
+好，我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>不愿意上学？是你没学会苦中作乐！</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 不愿意上学？是你没学会苦中作乐！
+
+> 学渣守护者 · 2025-10-26
+
+## 开场
+
+一到周天又很焦虑吧？明天就要开学了，你为什么那么抵触开学？为什么在学校会让你那么痛苦？就一点没做好啊——**不会给自己找乐子**。
+
+我和我每一个上了高中的徒弟们都讲——高中生涯很苦很累，所以一定要**学会给自己找乐子，苦中作乐**，你才能坚持。
+
+## 一、我的高中精神支柱
+
+我个人属于那种非常放荡不羁、爱自由的性格，所以高中这种情况，我是最容易坚持不下来的那种人。什么让我坚持下来了？**不是学习给我的快乐，不是学习排名的那种成就感**，这才赢。
+
+这是我高中的精神支柱：
+
+- 每次下课 10 分钟的时间，下课铃一响，抱着篮球，几个小伙计一起冲下去就打 5 分钟，**特别快乐**。
+- 上自习学累了，从小卖部兜里揣来的零食，偷偷摸摸吃上一口，那种感觉**胜过任何山珍海味**。
+- 最后一个不用说了吧，是不是每个男孩子都经历过的——上了高三没办法打篮球了，每天午休完了趴在高高的窗台上，看着中午上学走进来的漂亮的学妹，是不是一种精神上的享受？
+
+所以你一定要有一个自己的精神支柱。
+
+我上学那会儿，周天晚上返校，除了我们这些喜欢打篮球的到得早，就是谁啊？一群最喜欢八卦的小姑娘，就像**村口情报站**一样，他们到得也很早。为什么早一点到那里？坐在那里讨论一下今天谁又跟谁好了——这是不是也是一种精神上的享受？
+
+虽然我们不提倡这种人后八卦的行为，但是是不是能够给你自己带来上学的动力，让你觉得"哎去学校还挺有意思的"？
+
+所以一定要学会给自己找一些快乐。特别是初中毕业、高中 3 年这些最艰苦的时候，要学会苦中作乐。
+
+## 二、吃馒头配辣条——苦中作乐的智慧
+
+记一句话——
+
+> **吃馒头配上辣条，吃的菜更多。**
+
+好好琢磨琢磨这句话的深意。
+
+吃馒头是不是主调？辣条是不是零食？首先在分清主次的情况下，你想要吃更多的馒头，你干吃能吃几个？你能吃几天？这是不是就像我们高中的学习一样——**偶尔有一点点小的调味剂，对你的学习不仅无害，反而有利。**
+
+记住，不要追求那么绝对的正确。我讲了，这是辣条啊，对不对？辣条是不是对身体有害？但是**追求绝对的正确，你一定会走进死路**，因为绝对的正确根本不存在。你要先保证你能吃得下第二天的馒头，是不是这个道理？
+
+所以这个非常重要。对于你们觉得上学苦、累、有压力、焦虑——学会苦中作乐。**苦中作乐的乐是最乐的，那一点甜有可能会让你终身难忘。**
+
+毕业以后大把的时间打篮球，数不尽的零食可以吃，数不尽的美女可以看，你还有那种感觉吗？你还有没有那种青春的美好的感觉？没有了。
+
+所以上学除了读书这个主劲儿，你还要知道什么驱动着你前进。**在你没有搞清楚学习的意义之前，绝对的正确是不存在的。能够站在场上继续才是最重要的。** 能理解吧？
+
+所以这是我强调的——如果你对上学有焦虑，一定要学会苦中作乐。
+
+## 三、分清主次：是吃馒头配辣条，不是吃辣条配馒头
+
+最后强调一点——要**分得清主次**。
+
+对对对，是吃馒头配辣条吧？不是吃辣条配馒头吧？
+
+我要看见一个漂亮的小学妹，我上课还搁那琢磨、我写作业还想"我什么时候他能够当我的女朋友啊"——那我是不是没有分清主次？**这是调味品。** 我要打个篮球打得很激烈，上课还在想"我怎么当时不撞死那个小崽子"，那我是不是就会耽误了上课是最重要的事情？
+
+所以在分清主次的前提下，学会苦中作乐，**长线战斗**，你才能够维持得下去。
+
+## 四、三观要正
+
+这就是今天要讲的这个最重要的东西，趁着这个悲惨的周天晚上。
+
+还有一个——**三观要正**。你的三观要正，**美好的事物是用来欣赏、用来尊重的**，不是用一些歪门邪道、乱七八糟的想法去随意地评判，或者是玩弄那些比较皮的男孩子们。
+
+三观要正，美好的事物是用来尊重和欣赏的。
+
+## 结语
+
+那么好了，我的视频要录完了。在这个悲惨的周天晚上，你们给自己的乐子找好了吗？
+
+记住——**长线战斗，能在场上比什么都强。**
+
+我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>写作业慢？这个细节要优化好！</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 写作业慢？这个细节要优化好！
+
+> 学渣守护者 · 2025-12-01
+
+## 开场
+
+你写作业为什么那么慢？除了熟练度和理解能力的问题，有一个细节必须把它抓到位，叫什么？**打断你的打断动作特别多。**
+
+所以就导致你需要不断地进入学习状态，而进入学习状态我们知道是一件非常困难的事情。
+
+## 一、一个故事：我和倒数第一的双料第一
+
+那我先给你们讲一个我当年的故事。
+
+我当年有一个非常好的搭档，是我们班的倒数第一。我俩非常投缘，坐在一起每天也非常开心。但是因为上晚自习，这个家伙喜欢和我聊天，导致我们双方都非常痛苦，没有办法进入好的状态。
+
+于是我们优化了一个细节，就让我们成为了多次考试里的**双料第一名**。这个双料第一不是正数第一和倒数第一啊，是**正数第一和进步第一**。
+
+哪个动作？就是优化了这个**打断**。
+
+我跟他做了一个约定——只有最后一节晚自习我们才能进行一点适当的放松和交流，剩下所有的时间，只要我在学习的过程中，他必须要像一个隐形人一样。就干了这么一件事，于是我们就成了双料第一。
+
+所以打断这个动作，如果你把它优化好，会对你的效率有一个极大的提升。那么今天就来讲一讲打断的情况和我们的对策。
+
+## 二、物理打断：常见的五种
+
+首先打断分成两种——**物理打断和魔法打断**。
+
+物理打断非常常见。
+
+### 1. 各种形式的说话
+
+比如说各种形式的说话——不管是来自爱你的父母、还是敬爱的老师、还是你的好友。只要在你写作业的过程中有其他的信息介入，是不是就破功了？
+
+而且不管讲的什么内容，与学习有关的或者是无关的，都能起到一个打断你的学习状态的效果。
+
+### 2. 频繁起来上厕所、洗脸
+
+第二个，经常没事起来上个厕所、洗把手、洗把脸——是不是这也会起到一个打断的作用？
+
+除非你说我就特别困、我去洗一把脸，但是没事咱就老往外跑，会不会影响我们的状态？
+
+### 3. 频繁吃水果零食
+
+第三个，没事去吃一点水果和零食。我并不反对在学习过程中为我们的身体和大脑补充一点营养，但是如果你的频率过高，是不是也会干扰你的正常进度？
+
+### 4. 手机放边上回消息
+
+第四个，手机放边上偶尔回回消息——一边回消息一边写着作业。**这个是对状态影响最大的一种方式。**
+
+为什么？因为你回消息，你的思路完全已经嫁接到另外一个世界里了。特别是回一些比较重要的消息，比如说暧昧对象。
+
+### 5. 边做边搜题
+
+第五个，也是你们经常干的事儿——**边做边搜题**。
+
+这个就像我平时在上课的时候，有些家伙喜欢一边做一边问我："老师这个题对不对啊？老师这个题怎么做啊？" 我给他们的结论一向都是——**你把它全做完了再问我**。
+
+搜题一个道理，边做边搜，因为你的多余动作太多了，所以会让你好不容易引起来的状态可能因为这一个动作就没了。
+
+这是常见的物理打断，包括但不限于这五种。
+
+## 三、魔法打断：思绪的飘走
+
+我重点要讲的是一个什么？叫**魔法打断**。这个是最厉害的。
+
+什么是魔法打断？就是当你刷到某个题目的时候、当你的作业推进到某个程度的时候，**你看到了一个能够引起你想象的词汇**。分成这两种情况——
+
+- 哎，里面有我前女友名字里的某个字。好了，你一下子就魂飞天外了。有没有类似这样的情况？
+- 或者刷到了一个熟悉的题目，一下子又想起了某场考试里那绝望的时刻；刷到了某一篇文章，让你想起了悲惨的童年。
+
+这些打断的是什么？**打断的是我们的思绪或者叫思路。** 上面打断的是什么？是不是我们持续写作业这个动作？这个动作在这里没有被打断，但是你的思路断了。就会出现那种"你人坐在那，但是你的魂儿已经飘到万里之外了"——是不是也是我们常常遇到的一种情况？
+
+**而这种打断往往比物理打断效果更大、持续时间更久。**
+
+打断这个东西，你们想着——**时间越久，拉回状态越困难**。如果我们只是说出去洗把脸清醒一下，一分钟就回来了，可能你的状态会很快衔接上；或者你搜了一道简单的题，就是为了判个对错、就是为了纠正一个知识点上的谬误，你的状态会不会回得很快？但是这种可能会导致你一个小时、两个小时回不过神来。
+
+## 四、对策：三个字——卡时间
+
+那么怎么办？还是老规矩，简单粗暴的办法，说多了你们也记不住。最直接的策略三个字——我之前在评论区群里面应该也回复过什么？**卡时间。**
+
+就这三个字，简单粗暴对付所有的打断。
+
+### 1. 紧迫感推着你往前走
+
+为什么这么有效果？第一个，考试的时候我们经历过——时间会给我们一种什么感觉？**紧迫感**。
+
+像昨天讲的那篇倒计时，在这种紧迫感的情况下，你就会感觉像后面有个东西推着你一样，你不自觉地就会往前走。而当你想去做一些这样的（打断）东西的时候，你会觉得在浪费你的生命、在浪费你宝贵的时间，你不愿意失去这些时间。这些动作自然就少了。
+
+### 2. 时间流逝的提醒功能
+
+那么为什么说卡时间对付魔法打断效果也非常好？
+
+因为魔法打断为什么厉害？是不是因为他**难以察觉**？而察觉是不是需要有一点提醒？比如有个人过来拍了你一下，说"哎，想什么呢"。
+
+**而时间的流逝，你看着那个针 1 分 1 秒地走，就是一种对你最好的提醒。** 是不是起一个提醒的作用？你会马上意识到——我想别的去了。
+
+所以解决打断的方法有很多，最好用的就是这三个字——**卡时间**。
+
+## 五、考试技术，平时训练
+
+包括在"卡时间的艺术"那期里，我讲的——我们想训练一个好的考试节奏怎么办？八个字，还有没有人记得那八个字？**考试技术，平时训练。**
+
+你怎么能够确定你用多长时间能做完选择、做完填空，做完了后面第一道、第二道大题呢？是不是平时练出来的？在你日常的作业里对自己做题的速度以及题目的难度有一个基本的评估，不就这么来的吗？
+
+那么说回到一开始我和我倒数第一的同桌的故事，我们优化最终的方案是不是也是给我们双方**约定了一个时间**？最后一节晚自习我们可以进行一些愉快的交流，但是前面全神贯注、各干各的。
+
+所以这个一定要去用起来。它不仅能够优化你平时作业的效率，还能够对你的考试节奏有非常大的帮助。
+
+## 结语
+
+那么这就是这一期的内容。正好今天是一个周一，面对着重重的作业，是不是马上实践起来？
+
+还是那句话——**干比不干强，马上就行动**。
+
+好，我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

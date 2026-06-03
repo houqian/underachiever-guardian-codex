@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>考完只会整理错题？教你全方位复盘成绩单！</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 考完只会整理错题？教你全方位复盘成绩单！
+
+> 学渣守护者 · 2026-04-09
+
+## 开场：这期视频的分量
+
+第一期视频带你吃透一场考试带给我们所有的信息。今天重讲重头戏——**复盘成绩单**。
+
+我用三句话来形容一下这期视频的分量：
+
+1. **如果你是一个新粉**，从来没有看过我任何视频，那么第一期我推荐的一定是这个。
+2. **如果你在一场考试里面存在任何问题**——考试之后心态有任何波动、学习方法上有任何疑惑——这期都能给你解决。
+3. **在接下来不久要推出的录播课里面**，你们会对两个字非常的熟悉，叫"吃透某某某"。那么它的原名叫**吃透成绩单**。也就是说它是从录播课里生生拽出来的，并且把它放进录播课里，它照样是重头戏。
+
+那么这是这期视频的重量。接下来我们进入正题。
+
+## 一、考试之后的三个疑难杂症
+
+开始讲我们在考试之后出现的三个疑难杂症。
+
+### 症状一：忘性大
+
+最近考试中不少家伙考砸了或者考好了，开始被情绪左右了——飘飘然或者是低迷。但是你们都有一个非常普遍的特性——**难受几天接着就忘了**。于是该怎么样怎么样。
+
+但是真的忘了吗？不会的。**到下一次考试前那个劲儿就反上来了**，就想起来"哎呀，我上一次考砸了"，就又开始慌了。
+
+这叫什么？这叫标准的**记吃不记打，好了伤疤忘了疼**。难受就难受三天，然后下次接着难受。
+
+### 症状二：突然失去动力
+
+在一场考试结束之后，会突然间失去动力。因为在复习过程中我们有一个冲刺的目标，但是考完了反而觉得空落落的，**失去了学习的主动性和积极性**。
+
+### 症状三：长期情绪波动
+
+一场考试经常会让一些脆弱的家伙们长期陷入到情绪的波动里——**持续的低迷或者持续的浮躁**。
+
+这一期专治这三个毛病。
+
+## 二、最重要的一句话
+
+我们首先讲一句最重要的话：
+
+> **一场考试的成绩永远不能代表你是谁，但是他一定可以告诉你——你的注意力该去哪里。**
+
+记住这句话。这句话的意思就是：**不要让你盯着那个分数的结果，而是去关注考试整个周期，它的过程。**
+
+## 三、复盘的整体框架
+
+那么我们首先分析原则上，对于一次考试，背后我们按照**从整体到单科**的思路去分析试卷。那么**状态、方法、知识点**三个不同的层次。
+
+- 首先先分析**状态**。状态又分成两种：第一个是你**平时的状态**，因为一场考试它的结果就是我们平时学习状态的反馈；分析完平时再分析一下**备考的状态**——临阵磨枪不快也光嘛，备考状态的好坏也会改变我们平时学习的结果，它们二者是一个相互作用的过程。
+- 然后分析**方法**。方法分成两类：全科的**通法**和单独某一科的**学习方法**。
+
+这里注意，状态（平时和备考）加上方法（全科类）——**他们三者统称为"优化"，叫全科兽医**。这也是平时在视频里我给你们讲的最多的一类东西。**不是仅仅局限于某一门学科或者某一个知识点，而是优化了你的整套流程，这个性价比是最高的。**
+
+- 最后才到了我们经常拘泥在的**知识点**上。我们分析试卷是不是整天就在分析错题？最多就是再回头看看知识漏洞，而**恰恰忽略了最重要的状态和方法**。
+
+## 四、复盘平时的状态
+
+### 1. 强引：人际关系
+
+投一号绝对是先分析强引——**人际关系**。
+
+你在这场考试对应的周期里面有没有出现过大的人际关系的波动？人际关系一般来说分成几种：
+
+- **和同学之间。** 这个是每天相处时间最长的。你有没有和身边的同学发生大的情绪上的波动？有没有新的关系生成或断裂？比如说新谈了个小女朋友，或者说新分手了；或者和自己非常要好的发小、同桌闹了别扭。这个东西一定会干扰我们后续所有的流程。
+- **和老师之间。** 有没有产生一些情绪波动？比如换了老师，我因为不喜欢他，所以牵扯到了这门学科；比如哪个老师上课经常针对我，导致我看他不爽；比如哪个老师特别喜欢我，所以我为此而奋斗。这是不是都是我们的常态？
+- **家庭原因。** 有没有因为和父母之间产生一些意见上的冲突？特别是在考试前一段时间压力上来之后，你们的压力上来了，家里压力也上来了，从而产生矛盾、产生口角，造成了我们心情的变化。
+
+### 2. 自卑情绪与自我攻击
+
+第二个分析：我们在日常学习过程中有没有产生**自卑情绪、进行自我攻击**？
+
+这一期复盘成绩单讲的比上一期更丰富，因为我出的视频更多。比如B站刚讲了，不要进行自我攻击、自我负面暗示。
+
+- 那平时有没有产生这种情绪？
+- 有没有在做题过程中碰到难题就想往后缩？
+- 在日常的训练里遇到一点挑战就想逃避？**畏难情绪**吧。
+- 有没有经常陷入到**灾难化想象**里？离考试还有十天半个月，先开始幻想自己考砸了或者是考好了的场面。
+
+### 3. 浮躁心态
+
+接下来分析一下近期的学习有没有陷入到**浮躁的心态**里？
+
+- 有没有因为上一次考好了，觉得自己是个人物？
+- 或者因为某一次两次在学校里面的作业、回答问题、检测取得了不错的成绩，所以飘飘然陷入到**眼高手低**的状态里？觉得老师讲的我都听得懂，所以考试自然手拿把掐。
+
+我经常讲，**一场考试如果你有特别大的意外**——这里不仅仅指意外考砸，更是说**意外考好**——那要重点分析它的原因。不找到原因，那下一次百分百还是意外相反的意外。
+
+### 4. 睡眠
+
+第四个，所有的学习类的东西都绕不开一个话题——那就是**睡眠**。
+
+在最近一段时间你睡得好吗？你的睡眠时长和睡眠质量怎么样？
+
+这里注意，**只要是牵扯到学习的东西，睡眠就相当于它的眼睛**。你想想你没有眼睛在那里生活着，你会受多大的影响？这地方跳不开的话题。
+
+## 五、复盘备考的状态
+
+把这四个平时的状态分析好，接下来我们进一步分析在临考我们的备考状态。
+
+### 1. 抱佛脚的力度
+
+第一个就是我们抱佛脚的力度：
+- 你采用了什么样的复习策略？
+- 你提前了多久进行复习？一周、三天还是当天晚上？差距很大的。
+- 你有多重视它？
+- 你复习有没有按照期末考试前我给你出的那期**性价比复习**来调整自己的复习策略？还是像无头苍蝇一样漫无目的、心浮气躁地在那里复习？
+- 你在复习过程中的心情是什么样的？是一边很焦虑一边复习？还是丝毫没有感受到紧张的气氛？还是从容不迫、按部就班？这三者区别是很大的。
+
+好好想一想为什么会产生这样的原因——**复习的心态**。
+
+### 2. 临考状态
+
+第二个，在考试前到了考场上了。我最喜欢研究的就是这一段时间——**从考试即将开始到考试完全结束**。
+
+- 那临考的时候你的心情是什么样的？
+- 有没有适度地给自己来上一点点**自我暗示**？
+- 有没有调整好每一门科考试前的心态和思路？还是到了考场脑子一片发懵，把平时积累的技术和知识点忘得一干二净？
+- 临考状态有没有觉得自己**志在必得**，把最好的状态调出来？
+
+### 3. 考试过程中的技术
+
+下一个，在考试过程中——这个时候是我们考试技巧密度最大的地方。
+
+- 那有没有受到身边人的影响？旁边一翻试卷，觉得比自己厉害了，陷入到**考场暗中的较量**里，干扰了你的答题节奏？
+- 老生常谈，有没有在考试里面尝试去**卡时间**，找到领先的感觉？这点非常重要。平时有没有训练？平时没有训练，那你考试就很难用得出来。
+- 说点有意思的，**这次考试脑子里面又放的哪首歌呢**？有没有及时地进行干预？我说了，考场脑海音乐不要进行强行的对抗，而是学会接受它的存在。
+- 有没有及时地进行**深呼吸**做调整？深呼吸的时候，脑子里是不是还在胡思乱想？
+- 有没有再度碰上熟悉的**考场白月光**？好久不提这个词了——平时看着眼熟的题目结果在考试里面就怎么也想不起来，因为它导致整场考试节奏崩盘，所有的时间全部打乱，到最后没写完或者是草草收场。出现这种情况了吗？
+- 有没有利用好前一期刚讲的**草稿纸的技术**？还是继续在里面龙飞凤舞、笔走龙蛇，到最后检查的时候什么也看不清，从头计算？
+- 说到检查了，那有没有实现啊当时讲了三期视频的**无铁证不改**？还是说在最后一秒又没忍住，把答案改上了呢？结果一对答案，错了，又吃一亏。
+
+这是考试中的技术。当然还有很多其他的技术等待我们去发掘。你这一场考试有没有收获什么心得？**这样的心得，实战里拿出来的就是最宝贵的经验。**
+
+### 4. 两场考试之间
+
+接下来我额外添加了一点，相比上一期，叫**两场考试之间**。
+
+两场考试之间可不仅仅指的是上场语文下场物理，更指的是如果考两天正儿八经的模拟考试，那前一天考完了，中间那天晚上你是怎么度过的呢？
+
+- 你是在那里大量地去刷新题、看错题、翻课本？
+- 还是你依然记得我说的那句——**离考试越近，拼的越是心态**？你有没有定得下来？
+- 那在两场考试中间，有没有听到那些互相对答案的大喇叭？那些**丧门星**有没有离他们远一点？还是你也是忍不住主动对答案的那个人？一对，好了，错了，下一场考试心态崩了。有没有出现这种愚蠢的行为？
+
+## 六、复盘学习方法——全科通法
+
+然后分析完备考状态之后，接下来我们再分析一下我们的学习方法。方法类的东西，首先分析全科。
+
+### 1. 预习：深度
+
+那么全科哪几个方面？录播课马上就上重点，都会就每一个板块做详细的说明。
+
+第一个，**预习**。平时在预习过程中我想问你们有没有这个步骤？**五成六成以上的人都没有，本末倒置**。其中一条就是因为没时间所以不预习，实际上是因为不预习所以导致效率低、写不完。
+
+**预习记住两个字叫"深度"。** 当然它的前提是你要先有这个动作——**有这个动作就比没有强**。那有了之后，你的深度到哪里了？
+- 你是简单看一下课本？
+- 还是顺便把概念、定义、定理都吃掉？
+- 还是你把例题也分析透了，课后习题也做完了？
+- 甚至额外增加一些巩固训练？
+
+当然我知道大部分高中的没有时间，那你能进行到第几步上，你第二天听课一定会舒服得很，特别是高难度的理科。
+
+### 2. 听课：参与度
+
+第二个，关于**听课**。最近听课状态好吗？上课有没有走神？有没有犯困？有没有交头接耳？就是专注不进去。
+
+那听课重点复盘一个字叫**参与度**。参与度决定了你一节课有多少时间能用来有效的吸收。而参与度是和什么有关系的？**是和你的上一个动作有关系的，是和你有没有带着问题听课有关系的。**
+
+### 3. 作业：效率
+
+第三个，**作业**。作业记住一个字——**效率**。
+
+作业又是和听课挂钩的。你的听课专注度如何，决定了你晚上写作业的效率如何。说句大白话就是——你写得快还是慢？为什么初一初二就能给干到 12 点、凌晨一点？一方面是因为布置得最多，更主要的是我们效率太低。
+
+上一期我就讲过一句话：**不要因为作业布置得多就成了我们低效逃避的借口。** 作业的艺术那期没看的抽空一定把它看一下。要有**优先级**地来写作业，要有**需求精准**地写作业，而不是给你布置多少你不经过自己的思考就全把它写完，还搞得自己很累，甚至牺牲我们的睡眠时间——**本末倒置地写作业**。
+
+### 4. 复习：思路
+
+那关于**复习**，记住一个字叫**思路**。刚才说了，思路决定了你在复习过程中的状态。
+
+那你思路在方法这里决定了你有没有**性价比**：
+- 你为什么这次会强这一科复习而弱内科复习？
+- 那有没有取得效果？这次如果没取得效果，那下一次应该怎么办？是不是要**快速试错**？
+- 你的复习质量如何？你以笔记优先还是以错题本优先？还是你压根就没有错题本？那没有错题本，能不能把平时积累起来的学案试卷找出来高效地利用它？你利用得到底够不够高效？还是只是做了个动作敷衍了事？
+
+是不是要分析到这么一个程度？这就是那个字——要**专注于你的思路，考虑你的性价比**。
+
+## 七、复盘单科方法
+
+然后分析完全科了之后，这三类最重要的都已经被解决掉了，我们接下来分析一下单科的方法。
+
+### 1. 大量出错的题型：定点狙击
+
+单科这里注意——关注你在某一科里面**大量出错的题型**。
+
+比如说**完形填空**、比如说**七选五**、比如**语文的文言文**，或者你就是个**作文困难户**、数学**一次函数逢考必错**、圆一窍不通这些东西的。
+
+那关注到这类题型之后，**马上找到你的教辅进行专题训练，这个就叫"定点狙击"**。
+
+找出你的问题来，就要针对性地强化。这种刷题性价比非常高。**这也是考试带给我们的巨大的价值。** 你明明知道自己存在这方面的问题，还不想对策，还不往上砸时间，那不就等着下次继续搞你吗？
+
+### 2. 逢考必错的章节：找断层
+
+第二个，有没有可能在某一个章节上我们逢考必错，是我们的重灾区？那这样一个章节极有可能就是我们的**断层**。
+
+**录播课里面有一场非常重要的叫"定位断层"。** 很多家伙都知道自己存在漏洞，但是找不到。
+
+除了录播课里讲的方法，这个也是一个好办法——观察一场考试里面对应的哪个章节的知识点出错率特别高。比如**物理的浮力**、比如**化学一提到相对原子质量的计算框框的错**。那是不是要关注这个章节和它的**前后关联的章节**？
+
+记住我后面那句话：
+
+> **知识永远不是独立存在的。你这一块儿学不好，那它的衔接处一定也有问题。**
+
+不仅要把这个章节补好，还要考虑到它和前后的衔接有没有做好。这里有点抽象，但是只要你去做，你就能理解为什么我会这么说，它有多重要。
+
+### 3. 强项和短板都要复盘
+
+然后额外补充一点：注意你在这场考试里面的**强项和你的短板**，不管这个强项和短板是不是你自古以来遗留下来的通病，都要对它进行深刻的复盘。
+
+**复盘强项**：我考得好，我一直保持着优势，我语文遥遥领先、我不听课都考得好、我英语每次都在 130、140，那为什么我能够保持得住？我平时是不是有一些好的习惯？我采用了什么备考策略？是不是要回头找？这个要重点复盘。
+
+**复盘短板**：那我的短板不管是长久以来的弱项还是突然掉下去了，那我平时哪个地方没有做好？我和那些高手们差在哪里？我自己有哪些问题没意识到？这个东西可以适度地去和身边的同学或者老师交流，让他们帮忙出谋划策。**因为短板上有些问题，一定是因为我们平时自己看不见，所以导致了这样一个结果，而来自身边人的建议有时候很重要。**
+
+## 八、复盘知识点
+
+接下来讲知识点，知识点如何去优化它。
+
+### 1. 粗心：八个原因精准定位
+
+老生常谈，对于一场考试一定会发生的就是**粗心**。
+
+我经常讲什么叫**超常发挥**？超常发挥就是**拿下每一道本该拿下的题目**。
+
+那粗心就像误差一样，可以把它缩小，可以控制它，但是很难完全杜绝。那你这一次又有多少题目是因为粗心失分的呢？
+
+**粗心八个原因**，告别粗心那期，把它**精准的定位**，而不是用"粗心"两个字敷衍了事。如果你在这个地方敷衍了，没有定位出原因来，那下一次一样的继续粗心。
+
+第二个，粗心这里**不要说**："如果我把这些粗心的分加上，我本来可以考 500 分，结果因为粗心只考了 460 分。" **不要这么去思考问题。**
+
+我说了，做复盘一定要非常的平静而理性。而这种说话格式是什么？**是标准的内耗。** 你一旦开始琢磨这个了，你就不够理性了，你的情绪一定会被点燃。粗心本身就是一件很令人后悔的事情，所以这里**一定不要去加这个分**。**输了就是输了，要输得起。**
+
+### 2. 半生题（半熟牛排）：优先解决
+
+第二个，我们在考试里会遇到一些**理科里面平时解过的题目但是又做错了**，**文科平时背过的东西考试愣是没记起来或者答得模棱两可**。那这种东西就像一块**半熟的牛排**一样，只要稍稍再加一点火候，是不是就熟了，就可以食用了？
+
+所以**它性价比非常高**，是我们优先要解决掉的问题。能够最快的让我们摆脱掉考砸的低迷情绪。先把这类知识点梳理好，整理到你的错题本上，**特别是重复出错的**。
+
+### 3. 全生题：从预习开始补
+
+那第二个，对于一些全生的——什么叫全生？我一看这个题就没思路，文科我一看问的这个情境见都没见过，往上答这个答案和这个题目有什么关系，我想不到。**这个就叫全生。**
+
+它背后一般来说是我们存在**漏洞或者断层**。
+
+它的性价比也很高。它的性价比在哪里？**不在你复盘的性价比上，在你提分的性价比上。** 一旦你花上时间把它彻底搞明白之后，因为这一块你本身全是空白，所以它的价值会特别大。
+
+那这个地方补的时候怎么补？注意，**就一个动作——按从来没接触过，从预习这个步骤开始补**。无非就是没有了听课这个环节，紧跟着给自己做训练，然后巩固复习。
+
+## 九、结语：系统复盘，分享心得
+
+那么这些所有的就是一场考试之后我们如何做一场系统的复盘。
+
+学习方法这个东西一定不是单一的某一个点你做了优化它就会取得很大的效果，**一定是成系统的整套地给它全盘压上、火力覆盖，才会拿到我们想要的结果**。
+
+那如果最近你正处在考试之中，最近考砸了或者是考好了，不知道接下来该干什么、失去了目标、没有动力，接下来是不是马上拿出你的试卷开始整理复盘？
+
+### 最后一点：分享出去
+
+最后再提一点：复盘完之后，可以把你复盘的心得和你的结果**分享给你身边的朋友、老师，或者是贴在我的评论区**。
+
+这个过程一方面是展现我们自己的上进心，**告诉自己，我是一个很上进的人，我的思路很清晰，我的目标很明确**；第二个也可以让更多的人给你提出一些建议。
+
+那么最后回到一开始的那句话：
+
+> **一场考试的成绩和分数永远定义不了你是谁，但是它一定能够指引你的注意力去哪里。**
+
+那现在请问各位，你们的注意力还是在那个低迷或者耀眼的分数上吗？还是应该到你存在的问题上？
+
+今天晚上考完之后，马上实践起来。我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

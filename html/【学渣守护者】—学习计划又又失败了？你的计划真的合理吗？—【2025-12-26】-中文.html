@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>学习计划又又失败了？你的计划真的合理吗？</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 学习计划又又失败了？你的计划真的合理吗？
+
+> 学渣守护者 · 2025-12-26
+
+## 开场
+
+周末到了，是不是又准备发愤图强了？很多人在看完我两期**《周末防后悔攻略》**之后，第一次体验到了完成任务的爽感。但是这丝毫不妨碍还有一部分家伙依旧当着**连败将军**。
+
+那么为什么你的计划这么难以执行？还是那句话——**和意志力没有半毛钱的关系，是你计划的本身就很难执行**。
+
+周末防后悔第三期，讲一讲什么是一个好的计划，什么又是一个坏的计划。这里的好坏指的是**是否容易执行**。
+
+那么一首 BGM 的时间，我将把好的计划的所有元素给你们列出来。BGM 想完，我的内容讲完，你们马上执行。
+
+## 一、卡在第一步上
+
+我们就以做计划为例。**我发现很多人都折在第一步上。** 此时此刻到了周末，是不是在脑海里想着"我要做个计划"？大多数人是不是都这么想的？
+
+那么如果你是这么想的，你能够执行的难度会非常的大。是不是违反了做计划的原则？**做计划讲究拆得越细越好。** 是不是降低你的启动门槛和你的思维过程？
+
+## 二、什么是一个好的计划？
+
+那么什么是一个好的计划？
+
+好的计划在看完这期视频之后，怎么样——**拿起一支笔，在离你最近的那张纸上，用 10 分钟写出三条周末计划**。这就是一个好的计划。
+
+它包含什么样的元素？
+
+### 1. "视频结束后"——行动的时机
+
+第一个，"视频结束后"——这个说的是什么东西？指的是你**行动的时机**。这是第一条，专门用来对付我们心里的"再等一会吧""再玩 5 分钟"——是不是专门用来对付这个的？这叫**行动的时机**。
+
+### 2. "拿起一支笔"——明确的动作
+
+第二个，"拿起一支笔"——这个是什么？这个是不是**一个动作**？**人是习惯于接受指令的动物**，你的目标明确到一个动作，你能够执行的可能性就会大很多。而如果你只是停留在脑海里想，那么从想到动起来这一下子，这就是非常遥远的一段距离。
+
+### 3. "最近的那张纸"——降低启动门槛
+
+第三个，为什么要在最近的一张纸上？这个"最近"的说的是什么？
+
+我是不是一直在讲，叫**降低启动门槛**？启动门槛是什么？是你一开始做这件事情的难度。我说了，你想去做一件事情，这件事情是你**伸手就能做得到**，还是你需要**站起来走到你隔壁的房间去**？这两个事情的难度天壤之别。它牵扯到什么？是不是我刚才说的启动门槛？
+
+**你的启动门槛越低，你越容易把这件事情行动起来。** 所以这个为什么是"最近"？叫降你的门槛。是不是所有的计划都要有这个标准？
+
+### 4. "一支笔"——明确的工具
+
+然后为什么要强调这个笔和这个纸？这是不是你行动的**工具**？我知道有不少家伙特别是有点强迫症的，连用什么本子、用什么笔，是不是都需要经过一个思考过程？
+
+那有没有可能这些东西也在妨碍你完成你的计划，在**消耗你的精力，消耗你的思考，浪费你的时间**？所以这里如果再精确一点，叫什么？**拿起一支黑笔。**
+
+### 5. "花 10 分钟"——卡时间
+
+"花 10 分钟"——这是在干什么？是不是**卡时间**？老生常谈了吧。
+
+卡时间有一个什么样的原则？三条计划需要 10 分钟来做吗？不需要吧。但是为什么我们还是设置了 10 分钟？**卡时间要宽呀。** 只有卡宽了时间，你才能体验到那种**领先的感觉**。这是**卡时间的艺术**。
+
+### 6. "写出三条周末计划"——绕开完美主义
+
+"写出三条周末计划"——你们想说："老师我周末有这么多事情要做，我除了要完成学校的作业之外，我还要有自己的补漏洞的计划，我还要进行复习。"
+
+**不要想这么多，先完成一部分。**
+
+这个叫什么？**绕开了完美主义的陷阱。**
+
+当你把你的周末安排得满满当当、你什么都想干的时候，很有可能你会发现到最后什么也没干好。但是如果你先完成了一部分呢？是不是就有了一种"**我这个周末没白活**"的感觉？而这种动力会驱使你进一步地完成你接下来的任务。
+
+周天为什么会拍大腿？是不是因为周末啥也没干？那么有这个东西在这，最起码我们是不是不会后悔？我们是不是会有一点充实的感觉？
+
+## 三、不要追求完美
+
+所以这个就是做计划里面应该具备的元素。还是那句话：
+
+> 不要去追求完美。这么多东西、这么多元素，你只要在你的计划里面具备了两到三点，你这个计划的可执行性就会非常高。
+
+而如果你只是停留在一个简单的想法呢？甚至你都不愿意拿起笔去写，那么这个计划 99% 是要失败的。
+
+## 结语
+
+那么 BGM 要讲完了，我的内容也要讲完了。下一条视频，我相信你刷到的很有可能就是"有个男人叫小帅"。
+
+那么如果现在不做出一点行动，当你的手指往下一滑就破功了。还记得**5 秒启动法**吗？是不是倒数五个数马上去干？
+
+在评论区告诉我你能不能完成你的计划，然后心里面给自己倒数五个数，数到一马上就行动。我看看这周末谁周天还在拍大腿。
+
+好，下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

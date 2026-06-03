@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>120天朝夕相处，写给登宝们的心里话</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 120天朝夕相处，写给登宝们的心里话
+
+> 学渣守护者 · 2026-02-02
+
+## 开场
+
+每一个孩子都希望被看到、被关注、被在乎。这是我日更了四个月，作为一个教育博主最深刻的感受。
+
+那么今天是一期停更通知。不要紧张，这只是一个标题党，并非停更，只是改成了隔日更。标题党的目的是为了把你们骗进来，让你们听一听这期我讲的非常重要的内容。
+
+如果你看过我的视频，觉得老登人这家伙讲得还不错，不管你是一个老兵还是一个新兵，这一期内容一字不落地听完。
+
+那么讲一讲，为什么一定要改成隔日更，讲一讲这四个月以来我的感受，以及接下来我们应该怎么样去做事情。
+
+## 一、为什么一定要改成隔日更
+
+### 1. 为了照顾 B 站和小红书的登宝们
+
+首先讲，每天更一期视频对我来说轻而易举，但是为什么一定要断开，改成隔日？
+
+在这四个月以来，你们可以看到我在大音符的评论区高强度地活跃。为什么一定要在评论区回你们的评论？因为有时候一句话只要一秒钟，也许就能救了一个人的命；哪怕就是给你们只录一期视频，也有可能让你们目前的困境茅塞顿开，让你们恍然大悟，给你们换来很多时间；有时候也许就是发一个爆的那个小小的表情包，有可能就能救了一个孩子的命。
+
+因为在线下有一段时间，我曾经带过很多心理有严重问题的孩子，带过很多厌学的孩子，他们最希望的就是被关注、被看到、被在乎。所以我认为保持高强度地回评论是非常重要的。
+
+但是这段时间一直以来在我心里堵着一件事，就是我没有办法同时照顾到 B 站和小红书的登宝们，所以就导致了长时间他们一直在对着空气讲话。这个是我不愿意看到的。特别是当他们提出一些问题或者发表一些感慨的时候，我怎么会允许我的兵对着空气讲话呢？这个事情一直在我心里堵了很久。
+
+因为每个人的精力是有限的，虽然录一期视频很快，但是回评论是一个很大的工程。所以这是我改成隔日更最重要的原因——我要去照顾一下 B 站和小红书的登宝们。
+
+当然大音符的老兵们，为什么我一直坚定地站在大音符的战场里？**因为当年这批人率先选择了我，因为我的御林军和我的护城河在这里。** 这里有一批上古老兵，在我当年 B 站和小红书寥寥无几的时候，是这帮人首先让我站了出来。老话说得好啊——**得人恩果千年记**。这帮人让我从自媒体里脱颖而出，那么我不会让这帮人失望。
+
+这也是为什么，我一开始是一个并不喜欢玩抖音的人，或者说在很早之前，我的手机上就没有抖音这样一个软件。我什么时候下的抖音啊？是我发视频的第一天。在很早以前我的认知里面，这里面就是一些娱乐性质的内容，我从来没想到有一天我会站在这里给你们讲课，然后成为一个非常受欢迎的教育博主。但是还是那句话——得人恩果千年记。你们选择了我，我就会坚定地站在这里。
+
+### 2. 为了回应你们的长篇私信
+
+改成隔日更还有一个很重要的原因，就是因为我看到了在大音符上有非常多的私信。不管我怎么说"私信慎发，我们都到评论区去，让我集中来处理"，但是还是有很多私信，这些内容特别地长。
+
+我始终觉得，如果不给你们一些回应，你们辛辛苦苦码了这么多字，连个水漂也打不起来，我觉得很对不起你们。这个也是一直堵在我心里的一块大石头啊。
+
+我知道你们可能发很多内容去给这些大的博主。这个感受是因为当年我回了一个家伙，他特别感动，他说我是唯一一个这个体量的博主还能够愿意回他。所以我有时候觉得你们卑微得可怜啊，你们太需要被看到。你们为了解决自己的一个问题，辛辛苦苦码了这么多字，到处地去投，拿不到回应。我想让你们在我这里得到回应。
+
+虽然说改成隔日更之后，也不见得能够做到回复你们，但是我想回复的概率一定会更大，这个事情我是一定要做的。我知道依旧不能做到条条都回，但是最起码那些长篇大论，我还是想给你们一点回应的，因为有可能这是你们唯一的回应。这是第二个原因。
+
+### 3. 为了打磨录播课，打破教育垄断
+
+第三个原因。昨天在评论区，我看到有很多家伙们讲，看到身边很多同学一个假期花上几万块去补习。目前网上很多录播课我也买了，我也知道他们大概是个什么价格，我知道这个价格绝对不是一般家庭能够承担得了的。所以就会感觉很难过，觉得落后于别人，接受不到好的教育。
+
+我为什么一定要把这个录播课做出来，而且挂个低价？**我就是要打破这个垄断，就是要让农村的孩子们、让家境困难的孩子们，也能够有机会接受到最好的教育，用到最好的方法和思路。**
+
+所以这是为什么在今年寒假，所有的机构、所有的网课都在大张旗鼓地宣传的时候，我选择把手里这个录播课按住了去优化它，而不是借着这个时机推出来。所以改成隔日更之后，我会重点花时间来润色这个录播课，争取让你们每个人都买得起，每个人都能用得着，拿到手接着就能干。
+
+谁说便宜的东西就不行？**我就要做教育行业的蜜雪冰城，我就是来扰乱市场的，我就是希望每一个孩子都有一个翻身的机会**，而不是被那个高昂的学费震退。所以这个事情我也是一定要做的。
+
+这个是为什么要改成隔日更的原因。
+
+## 二、致谢
+
+### 致上古老兵
+
+当然在这里我特别想要感谢一下，从我起号到现在一期不落跟着我走下来的老兵们。我知道这一部分人到现在还是有很大的一部分，通过每天你们在评论区的留言打卡，我就能看到你们这些人——这些上古老兵。
+
+说实话，不知道用什么样的语言来感谢你们。这期可能是我逻辑表达最混乱的一期啊，我在其他的视频里的逻辑都非常的清晰，但是这一期——因为你看我说，人一旦有感性、有情绪，他就没有办法很好地表达他的理性，他就会做一些错误的判断——我不知道用什么样的语言去表达对你们的感谢。
+
+一个人能够在一个博主只有几百个粉丝的时候选择关注，并且一路看下来，这个我觉得真的是非常的有勇气和有自己的判断能力。其实在互联网上有很多非常优秀的博主，他们可能只有几百粉、几千粉，但是依然讲得非常好。那么这帮人为什么没有脱颖而出？很大一部分原因就在于他没有自己的护城河，没有自己的亲卫队，那一批最忠诚的上古老粉。
+
+所以我真的非常感谢有你们。在我大音符快到 10 万粉的时候，我的小红书和 B 站依旧是连个水漂也打不起来。为什么？因为现在个体做起自媒体是非常困难的事情。那后来为什么这两个平台也起来了？就是因为我大音符的兵涌进了这两个平台，帮我把这两个号推了起来。所以非常地感谢你们。
+
+### 致御林军
+
+第二个，感谢一下我的御林军们。前几天我刷到了一条视频，是我的老兵老董做的一个关于我喜欢的博主的合集，我相信你们很多人也刷到了。那这一条火了之后，我在评论区里看到了有很多关于对我的呼声，从侧面给我的正反馈。说实话非常感动。你们可以看到我在老董的视频下面活跃度不亚于我自己的视频。
+
+非常感谢你们对我的认可。还是那句话——**再大的博主也是你们一个赞一个赞点出来的。**
+
+不管你是哪个时代的登宝，是一个老兵还是一个新兵，能够帮助到你们，我非常开心。我觉得这个就是人与人之间的温度。我不是一个只会站在这里念一些学习方法、一些所谓的心态的这样一个机器，或者隔着屏幕这样一个电子人；你们也不是那一个点赞、一个收藏或者一条评论那样一个数据。我们都是人，你们也是人，我们也是人。既然是人，那就一定会有温度。
+
+这个东西是我在整个互联网上很少能感受到的东西。这也是为什么我坚定了，我一定要用长视频做筛选，把那些杂鱼虾兵蟹将那些烂东西筛到外面，为你们打造出这样一个非常干净的空间。
+
+我不是一个特别擅长表达感情的人啊，因为你们知道我讲视频一直强调，我们要保持理性，我们要恢复冷静，我们要有一个理性的心态做决策，这也是这么多年我做生意保留下来的一个习惯。但是看到那一条，我还是非常的动容。
+
+在这里跟你们分享一个我刚收到的好东西，这是一个在 B 站 10 万粉发给我的一个小奖牌。我也不知道这里面是不是银的，最近银价好像还不错，如果哪天吃不起饭了，还能把它卖掉，很不错啊。这个也是为什么我说一定我要会去这个 B 站、小红书回复一下，来自那边的响应，它不是一个数据，是一个活生生的人，在后面是一个带着困惑、带着疑问，或者带着赞美、带着鼓励的真的人，一颗心。
+
+**这个是网络真正的意义——把我们的心连在一起。** 这也是一个教育博主应该具备的素养，而不只是一个没有感情的复读机，或者把你们看作捞钱的工具。
+
+那么太过煽情的话也不多讲，希望你们都能好好干，给我的脸上贴金，我也会好好干，带你们杀出中考高考的包围圈。
+
+### 致消防队
+
+然后重点给我的消防队们讲一讲。这四个月，从 1000 粉的时候我就看到了有很多登宝讲"老登千万别火呀，我发现宝藏博主了啊，千万要捂好了，别让人看见"。我知道有很多博主，特别他在起号的时候只有几千粉的时候，都特别恨这些声音，都觉得"你看不盼着我点好，也不给我一键三连，也不跟我互动，不给我增加数据"。所以我经常看到有些博主会就这些问题发表一些负面的声音。
+
+但是我不这么认为。其实我挺喜欢消防队这帮家伙们的。为什么？**消防队生怕你火了，要把你捂好了，这些人其实内心是很在乎你的，他特别认可你，所以才想把自己捂好，想把你捂好。** 只是比较担心害怕别人的竞争和超越。这个也是我在停止对比那期里给你们讲的，为什么不要太在意别人，只能说明你们存在这样一个问题。
+
+但是其实你们这帮家伙，我知道打心底里非常支持我，所以这也是为什么我从来不会去批评你们，反而觉得你们很可爱。这是给消防队的留言啊——以后就不要那么去在意别人，当你在意别人的时候，有时候是不是注意力就不在自己身上了？但是在这个节点上，还是非常感谢你们这帮家伙们，每天为我贡献完播率（虽然我不在乎这些东西啊），非常感谢你们这份真心。
+
+那么这个是对这四个月以来每个支持我、跟随我的登宝们，向你们表示我最真诚的感谢，谢谢你们。
+
+## 三、关于仁义——我的初心
+
+我一直是一个有点浪漫主义的人。这个东西在我 18 岁做生意之后，在经历了生意场上的人心险恶，在见惯了教培行业家长们的势利眼之后，已经被打磨得差不多了。所以曾经很长一段时间，我认为就是搞钱，没有那些乱七八糟的。但是其实那段时间我并不快乐。
+
+这种快乐我在你们身上重新找了回来，找到了我自己的那份浪漫主义。我很早之前喜欢看武侠小说，其中有两个字让我非常向往，就叫**仁义**。什么是仁义啊？我这辈子都在努力地向这两个字靠拢。
+
+我是一个老师，也是一个商人。老师就应该带着一份书生气，而商人就应该有江湖气。那么也许我是唯一一个把这两份气质结合在一起的人。
+
+人这一辈子想赚点钱很容易，但是想找到一个让自己热爱的事情非常困难。
+
+从什么时候我发现我自己身上的"仁义"这两个字又回来了呢？从凌晨两点回你们评论的时候。说实话一开始做自媒体啊，我的初心不是这样的。我说了这么多年的打磨，但是有句话说得好——**见其生不忍见其死。** 有时候看到那评论我都不敢点开，为什么？点开我就想回一回，就回到凌晨两三点。
+
+这个东西就像在外面看到流浪的小猫嗷嗷地叫，它跑到你面前叫，你忍心不回它吗？你忍心不喂它一口吗？有时候觉得你们像这些流浪的小猫一样一样的。你喂它几口吃的，他就会亲近你，去蹭你，因为他们得到的关注实在是太少，他们就会加倍地还给你情绪价值。这些东西不是那些人心、不是那些利益能够衡量得了的。
+
+那个时候我就觉得，**教育不是捞钱的，教培是做教育，就是我这辈子要走的路。** 仁义仁义，我希望我一辈子的努力能够得到这两个字，向这两个字发起冲击。
+
+## 四、给登宝们的嘱咐
+
+### 1. 一定要去实践
+
+在我停掉了日更、改成隔日更之后，有一大部分每天打卡的登宝们，记住——**一定要去实践。** 虽然没有天天盯着你们了，但是技术是不是只有实践了才叫技术？心态只有应用了才是你们的，所以一定别忘了去做。为什么叫一个"补"字？把你们之前欠下的实践给补上。
+
+### 2. 看视频的顺序
+
+第二个，如果有一些之前的视频没看完，或者你是一个新的登宝，经常有人问怎么看视频，有一个什么样的顺序。这里集中强调一下顺序：
+
+第一个，一定要对上你的需求。其次，**状态类的视频要大于方法类的视频**。三要素嘛——**状态、方法、知识点**。状态方法知识点这一次在你们的期末考试里发挥的淋漓尽致，我收到了很多捷报，就是告诉我他们的状态很好，所以取得了很好的成绩。
+
+我曾经带化学的时候啊，战无不胜。但是化学好了之后，你们的语文呢？数学呢？英语呢？所以我一直在想给你们解决根本问题——怎么样做才能让你们所有的科目，不论初中高中都能变得很好？那么最好的办法就是从状态下手，从学习方法下手。所以状态类的视频一定要大于方法类的视频。
+
+第二个，不要只看点赞数，那个没有任何参考价值。点赞数只能说明那个话题热度比较高，比较普遍性，大家都有这方面的困惑。但是大家都有的困惑，一定就是你最要紧的困惑吗？不一定。所以要找到自己的需求，不要轻易地随波逐流。点赞高不代表我讲的好，也可能是底下有人骂我，把我这个视频骂火了。能不能理解——**流量和质量有时候不是挂等号的。** 所以看视频对好自己的需求，找到自己的问题，状态类的大于方法类的。
+
+### 3. 重点推荐几期视频
+
+然后重点有几期我认为很推荐的：
+
+- **复盘成绩单**——这是我认为所有的视频里讲得最好的，或者对你们最有意义的。
+- **破内耗**——这期我会重新把它拉出来再讲一次，这是所有心态类方法的指导视频。
+- **停止对比、玻璃心自救指南**——这些也是你们最容易出问题的地方，重复看一下。
+
+## 结语
+
+最后有一段话想送给你们。虽然这是一个短暂的告别（其实也不算告别，只是没有办法每天盯着你们了），我非常高兴能够看到在这个浮躁的时代，通过我的努力，能够在互联网上聚集起这么一批人来。这样一群优秀的人聚在一起，一群志同道合的人，一群充满着上进心的人，有旺盛的生命力的人，一群有温度的人。
+
+我经常在评论区里看到你们互相的鼓励，其实那个时候我特别欣慰。互相考试前打气，考砸了彼此安慰——这个东西说实话，我在别的地方没看到过，只有在我的评论区里。我会捍卫好这一片土地，我会继续加长视频的长度和深度，而不只是想着哗众取宠，搞一些流量类的东西。我要保证我的粉丝的纯度，给你们打造出这样一份美好的环境来。
+
+这就是最后想对你们说的话，给你们的嘱咐。有时候这个比我涨了多少粉，更让我感到开心。
+
+那么这一期堪称我所有视频里逻辑最混乱的一期。人嘛，一旦有了感情就会变得混沌，就会变得不知所言啊。希望你们能够 get 到我的意思，能够理解我的意思。
+
+然后还是那句话——**我的兵没有孬种。** 不论你们现在处在什么样的困难里，我永远是你们最坚硬的后盾。
+
+题目改一下，不叫"停更通知"，叫**永不停更**。只要我站在这，你们永远都有自己的后盾和阵营。
+
+现在马上实践起来。我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

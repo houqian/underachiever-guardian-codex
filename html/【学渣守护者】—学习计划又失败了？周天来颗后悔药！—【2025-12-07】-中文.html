@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>学习计划又失败了？周天来颗后悔药！</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 学习计划又失败了？周天来颗后悔药！
+
+> 学渣守护者 · 2025-12-07
+
+## 开场
+
+做了学习计划没执行的囊死囊囊囊——为什么我们的学习计划总是难以执行？
+
+特别是从上周五那期**《周末防后悔攻略》**过来的，在评论区里讲自己能够完成好周末的学习计划的，我相信最起码有一半没做到，没说错吧？是不是看对人了？
+
+那么为什么会出现这样的情况？出现了这样的情况之后，除了后悔、除了自责，我们还能干点什么？那么周天又到了这个**充满了内耗的时刻**，讲一讲：当我们的计划失败之后，我们应该怎么办？
+
+## 一、登宝的称呼
+
+首先讲一个我发现了很有意思的事情。我一般不会重复地欣赏自己的视频，因为我不是一个自恋的人。但是昨天无意间手滑点开了一条，发现你们给自己的称呼叫**"登宝"**。
+
+登宝啊，这两个字说实话，我这辈子没有想到这两个字能组成一个单词，非常有意思。我也没想到我的粉丝们竟然也有了自己的名称，很好。
+
+那既然这样，**我就一定不会让你们带着这个自责的情绪回学校**，特别是一周才能回来一次的家伙们。所以是坚决不会捶你们的。
+
+## 二、先化解情绪：不要自责
+
+然后我们正式讲一讲。这个当我们有情绪的时候、当我们陷入自责的时候，最重要的是什么？是不是**先把情绪化解掉**？化解掉了情绪，我们才能理性地做事。
+
+所以当我们发现自己这个周末又没能按照约定执行目标的时候，先破掉这个自责吧。
+
+我们对自己的要求不能执行，**这个属实是人之常情**——说到做不到嘛，很正常。为什么？因为**做计划是不是也是一项本领**？不是讲你听了我某一期视频之后，马上就拥有了这么一项能力。**能力是要靠在实践中训练获得的。** 你只是掌握了它的技术，但是在实战中操作上你需要不断的训练。
+
+那么这也是为什么我敢说那天评论区里面有五成以上的人做不到——这是规律。
+
+## 三、化解情绪的工具：写下来
+
+所以第一个，不要自责。化解情绪怎么做？哪一个字是**从情绪到理性最快的办法**？有大把的人知道吧，哪一个字啊？**写。**
+
+所以如果现在你正处在一个后悔的状态里、一个自责的状态里——写哪几句话？我之前在"摆脱低迷情绪"里面是不是教过你们这个技术？
+
+### 三句话模板
+
+注意：
+
+**第一句：** 我现在正处在什么什么样的情绪里。周天下午嘛，基本上都是自责，或者是愧疚，或者是后悔。
+
+**第二句：** 因为什么什么样的原因。一般来说都是因为计划没有执行到位。但是这里要求你的**原因一定要足够具体**。你只有足够具体了，你是不是才能知道问题出在哪里？我们写出来一方面是为了调整自己的情绪，另外一方面是不是**为了找到原因**？
+
+**第三句最重要：** 但是这周末**我收获到了什么什么东西**。这才是那一句要命的，才是那一句能够把你从自责的情绪里拉出来的。
+
+我们人做判断总是喜欢——要不然看到所有，要不然就是什么也没有，是不是就是整体的肯定或者否定？但是这第三句告诉我们：
+
+> 虽然我们的计划失败了，但是这个事儿没白干。
+
+把它三句写好，基本上你的情绪就能消掉一半了。
+
+### 配合自我暗示
+
+然后再配合一个技术——前两天周中上的重头戏——**自我暗示**。这个时机能不能用出来？当然可以了。
+
+你们习惯于对自己讲什么样的话？"我又拖延了，我太失败了"——是这样吗？特别是看了周五那天之后又没做到的，给自己心理打击是不是非常大？会不会觉得自己很失败？
+
+**不要这么想。马上转过一个说法**，叫什么？
+
+> 我只是不会做计划，下一次我一定可以做得好。
+
+是不是**正向暗示**？先承认自己问题的存在，然后暗示自己下次一定能做好。
+
+所以第二个，把教你们的正向暗示在这个地方打出来。两招下去，你们现在的自责情绪就消掉了一半。
+
+自责情绪嘛，主要来自于**对过去的自我攻击**，还有**对未来的担忧**——"我这周末又荒废了时光，我这次计划又没能执行，那我以后怎么办啊"，是不是这样的情绪？所以理性地把它们写出来，就会减轻大半。
+
+## 四、第二个技术：快速补救
+
+那么第二个技术——**快速补救**。
+
+这里的补救注意，一定不是让你们用一个小时的时间补完周末的作业——那个是另当别论。这里讲的补，**就是补救你的心态**。
+
+虽然我们也写了、也做了自我暗示，但是是不是那些任务依旧没有完成？那么找到你所有的任务里，你认为能够最快完成的一部分，**卡好时间，集中火力把他干掉**。现在还有点时间吧？如果一点时间也没有了，哪怕就是背几个单词、做两道题也行。
+
+事实效果非常好。你会给你自己的心理和大脑一种什么感觉？**虽然我没有如约执行学习计划，但是最起码我干了一部分。** 这一部分不在多少，只要有那种心态就完全不一样。
+
+## 五、最重要的：有效复盘
+
+第三个，这一期讲的最重要的内容，也是让你们带着回学校的最重要的嘱咐——登宝们，**有效复盘**。
+
+这个东西才是保证我们下一次能够如约执行的最重要的技术。做复盘，**复盘三个方面**：
+
+### 1. 查可执行性
+
+我们周五的时候是不是给自己做了一个很好的计划？第一个——现在去查这个计划有哪些地方**没有可执行性**。
+
+我们总是过于乐观和高估自己。那么这个时候是不是就恢复了清醒了？清醒的状态下看一看，**在你过度乐观的时候做的计划，哪里没有执行性**？这个时候看的可清楚了。
+
+### 2. 查时长的合理性
+
+第二个是什么？查你们的**时长的合理性**。
+
+是不是要求给你们做的计划都要配着时间？我说了，时间要怎么样？**一定要宽。** 你的时长够不够宽呢？是不是这个时候看的可清楚了？
+
+### 3. 查休息时长是否充分
+
+我还讲了——**休息时间多加一倍**，讲了吗？
+
+是不是有时候会觉得没有问题，我能够做得到？但是一旦执行起来，发现再给你加长两倍的时间，你也不够浪费了。
+
+所以第三个，对于一个计划来说，能够确保它能落地的重要因素什么？**检查休息时长是否充分。**
+
+### 为什么这时候做复盘？
+
+为什么一定要在这个时候做复盘？刚才讲了，这个时候你的头脑是不是最清醒的——前提啊，先把情绪破掉。当你保持了头脑的清醒，再去看你之前做的计划，**你就非常容易发现当时是不是 3 分钟热度，或者脑子一热，或者带着急功近利的情绪**。
+
+## 结语
+
+好，这就是周天下午最后给你们的嘱托。还是讲：**干比不干强。**
+
+> 一周的时间是一个标准的试错周期。大胆地改变，快速试错。
+
+既然已经给自己加上了**登宝**的头衔，那么是不是回到学校要打出一点**老登的风采**？回去以后好好干。
+
+好，我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

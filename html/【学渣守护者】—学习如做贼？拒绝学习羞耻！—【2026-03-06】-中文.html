@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>学习如做贼？拒绝学习羞耻！</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 学习如做贼？拒绝学习羞耻！
+
+> 学渣守护者 · 2026-03-06
+
+## 开场
+
+什么是**学习羞耻**？
+
+明明在努力学习，却像在努力做贼——书要偷偷的看，题要背地里刷。问就是没学，就是随便看看，反正就是绝口不提"我很努力"。
+
+谈恋爱被抓包了，不丢人；上课玩手机被逮现行，不丢人；**偷偷学习要是被发现了，那是丢了大人了**。这是不是我们常见的心态？
+
+这期讲一期重头戏——**学习羞耻的原因，以及如何针对性的把它彻底解决掉**。
+
+这个东西对我们学习上的害处，就相当于**骑自行车一边捏着刹车一边猛蹬**，就相当于我们封住了任督二脉去修仙——能飞升得了吗？所以想要爆发出我们全部的能量，这一关必须过掉。
+
+## 一、学习羞耻的三大原因
+
+### 原因一：社交压力
+
+社交压力主要有两个方向：
+
+**1. 竞争威胁。** 这两年有一个非常火的词叫**内卷**，指的是在一个环境中，当你与别人存在一定竞争关系的时候，你的努力就会引起别人的焦虑与不适。
+
+**2. 社交异化。** 第二个，当你身处的学习氛围特别恶劣的时候——大家都不学，如果你特别用功，你会被别人视作异类。所以社交压力也可以叫**社交异化**——不合群。
+
+别人都摆烂，就你在那用功；别人都没有那么勤奋，就你勤奋的扎眼。会不会让别人觉得**被威胁到**？会不会让别人觉得你这个人**自视清高**、和我们不一样？那就会孤立排挤你，就会来嘲讽你、打压你。这是不是我们最担心的社交压力？
+
+那么针对这种情况，给大家播一段 VCR：
+
+> "哎呦，学习呢？学英语啊，听得懂吗？装啥好学生呢？别学了，一个字听不懂，学什么？走走玩呢，打球去，别学了。"
+
+以上情况在我们的学习生活里是不是非常常见？别人的一句"你那么卷啊""你怎么这么用功""你要考清华北大吗""你学得明白吗"——诸如此类的言论，不论对方是出于真诚的对我们的钦佩，还是带着恶意的嘲讽，都会让我们感到不适。
+
+所以这是第一个原因，**为什么我们要藏着掖着，不愿意把自己的努力过程展示出来**。
+
+### 原因二：保留退路
+
+很多时候我们在心里总给自己一种暗示——**如果我不尽全力，到最后失败了，我就能给自己找一个借口开脱**。
+
+这背后反映的是**我们对自己能力的担忧**："我要是全拼上了，到最后没拿到结果，岂不是证明我就是个废物？"这是不是我们常见的心态？
+
+那么不展示努力过程：一个是不让别人看到，让别人来嘲讽我们；一个是**给自己一个安慰，让自己有一个随时能够退掉的后路**。其本质上就是我们**对失败的恐惧和能力的担忧，以及我们对失败错误的定义**。
+
+这是第二个原因。
+
+### 原因三：崇尚天赋
+
+在当下这个社会，在互联网上我们能够刷到各种各样的成功案例——不需要付出太多努力，平步青云，一帆风顺，轻轻松松拿捏。这背后是不是有一种**潇洒**的感觉？有一种**自在**的感觉？
+
+相比之下，那些勤勤恳恳、日复一日努力的身影，是不是略显笨拙了一些？
+
+**我们的心里都有一个美好的期待——那就是不劳而获，那就是一夜开挂封神。** 这也是为什么互联网这么喜欢造神，造出那些看似轻松拿结果的例子，来让大家觉得"我也可以"。
+
+那在这种舆论引导之下，**努力就成为了笨拙的代名词**。大家都不愿意承认自己是个笨蛋，那既然不愿意承认自己是笨蛋，那自然就不能把努力过程给大家展示出来了。
+
+所以这个是努力羞耻的第三个原因。
+
+## 二、针对性解决方案
+
+搞清楚了原因之后，老规矩——卡着原因找解决方案。
+
+### 解决方案一：以柔克刚，应对社交压力
+
+我们在面对社交压力的时候，有时候不是那么简单的一句"不管他"就能够办了事的。这句话说起来容易，但是在实战里面承受的压力需要我们的自身定力是非常强的。而大多数登宝们，我相信你们不仅是你们，甚至我自己都没有办法很好的做到。所以就要针对性的做一些技巧。
+
+#### 1. 分析嘲讽者心理
+
+第一个，我们分析一下嘲讽者的心理。之前在"不去嘲讽"那期我是不是给大家讲过——嘲讽者背后是因为**看到我们努力，他自己产生了不适**。这种不适往内走叫**内耗**，往外就是**嘲讽**，反映的是他的**自卑和不安**。
+
+那么搞清楚了这个原理，我们就知道来自外界的声音，不见得都是带着恶意的嘲讽。
+
+#### 2. 拉他入伙
+
+面对一些相对比较善意的声音，可以选择**当场拉他入伙**。
+
+比如当你的朋友过来："又在努力学习啊。"那可不可以马上跟他讲："你的数学不错，这道题我刚好没有思路，能不能帮我点拨点拨？"
+
+把他拉进来了，他成了你的同盟了：
+
+- 首先，他内心的那份焦虑感、那份不适感还有没有？没有啦。
+- 第二个，他成了你的同盟，你们是不是就成了一条战线上的了？**成了一条绳上的蚂蚱**了，你们的利益就捆绑到一起了，那自然他就不会再多说任何一句。
+
+#### 3. 利益捆绑
+
+此外在面对一些成绩不如自己的同学们的声音的时候，有没有可能选择使用**利益捆绑**？
+
+我在上学的时候基本没有受到来自身边同学们的打压，因为我们这一片区域都指着我这口锅吃饭。**当你们的利益一致的时候，你的学习也能够给他带来好处——你的作业能够给他抄，你的试卷能够让他看，那他还会嫉妒你考个高分吗？**
+
+这只是一个思路。我们在做强自己的过程中，并不妨碍帮助到别人。这种帮助可以是你下课给他讲题，那种**良性的帮助**；也可以是让他抄两眼你的作业，这种**恶性的帮助**。不管怎么样，是不是都能帮别人？
+
+这就是为什么**有些人厉害了别人不眼红，有些人厉害了身边马上一个朋友都没有**——藏锋敛气，是不是也是这么讲的？通用吧，是不是**以柔克刚**？
+
+#### 4. 最后通牒
+
+所以面对这些声音，先不要着急一棍子全打死，先把这些技术用上。这些技术用上之后，韩式油盐不进，那说明他就是冲着办你来的，他就是冲着恶心你来的——这种人再坚决的给他敲上一棍子：
+
+> 你不学，不要耽误我学。
+
+我们到了学校是不是就是来学习的？谁不想考高分？你不想吗？你不想出人头地？你不想考一个好学校光宗耀祖、为了以后的人生铺路？那你就躺平摆烂去，别在我面前碍眼。这是最后一招，这叫**最后通牒**。
+
+那是一开始不要不分青红皂白的都乱过去。带着恶意的毕竟还是少数，大部分人只是因为他看到你努力、他自己不努力，他焦虑。一定要分情况而定。这里面展现的是我们**高超的人际交往能力**，那么这个后面我还会再出很多视频来讲。
+
+### 解决方案二：接纳失败
+
+这个是针对的给自己保留退路的这一条。
+
+很多时候我们为什么不愿意看到自己失败？是因为害怕失败之后就**走投无路**了。但是会这样吗？
+
+失败它就反映一件事情——**调整方向**啊。做复盘不就完事了吗？能到绝境吗？
+
+> 人生就没有绝境。
+
+我可以非常负责任的把这句话撂在这。因为前一阵在 B 站有条评论问我"低谷"——忘了具体问的是哪句话了——我说**我这辈子基本都是低谷，但是没有绝境**。就是百分之百的绝境，它不存在的。
+
+**所有的失败都是为了我们调整方向、调整心态、优化方法而准备的，不会有什么大不了的。**
+
+先学会认清失败真实的定义，你才不会恐惧他，你才不会觉得"我好像努力了之后拿不到结果我这辈子就完了"——哪有那么绝对？
+
+认识到他了之后，不害怕他，自然就不会去吝啬自己的努力。
+
+### 解决方案三：尊重规律
+
+很多时候我们看到别人轻而易举的成功，往往有两个原因：
+
+1. **别人想要通过造神让你这么认为**，从而达到一种信任，完成他的目的
+2. **你选择刻意忽略掉他努力的过程**，因为你自己也不想努力，所以你就刻意地去无视掉它，给自己一种美好的幻觉
+
+这两种原因都是不健康的，是不是都不是客观事实？
+
+**我们要尊重客观规律。** 什么是客观规律？
+
+> 所有的成功都是需要日复一日的积累，没有不劳而获，没有那么轻而易举。
+
+我在"螺旋上升"那一期给你们讲过。你们有些家伙比较羡慕我的表达能力和我的逻辑思维能力，但是你们不知道的是——**我为了这一天做了整整 6 年的准备**。
+
+你们更不知道的是，**在我第一次和学生上一对一的时候，我甚至不敢看他的眼睛**。我是强势方，我是个老师啊，同志们。
+
+谁能轻而易举的成功？我现在能够当着你们几十万人的面看着你们的眼睛讲，但是当年就这一个家伙——我的第一个学生坐在我面前——我都不敢看他。怎么来的？**日复一日的积累，不断的重复，不断的训练，不断的优化，不断的失败。**
+
+登宝们，所以这才是规律，**任何人都绕不掉**。弄明白了这件事情，你就不会被那些轻而易举的成功冲昏了你的头脑，让你觉得那就是真的。你就会大大方方的承认：**我现在就是不行，但是这丝毫不影响我接下来为之努力。我不以努力为耻，我认为努力是必经之路，努力是我的荣耀。**
+
+不是喜欢追星嘛——男孩子可以看看自己喜欢的运动员场上的高光时刻，哪个不是场下超乎常人的努力换来的？女孩子可以看看自己喜欢的明星，哪一个不是在平日里对自己的演技精雕细琢，才有了大荧幕上的高光时刻？
+
+## 三、总结三个方向
+
+所以如果你现在还对努力存在着那么一点点羞耻，这期三个方向：
+
+1. **在社交上以柔克刚**
+2. **面对试图为自己留存退路来找借口——正视自己的失败**
+3. **面对崇尚天赋的社会舆论——时刻牢记规律**
+
+最后提醒各位：
+
+> 想要摆脱真正的羞耻，永远不是在原地等着想枷锁怎么样才能甩掉。你要冲起来，你要行动起来。当你的速度足够快的时候，身上什么样的枷锁、什么样的负担也能够被通通的甩掉。
+
+**这就是前进。** 这就是为什么我一直提倡**一定要去实践**。
+
+## 结语
+
+这就是这一期所有的内容。希望大家在这个与自己磨练的过程中，不仅能够收获一个满意的成绩，最后还拥有一个强大的心态。毕竟羞耻这个东西不仅仅在学习中会出现，在未来的人生中一定会再次相遇。
+
+最后预告一下下期内容——**50 万粉特别篇**，我们讲一期超级重头戏：**如何看待我们初高中阶段的恋爱**。
+
+50 万粉是个重要节点，恋爱是你们期待已久的话题。另外恋爱是两个人的事情，那自然不能由一个人来讲。这一期我等了很久，buff 叠满，周天下午期待各位准时到场。
+
+好，我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

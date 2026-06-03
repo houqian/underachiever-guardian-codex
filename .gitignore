@@ -1,0 +1,15 @@
+# Local Claude Code settings
+.claude/settings.local.json
+
+# Generated distribution package
+*.zip
+
+# Generated from README.md (regenerate with build scripts)
+README.html
+
+# Raw ASR transcripts in repo root (superseded by md/)
+/*.txt
+
+# Intermediate file lists
+_filelist.txt
+_filelist_summary.txt

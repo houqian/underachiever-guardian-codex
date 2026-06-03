@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>谁在给我们制造焦虑？斩断四大焦虑源！</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 谁在给我们制造焦虑？斩断四大焦虑源！
+
+> 学渣守护者 · 2026-04-13
+
+## 开场
+
+**有人在刻意放大你的焦虑。** 今天讲一期对稳住心态非常重要的内容——**斩断焦虑源**。到底是谁在给我们制造焦虑？
+
+我们讲**状态、方法、知识点**影响成绩的三要素，**状态排在头一号**。想要保证我们学习节奏的稳定，那就不能被别人轻易调动了情绪。所以今天给大家讲一讲如何识别我们周围那些制造焦虑的声音，它们背后发生的原理又是什么。搞清楚了，就不会被轻易地带了节奏、搞了心态。
+
+那首先讲一下制造焦虑的原理，接下来讲一下常见的四大方向。
+
+## 一、制造焦虑的原理
+
+那么什么是焦虑？**焦虑就是我们内心上进心和惰性的博弈。**
+
+那想要放大这种感觉，浅层次上非常简单，就是让我们**感到恐惧**。当你害怕的时候，你的上进心会被极大的打压，而惰性瞬间占据上风，那你的情绪会不会波动？波动了之后，你的焦虑就会被放大，就这么简单。
+
+那深层次上有一种更毒的手段，它不需要去刻意地让你放大恐惧，它不会让你察觉到。它只是**单纯地点出你的问题，打到你的痛点**。这个痛点很可能你之前自己都意识不到，但是因为他一说，"哎，发现了"，好了，开始焦虑。但是焦虑之后他不给你解决方案，明白吗？或者给你一个非常模糊不落地的方案——发现了问题得不到及时的解决，那剩下的不就是焦虑吗？能理解吗？
+
+这是制造焦虑的两种方式。
+
+为什么我平时不太喜欢给你们讲干打鸡血的视频？就是因为鸡血没有配上方法论，那它的热度很快就会下去，能理解吗？就像昨天那期，昨天那期基本上就算是一期纯鸡血。**我一般不到重要节点上，不预估你们的能量消耗得差不多了的时候，不会轻易地干打鸡血。** 大部分视频都是在给你们讲原因、配上方法论，是这样吧？
+
+## 二、四大焦虑源
+
+### 1. 互联网
+
+所以这个东西经常出现在网络上。我们经常能够刷到**"一个月从 300 分怒提到 600，我只做对了这一件事"**。能靠做对了一件事，或者用了一个方法、优化了一个细节，就取得这么翻天覆地的变化吗？不可能吧？所以点进去呢，一看说的一些都是大家都知道的东西，给的都是完全无法落地的方法。那看完之后除了觉得别人这么厉害、我这么不行，还剩下什么？什么也没有。那你不就焦虑了吗？这就是第一种——互联网常见的手段——**造神，给出完全不可能落地的方案**。
+
+第二个**故弄玄虚**。"我这里有一套绝密的资料，我这里有一个非常厉害的笔记，只要你有了这个，你就能够在短时间内瞬间得到一个什么什么大的结果。"这种东西不仅仅在你们学习类的文章里有，在任何领域、任何行业里都会存在。
+
+当我当年干教培的时候，初入教培，我经常就能刷到"独立老师靠怎么怎么样年入百万、月入几十万"这种蠢驴式的文章。那这是不是就在故弄玄虚来放大你的焦虑感？你和他一对比，发现自己是真的不行，你那点优势和自信荡然无存，你是不是就被带了节奏？能理解吗？
+
+第三个**威胁**。"这里有一个非常重要的资料，如果你不看，你一定少考 20 分。""这个技术如果你不学，那在什么时候你就一定会吃一个很大的亏。"这也是我们在网上经常能够看到的表达形式，是这样吗？
+
+当然我们要承认，有很多讲得好的老师和博主，他们用这样的方式来增加自己的曝光和热度，自媒体的常见手段无可厚非。但是也不乏有很多营销号和垃圾桶用这样的方法来圈流量。**在自媒体焦虑就等于流量**，把你先骗进来，甭管说的东西有没有点内涵，先进来再说呗。
+
+所以我们想要区分是真的有价值还是在纯搞焦虑，最好的办法就是看看他到底有没有吐出点真东西，还是说了一堆无用的废话。
+
+### 2. 父母
+
+来第二个。我们在生活中和父母打交道的过程中，难免也会受到情绪的干扰。
+
+第一个最常见的就是标准的**道德绑架**。"我为了你的学习，我付出了什么什么什么，但是你还不怎么怎么怎么样。"常见吧？标准的道德绑架——**因为我做了，所以你就要做**。这种东西不仅出现在亲子关系里，还会出现在感情里面。你做什么，那是你愿意的事情，为什么我也要跟着做呢？解决的是根本问题吗？有没有打到那个真正出问题的点上？没有，是一种**强迫式的付出**。
+
+来第二种。"你再不好好学，你以后就没有任何出息了。你就是给我丢人的，你连高中都考不上，你以后就混吃等死就行了，你的人生就废了。"叫什么？这叫**情绪宣泄**。
+
+第三种。"你看看人家隔壁家那个谁，你看看你们班里考第一名的那个谁，人家每天学到几点，人家多么用功，人家父母脸上多么挂得住，我呢？让你搞得丢人现眼。"这叫什么？这叫**诱发对比**。为什么我讲了"停止对比"、讲了那么多方法，你们还对比？很多时候也是受到原生家庭的影响。
+
+**原生家庭**这期我早晚要出，并且把它当做一场超级重头戏来讲。这里面有非常多的问题，你们很多时候在学习生活中出现的很多问题，都可以归因到这里。
+
+那这个是我们父母本身的焦虑与不安转移到了我们身上。因为他们没有办法第一时间接触到我们学习的结果，那拿不准情况，心里自然就会焦虑，焦虑又找不到合适的沟通方式，所以就通过这种**转移压力**的方法，希望我们能够学得好。
+
+### 3. 同学
+
+来第三种，和同学之间。经常能够听到："哎呀，昨天我又玩了一晚上、周末我又全荒废掉了，真是太难过了。"但实际上这个家伙有可能在家卷了一整天。这叫**释放烟雾弹**，目的就在于给你一种"我不用学也能学得很好"的感觉。经常有这样可恶的家伙吧？
+
+来第二个。因为我不学我感到焦虑，所以我就要把你给阴阳一下："你看你在这学这么用功，也没考得好多少啊。"**学习羞耻**——内心里面想过吗？周围会有一些人对我们进行阴阳和嘲讽，特别是在我们考砸了之后。"你看你前面卷了那么久，不是照样也没考好吗？"用对你的嘲讽来缓解内心的不安，是这样吧？
+
+来下一个**进度较量**。两个人在暗中较劲，比谁写作业写得快、比谁翻试卷翻得快——翻得快就代表学得好，用速度来缓解内心的焦虑，用速度来感觉自己学到的东西。这种在学习中也很常见吧？
+
+那它背后代表的什么？代表的是**在内卷之下我们的竞争恐慌感**。
+
+### 4. 老师
+
+接下来最后一个，有时候老师有意无意的一句话也会放大我们的焦虑。
+
+比如说**打标签**。"你们这一类今年中考高考肯定要完蛋，你们没有希望了。""你这种学生就只配上个技校。"听过这样的话吗？听过老师和别的孩子们讲这种话吧？
+
+第二个叫**人身攻击**。"这点东西都办不完，你这辈子还能干成什么事儿？""你就是一个蠢货。"诸如此类，甚至更恶毒的人身攻击。不仅放大我们的焦虑，这些负面的东西还会打击到我们的积极性，因为他伤害的是我们的人格。
+
+第三个**夸大后果**。"今天少读一页书，明天就少考五分。""今天如果你不拼命学，不使劲卷，不把该做的事都做完，不超量的完成任务，那明天身边的人就会把你超过去。"有一定的道理，但是有这么严重吗？休息一天能怎么样？高三初三因为生病请一天假，会有灾难性的后果吗？会直接影响到我们中高考最后的成绩吗？没有那么严重吧？
+
+但是因为老师希望我们学得好，他希望通过这样的恐吓让我们感受到紧迫感，让我们能够更用功，所以采用了这样的表达方式。**本质上是缺乏合适的教育引导的形式，所以只能用这样最原始、粗暴的手段。** 能理解吧？
+
+## 三、本质：焦虑是他们的，不是我们的
+
+那么这就是四大常见的焦虑来源。它们本质都反映了一个什么问题？反映的是我们的问题吗？注意啊。
+
+来第一个。在网络上，这些引流帖背后反映的是**他们对流量的需求**，他们渴望得到流量、得到关注、得到那一个两个粉丝，所以用这样的表达形式，而不是我们存在的问题。
+
+这个来自**父母的不安和焦虑**转移到了我们的身上，希望在我们这里得到安放。是我们的问题吗？不是吧？
+
+来这个来自同学的竞争和对比，这个是我们的问题吗？是**他们对于自己节奏感不足的恐慌**。阴阳人、比进度、放烟雾弹，是不是都是他们内心的恐惧？
+
+来下一个，老师对我们进行打标签、人身攻击、夸大一些后果，反映的是**他们教育能力的匮乏**，而不是我们本身存在什么问题。
+
+综上，这四大焦虑来源都在反映同一个问题——
+
+> 这些焦虑是他们的，而不是我们的。
+
+看清楚了这个问题，你就能够做到**不为别人的情绪买单**，你就不会被带了节奏、搞了心态。能理解吗？
+
+## 结语
+
+好，那么这就是这期视频所有内容。如果你现在正处在这样的环境里，身边存在这样的声音，并且确实被他干扰了，现在是不是应该及时地提醒自己——
+
+> 远离一切让你感到焦虑的人，不去听一切让你感到焦虑的声音。
+
+永远记住——**状态、方法、知识点。保护好状态，永远是保护好我们学习节奏的头一号。**
+
+那么现在今天、明天，在再次面对你身边这些人的时候，马上实践起来。好，我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>开学考试？最没用的考试，不必焦虑！</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 开学考试？最没用的考试，不必焦虑！
+
+> 学渣守护者 · 2026-02-28
+
+## 开场
+
+**开学考是所有考试里最没用的，完全不必要为其焦虑。它也说明不了任何问题。它的重要性甚至不如一场周测。**
+
+我是一个非常喜欢讲考试的人，任何一场考试我都可以给你分析得头头是道，但是唯独这个东西没有必要去拼命。
+
+所以如果你现在正处在开学考的焦虑之中，或者因为开学考考砸了正处在一个低迷中，这期四个字——**不必焦虑**。
+
+我们用逻辑来分析一下为什么开学考最没有用，然后讲一讲如何把它变废为宝，最后讲开学考对我们心态上影响最大的机会。
+
+## 一、回归考试的目的
+
+先让我们回归到考试的目的，很久没有提这八个字了——
+
+> **查缺补漏，锻炼心态。**
+
+放假没忘这八个字吧？那卡着定义找原因。
+
+## 二、为什么说开学考打不出效果来？
+
+### 原因一：缺乏完整的学习流程
+
+对于一场开学考，大部分题目的内容都是在进行**预习的考察**或者是**复习的考察**。那么它缺乏完整的一套学习流程。
+
+什么样的考试是有反馈性的？经历了**预习、听课、作业、复习**这样一套流程，这样的结果能够反馈到我们学习的每一个环节里，让我们来做优化吧。
+
+**开学考有这么一套完整的流程吗？没有。** 所以它给不了我们很明确的反馈。
+
+### 原因二：假期计划与考试范围未必重合
+
+第二个，很多蛋宝们在假期里有自己的学习计划，特别是寒假暑假这样的长假期，是不是利用这个时间进行查缺补漏？
+
+那我们的假期计划和开学的考试内容一定有一个很好的重合吗？**往往不是的。** 是不是我们自主安排的和学校安排的不一样？
+
+那这个时候不论你的假期计划有没有执行，它都说明不了任何问题：
+- 如果你假期计划执行得非常好，那有没有可能开学考和你自己学习的范围完全不同？
+- 如果你没有执行，那不管怎么样，这场考试是不是就该考砸了？
+
+所以综上两点，**没有什么好焦虑的**。这场考试的成绩排名能说明问题吗？说明不了。
+
+这是关于为什么开学考没有意义的原因。
+
+## 三、如何把这场没用的考试变废为宝？
+
+讲一讲对于这么一场没用的考试，我们如何把它变废为宝？就关注一件事情——**调整速度**。
+
+我一直强调，高手是什么样？高手不是从来不内耗、从来不低迷，而是**他调整的速度比别人要快一个月**。调整好了，人家一分钟就调出来了，那是不是时间差就打出来了？
+
+所以这场考试归根结底，我要看你们关于状态的调整速度：
+
+> **不管你考得多么烂，有没有受到打击，受到打击之后多久能恢复到正常的学习状态里——把这个时间记录下来。**
+
+关注我们的调整速度，**这就是开学考唯一的作用**。
+
+## 四、开学考的两大忌
+
+最后讲关于开学考的大忌。
+
+### 忌一：自我否定
+
+我知道有很多蛋宝们在这个假期里做了丰富的计划，并且执行得非常到位。如果因为我们做的计划和开学考试的内容不一样，导致我们考砸了，注意——
+
+> **这里千万不要自我怀疑，不要觉得自己的努力没有用。**
+
+这是不是标准的负面情绪？保持头脑的清醒。我学了一个假期的数学，开学我英语考的稀烂，又有什么所谓呢？
+
+### 忌二：陷入自责
+
+第二个，如果你在假期里"我就纯玩了一个寒假，我啥也没干"，**不要陷入到自责的情绪里**。
+
+因为考试成绩血淋淋地把我们这个现实展示出来了，所以就会在脑子里想"哎呀，要是我在假期里好好学一学，开学就不会这么难看了"。
+
+**不要这么想，不要带情绪。** 就像昨天那期里说的——**不带情绪，绝对翻盘。**
+
+所以不管你是执行得好还是执行得不好，开学考试考砸了没有任何影响。关注自己的调整速度，马上投入到新的学习里，是不是就完事了？
+
+## 五、给不同时间刷到的你
+
+- **如果你现在还没有开学**，还剩下为数不多的一两天美好的假期，那如果你想玩，是不是就踏踏实实地玩一玩？如果你还有作业没写、还有一些自己的计划没有完成，是不是就踏踏实实地干？**不要为了这场考试去做多么精心的准备。**
+- **如果你现在已经开学了**，已经经历了开学考试，那它的成绩没有任何意义，**不必为它感到自责或者是自我怀疑**，影响到我们后面的学习。
+
+## 结语
+
+这是关于开学考试这么一个小小的话题。最后还是那句话——**少想多干，干比不干强**。
+
+不管你是假期最后想进行一下狂欢，还是已经开学了即将投入到崭新的学习，是不是应该马上行动起来？不要有太多想法，**专注于当下该做的事情**。
+
+那么现在马上实践起来。我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

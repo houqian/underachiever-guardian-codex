@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>刚开学没状态？新学期自救指南！</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 刚开学没状态？新学期自救指南！
+
+> 学渣守护者 · 2026-03-04
+
+## 开场
+
+开学后如何快速恢复学习状态？
+
+对于大部分人而言，在两种环境之间做切换，一定会产生状态的波动。那么如果你能在这个过程比别人用的时间更短，差距是不是就拉开了？
+
+所以这期给你们讲一讲如何**快速自救**——三个方向、六种方法，让你们最快时间拿回战斗力。
+
+那么我们一直被教导在开学之后要**快速地收心**。那么到底什么才是收心？这是不是很笼统、很抽象的概念？这期把它分成了三类：
+
+- **第一个叫收心**——指的是收住我们的状态，让我们状态趋于稳定和平静；
+- **第二个叫收脑**——让我们的专注力从凌乱变得集中；
+- **第三个叫收身**——让我们从美式作息恢复到标准的中式作息。
+
+## 一、收心：找回归属感
+
+那我们还是从最重要的状态开始。收心这里记住三个字叫——**归属感**。
+
+归属感就是我们在不同环境的切换中，能够最快速度地让自己感受到——**我属于这个地方**。记住，当你在一个环境里待着舒服了，你感到安心了，那么其他所有的能力是不是都会紧随其后？
+
+### 1. 启动仪式感——祭旗
+
+第一个叫**启动仪式感**。
+
+在我上学的时候，我有一个非常不错的习惯——每次放假回到学校，我都会整理我的书桌。这个整理不仅仅是把桌子上收拾一下那么简单，我要给他来一次从头到尾的大清洁，然后在课桌上贴上一句我最喜欢的话。
+
+这个叫干嘛呀？是不是类似于有点开光？这个叫**祭旗**。是不是古代行军打仗之前都要做这么一场仪式？祭旗的目的是什么？它背后的心理学原理就是我们经常讲的叫**自我暗示**。为什么能鼓舞军心、能壮大士气？是不是通过这一系列的行为来告诉自己——好了，我已经准备好了。是这样吗？
+
+所以不管你用什么样的办法，回到那个位置上坐好了，要给自己来这么一套仪式感。哪怕就是在你新买的某一个本子上写上这么一句话，是不是也算作一种仪式感？这种仪式感能够很好的让我们找到重回学校的归属感。
+
+### 2. 社交破冰
+
+第二个非常重要的技术叫**社交破冰**。
+
+在假期我们是一个人独处，而回到学校之后变成了群居。那么群体想要适应这个环境，就要尽快地和大家重新建立联系。
+
+这个思路我是从我那倒数第一的同桌身上得来的。因为每次放完假之后，他都会早早到学校，然后在那里艰苦的等待着——我在那里嗷嗷待哺。等着干嘛？等着抄我的作业。但是他会做人，就会坐在他每次都给我准备好非常多的小零食，每次我给她做夜炒，他都会给我特别多的好吃的，让我感受到了一种来自群体的温暖。
+
+随后我借鉴他这招，每次假期结束回到学校的时候，我都会在门口买很多零食分给我的死党们，并且在这个过程中你可以和同学们聊一聊这个假期发生的有趣的事情，可以聊一聊新鲜的感悟和见闻。这个过程是不是就加快了你对群体的参与度？
+
+那么如果你身边没有这么多要好的朋友，那哪怕就是随便和同桌说几句、随便和前后桌聊几句，是不是也能增加你对这个环境的参与度？
+
+所以**尽快建立好新的归属感，是我们收心最快的办法。**
+
+## 二、收脑：把注意力训练回来
+
+然后再讲收脑。
+
+在假期我们有太多美好的时刻，我们经历了一个美好的春节，注意力极大的散失。特别是每天与手机为伴、短视频为伴，这些东西让我们的注意力变得极度的分散。所以回到学校重新开始 45 分钟、50 分钟一节课的时候，是不是就会感觉难以坚持？特别是一开始的时候。
+
+所以要把自己的注意力重新训练起来。注意，**这个东西是可以重复训练的——它既然能够散掉，也能够让我们隆起来**，所以不要自责。
+
+### 1. 节奏切换：从阅读长文开始
+
+那么具体怎么做呢？第一个叫**节奏切换**。
+
+我认为这一条对于我大多数的老兵们来说应该不成问题，因为你们是看我的视频一路过来的，在假期里都能耐得住性子听完我一个十五六分钟的视频，那么我相信你们回到学校也会很快的找到节奏。是这样吧？
+
+而对于没有办法坚持下来的登宝们怎么办？做一点针对性训练——**从阅读长文开始**。如果你每天有一点点闲暇时间，那么纸质书不失为一个很不错的选择；或者是做一篇长的英语完型。从这些地方下手，**刻意地把专注力夺回来**，即便坚持不下来，也要逼着自己忍受这个过程。
+
+经常有说叫"放假玩疯了、玩傻了"。什么叫玩傻了？玩傻了就指的是注意力无法聚拢起来了。所以如果你发现自己存在这样的情况，那么在闲暇时间一定要针对性的训练——英语的完型、语文的阅读、数学的中高档题，根据自身的喜好和能力，给自己选择一个去刻意的训练。
+
+### 2. 费曼学习法
+
+下一个叫**费曼学习法**，老技术了。为什么在这个节点上又把这招搬出来了？
+
+因为在寒假，我们大多数情况下接受的是不是**单点的输入**？而没有一个输出和反馈的过程。没有反馈，我们就很难知道自己的思考是不是正确的，就很容易失去思考能力。而回到学校之后，有了周围的环境，是不是要尽快地去恢复思考能力？
+
+那费曼学习法就是最快的办法——**把一个概念用最直白、最简单的语言讲给一个完全什么也不懂的菜鸟**。这是不是费曼学习法的定义？那在这个过程中，我们就能够看到自己逻辑上存在的不足。
+
+**比如举个例子。** 先找到一个菜鸟——来个菜鸟，熊猫师傅是不是心理学上的菜鸟？很好。那么我现在要给他讲明白什么叫归属感（是不是刚才给你们提到的收心这里的归属感？）。如果这个时候我给他讲——"归属感是个体在某一种群体中产生的被接纳、被认可、有价值的感觉"，你说熊猫师傅能听得懂吗？他是不是完全听不懂？
+
+而如果我换一个说法，我说："你是不是一个中国人？你喜不喜欢看中国的比赛？中国队夺了金牌你高不高兴？那这个东西就是你对于中国这个地方产生的归属感。"能理解吗？知道什么是归属感了吧。
+
+所以就是这样去把一个非常复杂的知识，用最简单、用他感兴趣的语言讲明白。
+
+那这时候有登宝讲："我是一个新手小白，我学的知识没有人比我学的更差了，那怎么办？"——**给自己讲**。如果连自己讲都不能组织起流畅的语言，那是不是说明我们对它的理解一定有偏差？我们自己讲的东西自己都不信，那是不是应该再去深挖一点？这就是这个技术存在的意义。
+
+## 三、收身：让作息和身体回到正轨
+
+那么做到了快速收脑，下一步是不是要收身？什么是收身？让我们的作息和生活状态尽快地步入正轨。
+
+那么第一个，我说了——**中式作业，美式作息**。中式作业是没怎么完成，但是美式作息在假期里那一定是坚决贯彻落实。是这样吗？所以开学之后的作息调整就非常重要。
+
+### 1. 强制开机——五秒启动法
+
+这里注意，要养成**早起**的习惯。一开始前几天早起一定特别痛苦，这是必然的，但是不要去赖床。
+
+**五秒启动法**就是为了这个时刻而生的——倒数五个数，数到一，马上从床上坐起来。不管你起来之后是干什么，先从床上离开。不管你昨天晚上熬到了几点，先从床上下来。**这叫用早起来倒逼早睡。**
+
+你前几天就会非常的痛苦，因为你的生物钟完全和假期错乱，但是如果你能够坚持早起几天，你在生活中很快就会调过来。这是关于强制开机。
+
+另外这里要注意一点——你起床坐起来的那一下子，五秒启动法要快，但是从床上跳下来那一下一定要柔和，不要起得过猛。如果太猛，是不是会对我们的身体容易造成不好的影响？所以这里注意——**坐起来要快，但是下床要柔和。**
+
+### 2. 适度运动
+
+最后再讲——要有一点**适度的运动**。
+
+很多时候我们感到懒散、感到乏力困倦，往往是我们身体没有被唤醒。那么每天学会适当给自己安排上一点活动时间。注意不需要太大的强度，只要有这个动作，你一天的精神状态就会变得很好，而不总是在一个死气沉沉的状态里。这也是为什么很多运动的人，他的身体都非常具有活力，都很阳光。
+
+特别是高三最后打关键的大仗，精神状态非常重要。不要觉得运动会浪费很多时间——你每天抽出 10 分钟来出去走两圈，或者站在走廊里呼吸一下新鲜空气，来回走走路能消耗多少时间？消耗不了很多，**但是能够换来你一天的好的精神状态**。
+
+这个不管你有没有自己喜欢的运动方式或者有没有这个习惯，都建议你们去尝试一下，用来对抗懒散的状态，非常好用。
+
+## 四、一个提醒：避开完美主义陷阱
+
+那么最后讲开学大家容易常掉的一个大坑——
+
+"我在一个假期里就没有好好地学过，我特别自责、特别内疚，所以开学之后我要发誓猛猛的学，我要比别人更拼命，我上来就要领先别人一大截。"——当你抱着这样一个心态的时候，**你就自然而然掉进了完美主义的陷阱。**
+
+假期什么也没有学，开学想上来就开快车，想一脚油门轰到 200 迈——现实吗？是不是不现实？**有一个加速的过程。** 那这个时候如果你追求的目标过高过大，结果是什么样的？会让你失望吧？
+
+所以**降低目标、降低期待**。开学的第一周甚至第二周，都可以拿来用来热身。只要我们走在正轨上，我们的状态一天比一天好，是不是就可以了？
+
+高考 100 天的也是这样——**不要急功近利**。有时候我们太心急了，如果拿不到相对的结果，就会给我们更大的打击。
+
+## 结语
+
+好，那么这期三个方向、六个方法、一个提醒，就是给大家提供的开学如何快速恢复战斗力的自救指南。
+
+这期内容比较多，讲的比较碎，如果你什么也没有记住，现在是不是应该再好好看一下？听完了如果只是听了觉得"哎还不错"，但是没有行动，那么他们永远只是理论。
+
+最后回到视频开头那句话——**在大多数人状态都出现波动的时候，如果你能够比别人调整得更快，那么差距是不是就一下拉开了？**
+
+现在马上行动起来。我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

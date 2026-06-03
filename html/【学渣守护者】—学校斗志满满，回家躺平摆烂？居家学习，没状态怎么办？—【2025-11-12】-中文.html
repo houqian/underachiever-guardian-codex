@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>学校斗志满满，回家躺平摆烂？居家学习，没状态怎么办？</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 学校斗志满满，回家躺平摆烂？居家学习，没状态怎么办？
+
+> 学渣守护者 · 2025-11-12
+
+## 开场
+
+**在学校当老黄牛，回家变成老母猪；在学校当卷王，回家就变回咸鱼。** 是不是你们经常出现的一种情况？是不是都存在"在家里学不如在学校效率高"的情况？
+
+既然我们要聊效率，那么在家学的效率就是一个绕不过去的话题。**为什么在家学不动？在家学不动怎么办？** 是不是我们一直要面对的问题？
+
+大多数人都把学不动归结于什么？是不是**家里的氛围不好**？没有学校那种氛围。于是选择去自习室或者是图书馆。但是我们思考问题，我一直强调**透过现象看本质**。如果我们仅仅是以"氛围"两个字就把这么大的一个问题给敷衍过去了，那么我们不仅会错失研究我们学习动力的机会，而且在图书馆这样的情况一定也会再重演——去图书馆有过类似的感受吧？到了图书馆也学不动。
+
+所以我们是不是应该去好好分析一下，到底是什么样的因素导致了在家和学校效率差了这么多？然后尽可能地实现把这些因素重演——是不是我们就能实现**在任何环境下抄起书就学**？这是不是最理想的状态？
+
+所以效率的第二期，我们就聊聊**为什么在家学不动，以及怎么去解决它**。
+
+## 一、什么是"氛围"？四大要素
+
+什么是氛围？氛围是不是由多种因素组成的？我们先想象一下，尽可能地去想在家和在学校的区别是什么，找到这些因素。
+
+### 要素一：同伴
+
+第一个，最显而易见的是不是**群体和个体的区别**？
+
+当人在群体中，人性是什么？是不是**随波逐流、盲从**？当别人都在学的时候，不管你是不甘人后还是见贤思齐，是不是都会驱动你被迫地学习？
+
+所以第一个要素——**同伴**。
+
+### 要素二：场景
+
+第二个，如果看过我讲过 5 分钟保持法那期，里面有一个非常核心的思路——叫**人的行为是由惯性**驱动的。惯性的定义嘛——物体保持原有运动状态的特性。
+
+所以只要我们开始做了一件事情，是不是就会停不下来？想要启动它是不是也很难？而我们在学校这样一个熟悉的场景里，是不是常常在启动我们的学习？如果看过那一期，就会知道**有一个好的启动氛围是非常重要的**。
+
+这个就是**场景的力量**。比如说一躺到床上就想睡觉，一坐到电脑面前就想玩——是不是会有这样的所谓的氛围感？就像你在家如果准备在茶几上学习、在沙发上学习，和你在课桌上学习效果能一样吗？是不是一个学习的场景？**这种惯性久而久之就会变成我们的习惯，也就是肌肉记忆。**
+
+是不是第二个因素——**场景**？
+
+### 要素三：明确的目标
+
+第三个，在学校的每一节课，你是不是都会有一个**明确的学科**？比如语文、数学、英语、物理、化学，哪怕上体育是不是也是一个明确的目标？
+
+并且这个目标是不是还**拆得非常的详细、可执行**？比如：
+
+- 语文课我们就要默写哪个单元的古诗词
+- 英语就要检查哪一篇背诵
+- 数学就要完成哪一张学案
+- 体育就要跑一个 1000 和 800
+
+是不是它有着明确的目标？
+
+所以这个地方目标前面要加上三个字才能够让它真正的具有灵魂，叫什么？**明确的。** 一定要注意这三个字。
+
+我认为在执行力那一系列里面，我讲得最好的一期就是**《靠谱的目标》**。这里面非常详细地讲了为什么你的目标从来都执行不下来。看过的都知道，是不是两个字？一个叫**降**，一个叫**拆**。所以如果没有看过这一期的，一定要把这一期好好看一下。
+
+在学校我们做任何事情，是不是都有一个明确的目标？这个目标不是自己给的，是不是强制安排的？这个东西也是影响我们执行力很大的因素。
+
+### 要素四：监管
+
+最后一个，你不管愿学不愿学，**在学校是不是都有人盯着你**？你是不是没有放松的机会？最起码没有办法明目张胆地放松。
+
+很多时候当我们自身的执行力不足的时候，往往是需要外界提供一些助力的，特别是**年龄越小越是如此**。所以**监管**的意义就非常大。
+
+而在家里呢是不是显然没有这样的环境？特别是当你们自己一个人在家的时候，又有几个能忍住不去碰那个电脑呢？
+
+所以这四个因素——**同伴、场景、明确的目标、监管**——是不是比较明显的在家和学校的区别？
+
+## 二、对策：如何在家里还原学校的环境
+
+那么分析完这些深层次的原因，我们是不是就该研究一下对策？
+
+### 对策一：找同伴
+
+没有同伴怎么办？我们常常讲的去图书馆、去自习室，是不是也是为了去找到这些同伴？
+
+那可是我想请问，如果你只有一个小时的学习时间呢？往返图书馆来回就要半个小时，是不是这时候你就不想去了？或者某一天某个周末，你发愤图强，想好明天 8 点一定要去图书馆门口排队——结果呢 9 点 30 醒的，是不是这一上午就荒废掉了？
+
+所以为什么我们不能单纯地讲敷衍一个氛围、去图书馆这样就结束了？是不是还要去**找根本原因、找根本的对策**？
+
+那么有一个很好的办法——**为什么给你们建了群？为什么你们要加那么多学习群？** 刚才是不是提到过四个字——叫**见贤思齐**？
+
+- 当你看到群里面热火朝天地正在讨论题目、讨论方法、交流心得的时候，是不是你就会想"别人都在努力，我也该努力了"？这就是把你们拉进群里面的目的。
+- 而当你在一个疯狂地交流游戏攻略、摆烂心得的群里面的时候，是不是你也想摆？是不是你也想"没事大家都在玩，我也歇歇吧"？这就叫**人性里面的盲从**。
+
+所以给你们建了这些群，就是管着干这个事的。
+
+第一个包括**找搭子**——咱不是说找搭子好或者不好，**如果能起到一个同伴督促你的作用，非常好，未尝不可**。
+
+### 对策二：还原场景
+
+下一个——**场景**。
+
+我曾经教过一个高手，这个家伙就是典型的**学校卷王回家咸鱼**。后来他自己研究了一个办法——什么办法？**他每次准备学习之前，他都把校服拿出来穿上**，效果特别好。
+
+为啥说是个人才？这种招都能想得出来。是不是**恢复上学的场景**？不要小看这一个动作。就这一个动作它给你带来的氛围感，那种感觉就完全不一样了。
+
+当然举这个例子不是说你们要去模仿这么中二的行为。有一个通用的策略——**为什么一个家里要有卧室和书房**？为什么很多搞研究的他在书房里睡觉？就像有时候我会在工作室睡觉一样——是不是有那种工作的感觉？
+
+> 周围每一个物件都在提醒你，你现在应该好好去工作。而你在卧室呢，每一个物件都在提醒你，快睡吧。
+
+尽可能地还原学校的场景。我在工作室有**两把椅子紧紧挨在一起**——一把是用来玩电脑的，一把是用来处理工作的，只是差着一个位置给你的感觉就截然不同。
+
+所以你在家里面一定要有这么一个地方，**它只用来提供给你学习——你往那一坐，你就想学**。而不是一时兴起随便找个位置坐——你肯定学不进去。所以场景非常重要。
+
+### 对策三：明确的目标
+
+下一个——**明确的目标**。这就是为什么我让你们去看《靠谱的目标》那期。
+
+你坐在那，你不能只是想"我要好好学数学""我要好好学英语"，甚至想"我中考要考多少分""高考要考多少分"——你不能想这个。
+
+我就问你，**接下来下面 10 分钟，你准备做哪一科、哪一章、哪个知识点的哪个题**，有计划吗？是不是要明确地找一张纸——还是我说的哪个字？哪个字？混英仔昨天没听课，跑到评论区问，被我当场抓了个现行。哪个字？**写。**
+
+拿一张纸怎么办？**写出来。** 你要能看见他，不是在脑子里想。**你想的越多，你越难下手。** 可能总共一个小时的学习时间，你想了半个小时，一笔都没落下去。是不是写出来——**写才能够变得明确，在脑子里永远是模糊的**？
+
+这就是为什么在学校一节课一节课你们进行的会那么顺利，一回家几个小时甚至不如学校一堂课办的事多——**太不明确了**。
+
+### 对策四：监管
+
+最后一个——**监管**。这个就很有意思了。
+
+监管人是不是都是有退路就退？能逃避就逃，能轻松，是不是他就不会去疲惫？所以监管是不是用来防止我们**下意识地顺着人性后退**？
+
+那么什么东西最容易让你后退？都知道是啥吧。**在家里面，你们最大的对手是谁？除了你们自己，谁？** 没有说嘛——**他呀（手机）**！是不是影响效率的很大的原因？就这玩意儿就能卡掉。
+
+你们很多人在学校之所以像老黄牛一样，是因为没有它。所以这个东西啊——我之前出过一期**《闹钟大法》**，但是我看还有很多人继续在群里面或者评论区问。明天就讲一讲——**一个人在家学的时候怎么单挑手机**。
+
+## 三、最重要的能力：透过现象看本质
+
+那这就是这一期的主要内容。我要强调的一件事情——不仅仅是给你们讲了这些东西，还是我说的，**一定要养成一种透过现象看本质的能力**，而不只是单纯地把它归结为某一个单一的因素，并且这个因素还没有办法解决——太抽象了。
+
+什么叫范围啊？多问一个**"为什么"**——不是理科嘛，是不是就应该多去追问一下？
+
+- 你们为什么很多理科的题目一变就不会了？
+- 为什么听得懂但做不出题？
+
+是不是就是没有练出这一套**透过现象看本质的能力**？为什么很多学习的情境你们没有办法去处理好？明明方法也学了很多——**是不是方法背后要把它吃透**？然后多思考、多联系你的个人实际，**总结出一套你自己的东西来**。
+
+我基本每个视频都在说这个事儿。**这个是最重要的一项能力**，哪怕你数学就是考三分五分、英语考零分，这个能力在学校也必须把它练出来。
+
+## 结语
+
+那么明天讲一讲——**一个人在家怎么单挑手机**。
+
+好，我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

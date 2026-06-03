@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一刷手机就失控？闹钟大法一秒找回自我</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 一刷手机就失控？闹钟大法一秒找回自我
+
+> 学渣守护者 · 2025-10-27
+
+## 开场：那个熟悉的场景
+
+你一定会有这样一个场景：明明只想刷5分钟手机休息一下，但是一转眼两个小时过去了；明明想查一点资料、关于学习的，不小心刷到了一点有趣的东西，于是一晚上结束了。
+
+这是不是你们真实的写照？还没完——然后一定要痛苦的忏悔，觉得非常的内疚和自责，责怪自己的自制力为什么这么差，后悔本来应该干的事情没有干完，心里还非常惶恐。是不是每个人都会这样？
+
+不仅是孩子们，我们这样的成年人，这种情况也屡见不鲜，甚至每天都在发生。
+
+**不瞒你们说，今天我差一点就断更了。** 为啥呢？因为在拍这期视频之前，我的朋友正在看《知否》，这部电视剧非常精彩。正好拍到了精彩的片段，于是我就站在他的身后看了有足足半个小时之久。直到我的电话响了，另外一个朋友给我打了电话，才把我从这种迷糊的状态里面拉了出来。于是你们便看到了有今天这期视频。
+
+## 一、最好用的方法：闹钟大法
+
+所以破掉所谓的"手机失控"，有一个最好用的办法——**闹钟大法**。
+
+具体操作非常简单：在你准备去让自己放松5分钟、或者去查一些资料之前，**趁着自己还有理性、还有理智，给自己定一个15分钟、20分钟这样一个闹钟**。当然如果你只想休息5分钟，那就给自己定一个5分钟的闹钟。让闹钟在5分钟之后准时响起。
+
+今天为什么我能拍出这期视频来？是不是因为我的朋友给我打了一个电话？**这一通电话就是把我从感性里拉出来的那个闹钟。**
+
+## 二、原理：从感性拉回理性
+
+我们为什么会沉浸在明明我们一开始并不想干的事情里面，比如刷短视频？是不是在 **5分钟保持法** 里面我讲了——**人做事情都有惯性**。
+
+我们用 5分钟保持法来克服掉我们对学习的抗拒。学习是反人性的，那 5分钟保持法都能把它克服掉，何况是娱乐休闲这种顺应着人性的事情？**顺应人性加上那 5分钟的惯性**，是不是我们就会手机失控？
+
+所以对付这个东西最好的办法就是：
+
+> 在你开始之前、你头脑还保持着理性的时候，设好闹钟。当你开始失控的时候，是不是你就变成了一个感性的动物了？那么当闹钟响起的一瞬间，它就又会把你拉回理性的空间里。
+
+其实我们是很清醒的嘛——这就是为什么每一次手机失控、导致了你们作业没写完、睡觉睡晚了、该办的事没办，你们会那么痛苦自责。说明我们还是理性的嘛。那么我们就要想办法**让这个理性的时间来得更早一点**。
+
+## 三、关键细节：响起就熄屏 + 五秒启动
+
+这里要强调一点，能够保证闹钟大法准确实施有一个关键：
+
+**当闹钟响的时候马上熄屏。** 注意，马上熄屏。然后紧跟一个**五秒启动法**，该干啥干啥。
+
+一定这样。因为我知道在很多人用久了闹钟大法之后，当闹钟响的一瞬间，他会下意识地把闹钟划掉，并且告诉自己"我刷完这个视频就停下来"——如果你要这么干就破功了。
+
+所以当闹钟响的一瞬间，**不管你在干什么、不管这个精彩的视频有没有播完、你的游戏有没有打完，马上熄屏**。就是一种强制，把我们从感性拉回理性的这么一步。
+
+然后紧跟一个**五秒启动法**。这个不知道五秒启动法和 5分钟保持法的，去刷前面的视频。马上肝上五秒启动法，你就会重新获得一次改过自新的机会，就不会在手机失控两三个小时之后，在深夜的床上痛苦地拍着自己的大腿，想"要是当时刹住车就好了"。
+
+**刹车是要用科学的方法的，而不是纯靠我们的意志力。** 我一直强调一个东西叫**顺应人性**。那什么是顺应人性？这是不是人心？瞬间拉回你清醒的状态里。
+
+## 结语
+
+那么我的这期视频要录完了。我想请问你们——**刷手机的目的是什么？**
+
+提醒一下你们：别忘了自己现在要干什么。
+
+- 作业写了吗？
+- 逆袭的计划执行了吗？
+- 今天给自己安排的任务都完成了吗？
+
+没有吧？那么现在开始关掉视频，**五秒钟启动起来，现在就干。**
+
+下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

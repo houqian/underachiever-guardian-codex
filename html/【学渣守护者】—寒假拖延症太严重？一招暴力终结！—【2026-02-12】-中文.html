@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>寒假拖延症太严重？一招暴力终结！</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 寒假拖延症太严重？一招暴力终结！
+
+> 学渣守护者 · 2026-02-12
+
+## 开场
+
+寒假马上就要结束了，美好的时光总是如此的短暂。还有三天就要开学了。我相信各位此时此刻已经做好了充分的开学准备——
+
+- 因为我们既完成了假期前给自己制定的目标，也在假期里按部就班地执行了我们自己的计划；
+- 既做好了预习，也做好了复习；
+- 既完成了自己的任务，也完成了学校的作业；
+- 既保证了健康的生活作息和睡眠，也抵抗了手机的诱惑。
+
+这是一场非常完美的假期逆袭大战。那么此时此刻是不是已经没有什么好后悔的了？
+
+此刻你的心里是种什么感受？嘲讽、荒唐、自责、不甘？
+
+如果你不想在假期结束的时候真的出现这样的感受，那么今天这期年前最后一场干货——**寒假后悔药，如假包换**。
+
+## 一、为什么我们总是"不见棺材不落泪"——模糊
+
+为什么我们总是不见棺材不落泪？非要逼到最后一刻才感到后悔、才去焦虑、才能行动起来？
+
+这其实非常好理解——两个字，**模糊**。
+
+就像我告诉你，在一公里之外有一只巨大凶狠无比的老虎，你会怎么想？"一公里之外和我有什么关系，我一点也不害怕他，说不定是你在骗我呢，我就是知道它它也过不来。"对不对？
+
+而当这个老虎跟你只有五步之远的时候，你已经清晰地看到了它的獠牙，此时此刻是否心里会感到一点慌张和不安？即便如此，我相信在座很多人也会抱着一丝侥幸心理——"没事的，还有五步远，也许这个老虎看不到我。"
+
+这是不是就是咱们假期最后五天、一周的精神状态？还抱着一点侥幸心理。
+
+而当那个老虎真正跳起来冲你飞了过来的时候，你在空中看到了那锋利的獠牙，才知道真的要跑了——**后悔莫及**。
+
+## 二、把"老虎"往前提——设置最后期限
+
+那为什么一定要等这个老虎飞起来呢？是不是飞起来这一下子叫什么？**最后期限**。这就是我们今天要讲的最重要的一个词。
+
+要学会给自己设置好最后期限。**我们要学会把最后期限往前提——手动地提，而不是被迫地等待。**
+
+那么这有一个耗尽了我毕生功力画出来的示意图。
+
+在正常情况下，我们的后悔是因为我们人被迫走到这只老虎前了，就像假期结束的最后一天，我们看见了这只张牙舞爪的老虎，然后开始后悔。那有没有可能我们提前把这个老虎搬到前面来？**在最后期限没到的时候，就让这个老虎走上前来**——这个就叫**防后悔攻略**。
+
+### 优质防后悔攻略：分布的小老虎
+
+而更好的攻略是什么？这里有一个**优质防后悔攻略**——我不仅把老虎提上来，但是因为提上来呢，他太大了，依然给我造成了很强烈的恐慌感，导致我想跑，我不想和他打。怎么样？
+
+你能跟他打，你得认为你打得过他吧。打得过它——看到了吗？这里有只非常小巧可爱的小老虎，就在最前面。**我们先把这个打掉，然后逐个往后每走几步，都有一只小小的可爱的小老虎在这里等着我们。** 是不是这样就能一路打下去了？
+
+这是不是就是我经常说的——**要把目标做小做细，让它分布在我们假期的每一个位置上**？
+
+## 三、具体怎么做——Set Deadline
+
+那具体怎么做？道理都知道，拖延症还是会犯，缺一个东西叫**最后期限**——**Set deadline**。
+
+deadline 这个词够不够狠？为什么要有一个 die 的在前面？**碰线就死。** 也就是说，为什么我们在假期的最后一天会效率那么高？因为我们知道——如果这一天效率不高，第二天就得死。对不对？
+
+那你要学会**在自己日常的计划里就给自己卡住这么一个最后时间**——每天的任务几点之前没有做完，**碰线就死**。
+
+### 期限一到，不择手段
+
+具体怎么做？这里有句话叫——**期限一到，不择手段**。
+
+也就是说我今天给自己做的计划是我下午八点之前我要把所有的任务完成。那么如果 7:30 了你还有很多没写完，怎么办？三个字——**抄、蒙、搜**。
+
+这在干嘛？这在破你们的**完美主义**。是不是一看时间不够了，就明天再做完？为什么要放到明天做啊？
+
+- 第一个，明天还有时间；
+- 第二个，想把任务做得更好一点。
+
+**不，我不要求你们好，我要求你们做完。**
+
+这是非常粗暴的一种对抗拖延症的手段——**时间一到，不择手段**。如果你今天约定好"我今天要下去跑一个 2km"，11:30 了，你又累又困，但是任务还是没有做，那你也下去跑，跑到 12 点为止。
+
+能不能理解为什么？**因为没有第二天，第二天就是这条 deadline。**
+
+## 四、难受 → 复盘 → 进步
+
+那么大多数登宝在出现过这种情况之后，都会感到非常的难受。就像我们假期最后一天晚上补作业的那种精神状态——因为我们的任务完成得是又差又紧，心里又难受。
+
+那怎么办？**难受是让你们来自责的吗？** 一定不是。
+
+我们之所以难受，是因为我们需要给自己做一场**复盘**。**这个难受是为了指导我们把下一次计划做得更好的。**
+
+我们为什么没有完成这次的计划？要有一个明确的说法：
+
+- 是因为难度太大了？
+- 是因为时间不充分，没把自己当人？
+- 还是因为中间出现了意外的打断和变动？
+- 还是因为我们在启动这一步上没有给自己找好这么一只小老虎在前面，所以导致我们迟迟不愿意下手？
+
+**必须要给自己一个明确的原因。** 你有了这个明确的原因，才能再下一次的计划里把它避免掉。能不能理解？
+
+这个是我们不择手段要把这个任务完成的一个最重要的原因——**要感受到那种难受的感觉**。难受了你才会思考，思考了你才会进步。
+
+那么下一次做计划是不是就会避掉上一次这个坑了？虽然上一次计划做得稀巴烂、任务也一塌糊涂，但是为我们下一次换来了机会。
+
+那每天的计划是不是都可以这样执行？
+
+**拖延症啊拖延症——设置死线就是为了不给他有任何的余地，就是要破掉你们的完美主义，就是让你们学会如何去复盘一场失败，去做更好的计划。**
+
+## 结语
+
+那么至于这期内容，以其真真切切的寒假后悔药。
+
+如果你现在还有很多目标没有完成，假期前给自己的计划还没有执行到位，我们现在是不是应该马上行动起来？拿出一支笔、拿一张纸，把今天要做的事情写出来，并且设定好**最后期限**，在最后期限到来之前把这个任务解决掉。
+
+后天那期刚好在 2 月 14 号情人节，那么快过年了，降降强度，讲点有意思的——大家分享一下在我整个人生恋爱过程中让我印象最深刻的一件事情。通过分享这件事情，讲一讲能够对我们的学习人生有什么样的启发。
+
+那么这期寒假后悔药，赶紧吃掉。设置好期限，马上实践起来。
+
+我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

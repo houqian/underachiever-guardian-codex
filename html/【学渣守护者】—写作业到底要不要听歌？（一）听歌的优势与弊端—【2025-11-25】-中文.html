@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>写作业到底要不要听歌？（一）听歌的优势与弊端</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 写作业到底要不要听歌？（一）听歌的优势与弊端
+
+> 学渣守护者 · 2025-11-25
+
+## 开场
+
+我们在写作业的时候，有没有经历过这样一种情况——因为放着一首精彩的 BGM，导致我们坐在那里两个小时什么事也没有干，还觉得自己很牛？是不是经常会有这样晦气的情况？
+
+那么写作业到底能不能听歌？这是不是大家比较关心的一个话题？我在评论区给的所有的答复，从来都是四个字——**快速试错**。
+
+因为这个问题并不是绝对的好与坏，它并不像写作业要不要同时玩手机、写作业要不要同时刷抖音——是不是并非这样绝对的坏处？
+
+那么听歌本身对于大部分人来说就是一种精神上的放松。那么如何平衡好精神上的放松与写作业的效率或者专注？那么这个就是一个非常大的话题。看似是一个小小的问题，它背后反映出来的是**我们对自己的把握和快速判断的能力**。
+
+好，那么这个话题我会分两期来讲。第一期先讲一讲为什么大部分人我都不建议去听音乐，分析一下背后的原因。
+
+## 一、听歌的两个优势
+
+首先讲一讲这个听歌的优势，为什么大家都喜欢听歌？虽然我是一个没太有艺术细菌的人，但是不会唱的还不会听嘛。为什么喜欢听？
+
+### 1. 缓解焦虑：音乐可以通神
+
+有句话讲得好——**音乐可以通神**。什么叫通神？就是你会被带入到音乐所描述的那个环境、那个世界里去。你会产生深深的共情。
+
+他最大的优势是什么？是不是就是**缓解我们的焦虑**？因为我们进入了另外一个世界，是不是就可以暂时摆脱我们现在很多烦恼？
+
+### 2. 释放压力：增强惯性
+
+第二个是什么？音乐是不是有持续性？它是一个非常连贯的过程。所以当我们在学习面对很大的压力的时候，是不是它可以最大程度地保证我们借着这个惯性把它完成？这是音乐的第二个优势——叫**释放压力**。
+
+很多时候，当我们配上一个合适的 BGM 的时候，我们的惯性就会增强。
+
+举一个最简单的例子，比如你们看我的视频——是不是带着这个 BGM 比没有这个 BGM，你看的时间会更长？
+
+## 二、为什么不建议听歌？四大原因
+
+那为什么不建议听歌呢？看到了吗，他有四个方面的问题。
+
+### 1. 分散精力：一心不可二用
+
+第一个，老生常谈——我们的大脑**处理信息的能力是一定的**，所谓**一心不可二用**。是不是当你去同时处理两个工作的时候，他一定会给你分走一部分？
+
+第一个就叫**分散精力**。这是规律，是我们没有办法回避的现实。你即便听再舒服的音乐，是不是也要分一部分脑子出去处理它？
+
+### 2. 调动情绪：丧失理性
+
+第二个，音乐为什么那么抓人？是不是他在不断地**调动我们的情绪**？
+
+而我讲了，做理性的分析是不是要在一个尽可能平静的状态下进行？所谓这个情绪并不一定全是坏的——好的情绪、激动、兴奋是不是也是一种情绪？那么如果我们的情绪来回波动，是不是不利于我们去做一些理性的分析和判断？
+
+### 3. 打断状态：随机播放的切换
+
+第三个影响比较大的叫**打断状态**。
+
+如果你是一个非常喜欢单曲循环的家伙，可能还好一点。但如果你开的是随机播放呢？是不是上一首歌刚刚充斥着斗志，下一首就变成了 Emo 的小调？有没有可能会出现这样的情况？
+
+那么两首歌之间不同情绪的切换，有没有可能会打断你的学习状态？非常容易。
+
+### 4. 失控的风险：手机的隐患
+
+那么第四个叫**失控的风险**。这个也是写作业听歌最容易出的问题、最大的一个隐患。
+
+我在"摆脱手机魔咒"那期里面是不是讲过——手机这个东西是不是尽可能离得越远越好？哪怕就是正面和反面，是不是对我们的影响效果也不一样？如果那期视频没看的一定要补上。
+
+那么你在听歌的过程中，有没有可能"叭"地弹进来一个消息或者是弹窗？有没有可能当你想去给那首歌点一个小红心、把它收藏起来的时候，无意间看到了一条非常精彩的评论？
+
+那么以上的这些情况叫什么？它会**诱导你失控**。
+
+人是不是都是好奇的动物？当你听歌突然响了一个消息的时候，有没有可能你非常想去看一看？所以使用手机听歌会不会增加我们手机失控的风险？**这个其实是听歌最危险的一个地方，也是我们最需要注意的一个地方。**
+
+## 三、凡事无绝对：理科狂人的反例
+
+那么这个就是关于写作业听歌的优势与劣势。那么还是讲了——**凡事无绝对**。
+
+想当年我教过一个学生，**理科狂人**啊，写作业必须要听一点重金属。刚才我是不是讲了，我说这个情绪一旦被来回的调动是不是会丧失理性？哎，他没事。
+
+对大部分人而言是这样的，但是他如果不听一点重金属，他反而没有思路。所以这个东西并没有绝对的好与坏，只是存在一个大致的规律上的普适性。
+
+所以写作业要不要听歌这个问题，**综合它的优势与劣势，结合自身的情况去做具体的分析**。
+
+## 四、下一期预告：两个关键因素
+
+并且为什么我要分两期来讲？还有一些需要关注的点是什么？有两个：
+
+### 1. 你是一个什么样的人？
+
+第一个叫——**你是一个什么样的人**？你是一个非常容易被打散注意力的人，还是一个非常容易内耗的人？这两种人面对的情况又不一样了。
+
+### 2. 你所处的情境如何？
+
+那么还有什么？**还有情境**，这个东西也是我们要重点考虑的因素之一。你目前所处的学习环境怎么样？不管是在家、在图书馆、还是在外面的餐厅里，是不是还要综合这种情况来考虑？
+
+这个问题没有标准的答案，只是给大家提供一些范例去参考。但是**首先分析他优劣的能力你必须要有**。因为你只有把这些东西分析出来之后，你才能一一对应到自己身上去做一个反思，看看到底合不合适。
+
+## 结语
+
+那么这是这一期讲的为什么不建议大家在学习的过程中听歌的四个原因。
+
+那么有的同学讲了说："老师我就是喜欢听歌，我不听点歌就浑身难受。" 那么怎么样把它的优势最大化地打出来、而把它的弊端最大化地控制住？是不是我们可以考虑下这个问题？
+
+并且还要考虑一下什么？考虑一下在不同的情境、针对不同的人是不是可以有不同的选择？
+
+并且如果你是一个高度听歌作业患者，就不分情况了，我就必须要听歌，怎么样合理地把它过渡到一个正常的状态里？这个就是我们明天要聊的一些问题。
+
+听歌这个事情看似是一件小小的动作，但实际上背后体现出来——**我们对自己的把握、对情况的分析以及快速试错的能力**，都影响重大。
+
+学习讲究一个什么？**是不是优化好每一处细节？以小见大，见微知著。** 这个是我们最终要培养出的能力。
+
+好，那么就说这么多，我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

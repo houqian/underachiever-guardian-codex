@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>又忙又累？如何在混乱中找到方向？</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 又忙又累？如何在混乱中找到方向？
+
+> 学渣守护者 · 2026-04-21
+
+## 开场
+
+各位最近是不是很忙？感觉有很多事情要做却又无从下手？又要复习、又要备考、又要完成自己的计划，脑子里一片混乱，所以想动也动不起来。
+
+那么是时候教你们一个经典战术了，叫**重要性分配**——10 分钟，从混乱中快速理清头绪。
+
+那么这一招其实非常简单。很早之前就想给你们讲，又想把它放进录播课里，但是后来觉得这个技术实在太通用、太普遍了，**他不配进我的录播课**。那这么通用的技术你知道吗？不知道？好，那就听一下。最快速度给你们讲完，然后马上实践。
+
+## 一、三步操作
+
+重要性分配其实非常简单，它就分成三步。
+
+### 第一步：写下所有任务
+
+首先找到一张纸、一支笔，把你最近要做的任务清晰地都写出来。
+
+### 第二步：建立四象限坐标系
+
+第二步建立一个坐标系，都会吧。所以它也叫**四象限法则**。
+
+这个坐标系里面有什么成分呢？分别有两个关键词——一个叫**重要**，一个叫**紧急**。它们两两组合能组成几种？刚好是四个象限：
+
+- **重要 + 紧急**
+- **不重要 + 紧急**
+- **重要 + 不紧急**
+- **不重要 + 不紧急**
+
+是不是两两组合了？
+
+### 第三步：归类
+
+接下来把你刚才在纸上写的所有的任务归到坐标系里面。就这么简单。
+
+就这么简单的一个技术——10 分钟就能干完。当你写完了之后，你就会发现：
+
+- 你的思路清晰多了；
+- 你的郁闷烦躁的情绪也没有了；
+- 你也知道接下来应该干什么了。
+
+就 10 分钟，非常神奇的技术。
+
+## 二、四象限的行动指南
+
+那写完之后，针对这个坐标系里面的任务怎么干呢？
+
+### 1. 重要 + 紧急 → 猛干
+
+是不是当务之急？所以我们总结了两个字叫**猛干**。
+
+### 2. 不重要 + 紧急 → 快干
+
+其次是不重要但是紧急了。虽然它不是很重要，但是他逼得紧——不把它弄完，我们可能有性命之忧。所以它就叫**快干**。
+
+**你不需要干得特别认真、不需要挖得特别深，但是要求你尽快把它搞定。** 比如说每天的作业。
+
+### 3. 重要 + 不紧急 → 缓干
+
+那什么叫重要不紧急？就是你知道这个事情对你来说意义非凡，但是可以目前先不做它，所以总结两个字就叫**缓干**——稍晚一点做嘛。
+
+### 4. 不重要 + 不紧急 → 不干
+
+那最后就是不重要也不紧急了。这些东西往往就是**混在我们大脑里面干扰我们的最重要的那一类**——他们毫无价值，但是却占着我们的脑容量，在恶心我们。所以就是什么？两个字——**不干**。
+
+非常清晰：
+
+> **猛干、快干、缓干、不干。**
+
+马上就知道接下来应该怎么干了。
+
+## 三、这一招的五大优势
+
+那它有什么优势呢？简单一带而过。了解一个方法，一定要去研究它背后的原理，你才能够**举一反三**——录播课里面说得最多的一句话就是举一反三。那它能够带来什么样的好处呢？
+
+### 1. "写"让情绪平静
+
+第一个，我最强调的技术就是**写**。当你拿起笔开始写的时候，你的情绪自然就会恢复平静。因为当事情特别多特别乱的时候，我们会非常的烦躁。先把你的烦躁情绪去掉，**你在理性的状态下才能做出最正确的选择**。
+
+### 2. 腾出脑容量
+
+第二个，有时候我们想得太多，它会占据我们的脑容量，所以我们做事情效率就会特别低。但是你把它清晰地呈现在纸上、不仅仅是纸上、呈现在这个**四象限**里面，给它分好了类，脑子里腾出来了，那自然就有精力来处理别的事情。
+
+### 3. 耗时极短
+
+第三个叫**耗时极短**。这招我讲完它用了不到一分钟，那你们做起来也就是 10 分钟。所以不需要耽误太多时间精力。
+
+这是时间管理里面、或者叫精力分配里面非常经典的技术，**它之所以经典就经典在它快**。我们本身时间就不多，所以更需要用快招。
+
+### 4. 集中火力
+
+那第四个叫**集中火力**。当你这么一翻的时候，重要性一目了然，你就能够把你最宝贵的精力集中在最重要的事情上，**拿到最大化的收益**——二八定律。有机会再给你们讲一下这个。
+
+### 5. 训练取舍能力
+
+最后，上一期刚讲了**取舍**——我们要找性价比。那这就是一种标准的**学会取舍**的技术，通过这样的方式就能够训练出你取舍的能力。
+
+## 四、补充提醒
+
+那最后补充一点：**我们的任务是在动态变化中的，所以我们的计划也要跟着进行动态的调整。** 它不是一成不变的。不要说做完了计划之后我以后就按这个做，再也不改了——不要这么死板。
+
+那有些家伙说我不会分啊，我区分不出什么是重要紧急。没关系，先做，干多了自然就有经验了。
+
+## 结语
+
+那么不耽误你们时间，现在马上把这个技术实践起来。特别是中高考的时间非常宝贵。
+
+> 记住：**磨刀不误砍柴工**。先明确了方向，做事情才能效率更高。
+
+那么现在马上实践起来。我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

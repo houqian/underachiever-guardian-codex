@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>百日冲刺！最后100天，如何逆天改命？</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 百日冲刺！最后100天，如何逆天改命？
+
+> 学渣守护者 · 2026-02-26
+
+## 开场
+
+这一次在座各位所有人都会成功。这不是一句口号，这是有条理性的逻辑分析。
+
+十天五天还有人能够逆袭，何况是 100 天啊，同志们。
+
+这面旗跟了我 4 年，时时刻刻都在提醒我自己——**什么是战神？未尝一败是战神。** 所以有我在不用慌。
+
+你们是我线上带的第一批兵，其中不乏有去年 10 月份跟到现在的老兵，我一定要让你们拿到结果。**长视频重筛啊**，你们已经被我筛选过一次了，你们的定力、你们的耐性、你们的韧性都远超同龄人。所以最后这 100 天，你们也会取得比别人更大的结果。是否万死不辞？
+
+今天距高考还有整整 100 天，百日冲刺决战的号角已经吹响，见证英雄的时刻已经来到。此时此刻，你准备好了吗？
+
+相信在学校已经给你们做了慷慨激昂的誓师大会，那么今天这期我们不打鸡血，心平气和地讲一讲接下来的 100 天我们应该怎样度过。毕竟如果鸡血打完，不跟进方法，热度下去，剩下的还是焦虑。
+
+那么首先讲一下应该保持一个什么样的心态，然后讲讲在实战里采用什么样的战术，最后讲讲这 100 天对于毕业班的家伙们我是一个什么样的计划。
+
+## 一、三个相信：你为什么一定会成功
+
+首先讲第一句——**这一次在座各位所有人都会成功。** 这不是一句口号，这是有条理性的逻辑分析。为什么？三点。
+
+### 1. 相信时间
+
+第一个，相信时间，**时间非常的充分。** "100 天好短啊，我那么多没学会的，我有那么多漏洞，题目那么难，来不来得及？"——取决于你是想还是做。
+
+**现身说法，举一个例子。** 100 天我的大音符做了多少粉丝？一路跟我的老兵应该知道吧——小 40 万。那你们不知道的是，在我录第一个视频之前，我做心理斗争，我一直在告诉自己来不及了，我在吓唬自己，用了多久？用了整整一年。我从一年以前就有做自媒体的想法，但是一直没有去落地，总是觉得来不及。所以就在这样的情绪里面，一年就这么过去了。但实际上当你做起来之后，你会发现 100 天能做多少事情啊——录了 100 期视频，同志们，40 万粉丝。
+
+所以当你觉得 100 天来不及的时候，是因为你脑子里总在想而没有去行动。但凡你去做，你就会发现 100 天可以做很多很多事情；而如果想，不用讲 100 天，一年也不过是转瞬即逝。
+
+另外我在 18 岁做生意的时候，从零做到一个月挣了 2 万块钱，拿到了一点点小小的结果，用了多久啊？也是这个数——100 天。不要觉得 2 万是个很少的数字，那只是在网络上，对于现实来说，这已经是一个很令人高兴的结果了。那么我相信如果你们愿意在这个年纪，从现在开始就行动，咱不说高考打一场巨大的翻身仗，有明显的、令人惊讶的进步，是不是没有问题？
+
+所以**相信时间，你有充足的时间。**
+
+### 2. 相信自己
+
+第二个，**相信自己。** 听完上一个例子，可能觉得"老登那是你，你不内耗、你执行力强、你经验多"——实则不然啊，登宝们，你们其实比我更厉害。
+
+我为什么一直在说**我的兵没有孬种**？我敢这么讲，是因为你们放在同时期去跟我对比对比，十几岁的我比我厉害多了？为什么？因为在我那个年纪，我没有办法做到静下心来看完这么长的视频。长视频重筛啊，我的兵哪有孬种啊。所以你们要相信自己的能力。
+
+**你们已经被我筛选过一次了，你们的定力、你们的耐性、你们的韧性都远超同龄人。** 所以最后这 100 天，你们也会取得比别人更大的结果。相信吗？
+
+### 3. 相信我
+
+那么第三个，如果你连自己都不相信，**可以相信我。** 我就是专门干这个事的，我就是在中考高考之前截胡的那个家伙。
+
+现在是时候给你们展示一样宝物了。我一般是个很低调的人，不太喜欢炫耀自己，但是为了鼓励你们，给你们看一看我最喜欢的一面锦旗。**这面旗跟了我 4 年，时时刻刻都在提醒我自己——什么是战神？未尝一败是战神。** 所以有我在不用慌。
+
+**如果把中考高考比作一个人的话，我就是为了宰他而生的。** 另外透露一个小小的彩蛋——我的生日也是在 6 月 8 号那天，高考的第二天，是不是就是为了狙他的？所以那天我会附到各位身上，帮助各位拿下这一场大胜。够不够踏实？
+
+## 二、心态上：一个"稳"字
+
+那么正式开始，讲一讲这一期最重要的内容——100 天我们应该怎么干。
+
+第一个，心态上 100 天有一个非常理想的模型：**如果这 100 天之内你什么负面情绪都不带，那么你一定会翻盘。** 这是一种非常理想的状态，往往无法实现，因为我们是人。但是他会告诉我们要尽可能地减少情绪。**你的情绪越稳，你翻盘的可能性就越大。**
+
+很多时候我们之所以效率那么低、之所以干不动，是不是因为我们身上带的负面情绪太多？所以在这 100 天里面，心态上一定要提醒自己——**少想多干。**
+
+怎么少想？
+
+### 1. 无视成绩补漏洞
+
+第一个，**无视成绩补漏洞。**
+
+不管你一模二模三模、平时的考试、当堂测验、作业提问、会与不会都不重要，这些反馈在最后通通无视掉。我们要什么？我们就看哪里没学明白。
+
+作为一个成熟的高考参赛选手，到最后这 100 天，这个素养头号的必须拿出来。哪怕就是你二模三模考的稀烂，没有意义。**不到最后谁也说明不了问题，不到最后永远不知道结果是什么样的。** 十天五天还有人能够逆袭，何况是 100 天啊，同志们。
+
+### 2. 无视对比写进步
+
+那么第二个叫**无视对比写进步。** 这是不是我经常提的战术？
+
+这 100 天里时时刻刻提醒自己——不要和任何人对比，也不要和过去的自己对比，**就写你的收获**。告诉自己每天都没白活。回头一看，不管未来还是 80 天、60 天、30 天、十天，每天我都拿到了一些东西。
+
+这是为什么？为了在你们最后那一天踏上考场之前，告诉自己——**我尽力了。**
+
+### 3. 无视时间抓当下
+
+那么第三个叫**无视时间抓当下。**
+
+100 天给人一种紧迫感，那么 30 天呢？五天呢？是不是会越来越焦躁？所以到了最后不要算还有多少天了。虽然我知道教室前面会写着，但是不要把它放到眼里去。
+
+当你焦虑还有多少天的时候，我请问——今天干没干活？是不是也要这么提醒自己？**不要想着未来怎么样，就是看看现在有没有在做事。**
+
+三个心态，找个本子记下来，就写在你最醒目的、及时能看到的地方，每天不断地提醒自己。记住——**你的情绪越少，你翻盘的概率越大。**
+
+## 三、方法上：一个"值"字
+
+这是心态上一个"稳"字。那么方法上就一个字——**值**，有限时间利益最大。
+
+很早之前期末考试的时候，我是不是讲过复习的策略叫**性价比学习**？那么一个小小的期末都是如此，中考高考是不是也是这样？怎么样干最值，咱就怎么干。
+
+### 1. 放弃高难抓基础
+
+那么第一个就是**放弃高难抓基础**。注意我这里用的是"放弃"。
+
+记住啊——特殊时期特殊对待。高难题是由基础题和中档题组合而成的，如果搞不定他们能吃得下来吗？吃不下来。并且会给你强烈的挫败感，那这个东西就会影响到我们的心态。
+
+所以高难题，如果你现在基础还比较差，**全盘放弃**。重症用猛药，要果断一点。不要什么都想要，先把所有的基础题吃掉。因为考试里面是不是绝大部分都是考的基础？
+
+### 2. 不抓陌生抓半熟
+
+那么第二个叫**不抓陌生抓半熟。**
+
+什么叫半熟？半熟就是**熟悉的陌生人**。你看着他熟，但是就是做不出来。就是那些看着眼熟，但是不会的英语单词；就是那些看着能够答对，但是自己的答案模棱两可的语文阅读理解。诸如此类，包括理科的——知道这个概念，但不知道它具体的定义；知道这个公式，不知道他的推理过程。这些东西统统搞明白。
+
+为什么我们不直接从陌生的地方下手？因为陌生的东西往往和我们已有的知识难以产生关联；而半熟呢，因为我们之前接触过，所以非常容易和我们的知识接起来，非常容易成为我们自己学习系统的一环，成为我们知识点网络的一部分。能不能理解？所以这个一定是优先处理的知识点。
+
+### 3. 不抓全科抓单点
+
+再讲一个非常重要的学科思路——第三个叫**不抓全科抓单点。**
+
+当你想要雨露均沾、想要全方位覆盖的时候，你在干什么？你在掉进了完美主义的陷阱。而当你抓住一门单点先把它爆掉的时候，你的信心会全方位的提升，并且这一门课的方法是不是可以复制到其他学科再爆掉第二门、第三门？
+
+不要考虑时间，注意提醒自己——是不是又开始想时间了？不要想，就干。**当你什么都想要的时候，你会觉得手忙脚乱；而当你已经侧重好方向了之后，你会觉得非常踏实，你才能关注到那一点一滴的细节和收获。** 其他学科做到保持手感就好，重点图一个。
+
+然后及时提醒自己，刚才是不是又响了"来不及啊"——刚才说了什么？是不是无视掉时间？
+
+## 四、给毕业班的嘱咐
+
+好，两个心态和方法结合起来。如果你现在就是毕业班——高三初三，今天这期我不允许有任何人看了之后只是感觉看完了就可以了。白板上所有的内容，这两块的东西找张纸抄下来，刚才说的贴到最明显的地方，随时提醒自己。
+
+特别是心态——**越靠后越拼心态。高压之下比的就是谁能扛得住。** 我相信我的登宝们，我的兵没有孬种，你们都能顶住，只是偶尔需要提醒一下自己。
+
+## 五、我的计划：录播课与心态课
+
+那么最后讲一讲，这 100 天我的计划如何为各位助力。因为你们是我线上带的第一批兵，其中不乏有去年 10 月份跟到现在的老兵，我一定要让你们拿到结果，你们也一定会拿到结果。
+
+首先讲录播课。录播课这东西确实厉害。在我高考那年，那个时候都没有抖音、B 站这样的短视频平台，也没有这么多网课老师。我在浏览器上搜了一个北京四中的数学老师讲的数学学习方法，印象非常深刻。因为那是我高中报的唯一一个辅导班，唯一一个网课。那个时候离我高考还有 12 天，他的课刚好有 12 节，每天晚上看一节，看得我醍醐灌顶。**方法类的东西就是这么厉害。** 数学是我高考考的最好的一门课了。
+
+所以非常抱歉，在这个寒假没有及时地把我的录播课做出来交付给大家。那么有时候商贩太多也是种烦恼——来自五湖四海生意上的朋友们、来自教培的同事、来自过去的老学生们都赶着这个年假回来，搞得我是分身乏术。
+
+那么接下来给大家的承诺——**从明天开始，我就住在工作室里面，所有的线下业务全部停掉**，包括今年的线下中考全托。我就要把这个录播课最快的速度做出来——短小精悍、系统落地，争取用最快的速度让你们吃透这套东西，然后在今年的高考中考里面打出来。
+
+在 30 天 30 多天的时候，我会再出一个录播课叫**心态类**的。因为到最后拼的就是心态——谁能够稳得住，谁能够沉得住气，谁临危不乱，谁就能够超常发挥。
+
+这是接下来我的计划。那么还有登宝问什么时候开放线上的一对一？这个我不做承诺，因为一个小时只能帮一个人。不管我赚再多钱了，但是也许这一个小时我能再为你们的高考出一期免费的视频，我觉得这个性价比好像更高一些。如果后面有多余的时间，也许考虑开放线上一对一；但是如果时间不允许了，以录播课为主，以短视频为主。
+
+那么录播课的价格不需要担心，比这个便宜得多得多得多。另外我试图去找过这位数学老师的网课，但是因为年代太过久远，可能人家已经退网了，没有找到一点相关的资源。如果你也有认识全网教的特别好而且要特别便宜的老师的网课，可以给我分享一下，我看一看，也许能够帮助到更多人。如果确实是又便宜又好而且受众面比较大，那么我会直接在视频里告诉大家。
+
+## 总结
+
+那么最后总结一下，这 100 天我们应该怎么干。
+
+**主调两个字——相信。** 你信你可以，你就一定能做到。
+
+**心态上一个字——稳**，情绪越少，翻盘概率越大。
+
+- 对于任何成绩、对于任何考试，无视那个分数，只关注这次反映出来的漏洞；
+- 对于任何排名、同学之间的对比，只看自己的进步和收获，可视化要把它记下来；
+- 对于任何时间上的压迫感、倒计时的恐慌，提醒自己——只看现在干没干。
+
+那么在具体的方法上，**有限时间利益最大化，就一个字叫值。**
+
+- 不要去抓高难题，不要钻牛角尖，全部舍弃，只要基础；
+- 对于那些陌生完全不熟悉的知识点，优先考虑熟悉的陌生人，任何学科是不是都是如此？
+- 那么对于所有的学科都弱的登宝们，逮住一个集中火力，先把信心和方法拉起来，然后再复制到其他学科上。这里注意结合好——无视时间。
+
+沉得住气，最后的结果就一定是我们了。
+
+## 结语
+
+视频最后还是把那句话送给大家——螺旋上升里面的名句：
+
+> **金鳞岂是池中物，一遇风云便化龙。**
+
+风云已经来了，**你是那条真龙吗？**
+
+百日冲刺，现在马上行动起来。最后在座诸位必将成功。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

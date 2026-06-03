@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>新春特别篇，祝各位马年快乐！</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 新春特别篇，祝各位马年快乐！
+
+> 学渣守护者 · 2026-02-16
+
+## 开场祝福
+
+新的一年，祝各位**马年奔腾，学业称雄；一马当先，杀破题海；马到成功，独占鳌头；一骑绝尘，金榜题名**！
+
+今天是除夕夜下午三点，此时此刻，外面的鞭炮声已经响起来了，同事们也已经放假回家了，由这位孤独的老登为大家带来年度最后一期电子榨菜——新春特别篇。谨以此片，祝所有的灯宝们马年快乐！
+
+## 一、第一份新年祝福
+
+今年是我陪大家度过的第一个春节，我一直很期待，也很好奇——我收到的第一份新年祝福来自谁，又在什么样的时间节点上。而昨天早上这个问题得到了答案——来自一位善良的陌生人。
+
+昨天早上我骑了一辆电动车出门，边骑边构思今晚上这期应该讲点什么内容。不知不觉速度快了起来，全速撞击到了前面等红灯的一位老哥。都讲**人间自有真情在**，这位老哥即便被我撞得四仰八叉躺到了地上，但是还是没有一点生气，转过头给我带来了一句新年问候。他说："你妈太快了吧，大人不计小人过，祝我新年快乐。"
+
+后来我越想越不对劲，我觉得骑电动车不利于思路的发挥，于是我给你们的熊猫师傅打了个电话，跟他讲："我愿意出两倍加班费，邀请他新年加一个班。"熊猫师傅过了很久，不太情愿地给我发了两个字，叫："接谁？"我觉得毕竟大过年的让人家抛弃了家人陪我加班不是一个很好的选择，于是我又发五倍加班费，他马上秒回："我弄谁？"这就叫**职业保镖的默契**。
+
+## 二、熊猫师傅与左右不分
+
+除此之外，熊猫师傅的车技也是相当了得。一个合格的司机应该对自己的老板的习惯了如指掌。比如说他就知道我是一个**左右不分**的人。
+
+在小学的时候，我的数学老师曾经让我去黑板上画坐标轴，也就是上北下南、左西右东。我上学不假思索画了一个上北下南、左东右西。我的数学老师很生气，问我："谁教你的？"这么多年，我一直被教导要做一个诚实的人，于是我说："老师是您教我的，那节课我在外面站了一个小时。"
+
+作为我的专职司机，熊猫师傅对我左右不分的特性了如指掌。在很多年前我们还是一个初中生的时候，他骑电动车带我，就能够精确地在危险之中判断出我下达的指示。当时我们正在通过一个没有指示灯的十字路口，有一辆大型货车从一侧呼啸而来，我及时地提醒他："小心左边！"他瞬间往右一看，完美地避开了这起有可能发生的惨案。**这个就叫素养。**
+
+但是这种素养在最近几年似乎不太灵验。那是一个湿滑的下雨天，有辆外卖电动车冲我们呼啸而来，我果断提醒他："小心左边！"他往右一看，空空如也。于是我俩被撞飞了 5 米。那次躺在床上，他问我："为什么你不再左右不分了？"我告诉他："做教育要严谨。"
+
+于是在那次之后，他和我约定好：下次再出现紧急情况，不说左右，只说"小心"。这一招果然灵验，于是在我每次说完"小心"两个字的时候，他都会迅速地左右摆头。直到有一天，当我再一次说出那个"小心"的时候，他左右摆头两侧空空如也——那次我俩躺了一个月。**正前方有个坑。** 从那以后我就永远地失去了我的指挥权。
+
+## 三、做自媒体的"自由"
+
+说到指挥权，做自媒体有一个最大的好处——它自由，自由就可以不用接受任何人的指示。我在做这个账号发第一条视频之前，就告诉自己：**我的创作不应该受到资本和言论的左右，天王老子来了也别想指挥我。**
+
+我收到的第一条评论是："BGM 的声音太大了。"
+
+"好嘞，哥马上改。"
+
+所以保持初心总是一件非常困难的事情。
+
+### 试过的各种自媒体风格
+
+说实话，在做这个账号之前，我还尝试过很多自媒体的风格——为什么跟你们讲一定要**学会快速试错，找准方向**。
+
+**宠物博主：** 在成为一个教育博主之前，我还试图成为一个宠物博主。我希望让我养的猫努力一点，来养活它的主人。但是往往事与愿违。当我发上第一个视频的时候，只有十个点赞。你们可能说十个点赞也很多啊，其中有八个都是我的自己人，其中第九个是我自己。我特别痛恨那多余的一个点赞——那个来自陌生人温暖的善意，因为如果没有这个点赞，我可以说这个视频没有被公开。但是因为他点了，我就不得不接受我失败的现实。
+
+**颜值博主：** 在发猫成为宠物博主的美梦破碎之后，我还试图成为过一个颜值博主。我试图通过发一些我的自拍来获得一些流量，但是我连发了十个视频，没有收到过一个点赞。
+
+在那个我自媒体最黑暗的时刻，我刷到了一期对我人生影响重大的推文。那期推文的内容是这样的：
+
+> 做自媒体最重要的就是坚持。只要你愿意坚持，你一定能够拿到想要的结果。不要考虑那么多，只要每天坚持高频率的更新就好了。
+
+我深以为然，深受鼓舞，那就像点亮我黑暗中的一盏灯一样。于是我咬牙又更了第 11 期，于是我拿到了想要的结果——"您的账户涉嫌违反社区规定，已被封禁。"我损失了一个账号。
+
+## 四、教育博主的"上班"生活
+
+后来当我找准了方向，成为了一个教育博主，我的日刚开始受到了你们的欢迎。在感受到快乐和成就感的同时，还让我感受到了人生中第一次上班的感觉。**每当我晚更一个小时，我一定会在各大平台收到一条私信——"老登今天是不是又生病了？要好好照顾自己啊。"** 非常感谢你们的关心，所以我一天也不敢停。直到我发了那期停工通知，变成了隔日更之后，才让我得到了一点点休息的时间。
+
+我在做自媒体之前是一个非常喜欢钓鱼的人，我每天会拿出大量的时间精力用在我的钓鱼事业上。但自从开始自媒体上班的生活之后，我就失去了我的这项爱好。所以你们在评论区经常说感觉自己一事无成的时候，感觉自己对社会没有任何贡献的时候——并非如此。**你们在积德行善**，你们的评论成功地把我拖住，给这些鱼类一次重生的机会。**救鱼一命，胜造七级浮屠**。
+
+从此钓鱼界就折损了一位传奇钓手，而教育界多了一位传奇的评论回复机。等到哪天你们中考高考的时候，整个淄博市、整个芝加哥所有的鱼都会浮出水面，嘴里嘟嘟囔囔的说点什么。如果你靠近听，你就会听到他们在说："接、接、接、接、接、接。"
+
+## 五、"接"的常识
+
+我一直不太理解你们在网上每天发这些"接"是在接一些什么东西。虽然不理解，但是我尊重，特别是当看到你们在我的评论区下面"接"的时候。直到有一天我刷到了一个考试的帖子，下面发着各路神佛的照片，清一色的全都是"接"。直到有一位黑色的神仙，那下面还是有很多"接"。我虽然对中国历史和神话并不太了解，但是通过我孤陋寡闻的知识，还是能认得出来——**那是阎王，底下接、接、接、接、接、接。**
+
+我想说我们在接的过程中可不可以有一点常识？你接一个阎王回家干什么？准备把它塞到你同桌的抽屉洞里吗？很不能理解。
+
+## 六、视频拍摄的艰辛
+
+做自媒体的过程同样艰辛。在视频的拍摄里，你们不要看我每天只有这么一块白板，显得非常的简单。但是如果你们有上帝视角，就会知道我每次拍视频都会说一句话，这句话叫"喂、喂、喂"。
+
+不要认为这是一个很中二的事情。在我小的时候，我看到别人拿着麦克风说这句话的时候，我也觉得特别傻。你直接说话不就好了吗？能不能听得到，不是一目了然吗？但是从我第一个视频对着空气讲了一个小时的默片之后，我就养成了这样一个良好的习惯。
+
+与这个习惯同样重要的是，你必须要有一个**空间极大的手机**。在我拍第二期视频的时候，我自娱自乐了一个小时，拍完了回去拿起手机一看——王德发，我视频呢？为什么只有 2 分钟？
+
+当然大面上的战略失误也许我们不会重复犯，但是让我比较头疼的是，我的麦总会莫名其妙的丢失。**这是我今年换的第五个麦。** 而麦上面有一个防噪音的装置，叫它的"毛衣"——**这是我今年的第七件毛衣**。如果你的家庭里也有调皮的小猫的话，那么麦克风一定要提前多备好几副。
+
+有时候生气，但是又不忍心打它们，于是我在网上花极低的价格购买了一个小猫的玩偶，做成了我家猫的形式。每当我损失一个麦，我就会揍这个玩偶，用来警示他们。但是也许是因为太便宜的原因，他们可能并不知道我揍的是它——**我确实是一个喜欢养小动物的人，但是也不至于喜欢食蚁兽。**
+
+这个惨痛的经历就告诉我们，在购物过程中：
+
+> 好的东西只有一个缺点，那就是贵；而便宜的东西只有一个好处，就是便宜。
+
+## 七、面对负面评论
+
+而随着粉丝量的增加，视频的热度越来越高，每一个博主都要面对一个问题——就是来自评论区不同的声音，就一定会有人喷你。
+
+那么我之前讲了，我是一个不太在意这些东西的人，因为从小的时候我就是一个**脸皮很厚**的人。我以前并不是，直到那次说了上北下南、左东右西，在外面站了一个小时之后，我就知道这个人有时候不能太诚实。
+
+还记得有一次在小学上音乐课的时候，我和身边的同桌在打闹，我推了他一下，正好被我们的音乐老师看到了。他问我："你推他干什么？"我说："我没推他。"我非常坚定。那节音乐课我在外面站了一个小时。站在我旁边的还有一个调皮捣蛋的家伙，下课之后我们的音乐老师走出来，指着他说："你脸皮很厚。"指着我说："你脸皮比城墙还厚。"
+
+所以我就是一个这样非常不在乎的人。但是久而久之，负面的评论多了之后——因为我很喜欢刷评论区，看到他们总觉得有一点点影响工作效率。就像我在"不去嘲讽"那期里说的，这些声音就会**像苍蝇蚊子一样在你耳边嗡嗡地叫**。
+
+### 苍蝇拍子与布花喷子
+
+我是什么时候释怀了这件事情的呢？我看到了有一位戴着铁粉标的老兵，他常年出没在我的评论区。我相信有他在，这些苍蝇蚊子就不会太嚣张了。他的名字非常好听，像一个日本名，其中还带着日本独有的樱花——**它的名字叫"苍蝇拍子"**。是不是非常好听的名字？
+
+我不禁想到我小学的时候想去日本，给自己起个日本名叫"抗日分子"。后来因为自己读书不用功，导致没有出国留学的机会。不过今天成为了自媒体博主，在受到了他的启发之后，我给自己起了一个中美混血的洋气名字，用来体现我不惧负面言论的强大心态——**它叫"布花喷子"**。
+
+## 八、来自登宝们的善意
+
+当然在做自媒体的过程中，更多的还是感受到来自你们的善意、温暖与鼓励。比如说我经常能够在评论区看到你们留言：
+
+- "老登，我从一年前就关注你了，你给我的帮助非常大。"
+- "老登不知不觉看你的视频已经一年了。"
+
+看到你们这样的评论，我的内心是这样的——因为我不知道该夸你们还是批评你们。老兵们都知道，**我是今年 10 月份发的视频**，也就是说截止到现在我总共发了五个月的视频。
+
+除此之外，还有一些非常让我感动的言论。比如说："老登，通过看你的视频治好了我这么多年的失眠。"如果能这样帮助到你，那也是我的荣幸。让我印象最深刻的是，有一个登宝之前给我留言说："老登看你的视频太投入了，睡着了还在循环播放，一晚上播了 20 遍。"我说我那 1% 的完播率是从哪来的呢？原来是这样。
+
+### "你耳朵聋吗"
+
+除此之外，我还刷到了很多登宝——我一看你们就知道，你们的语文成绩一定不是很好。因为你们总喜欢在评论区留言说："老张你讲得太好了，可是我想知道去哪里学一些学习方法？"——**带着铁粉标的老兵！** 我不知道你们铁粉标是怎么混出来的。
+
+这个时候就不得不请出另外一位铁粉了。他的名字非常的洋气，在我第一次看到，感觉有一种满清皇族的感觉——叫"**你耳朵聋吗**"。感情合计着，我就不是一个教学习方法的，我是一个教你们怎么谈恋爱的。
+
+## 九、情圣的陨落与三大道理
+
+说到这里了，前天的那期**《情圣的陨落》**，我在里面大放厥词，说我这么多年谈恋爱未尝一败。我发现你们有时候的关注点非常的奇怪。在那期视频之前，你们对我的赞美鼓励从来都是："老登你讲得太好了，我一定要好好地使用你的方法。"而在情圣这期之后，你们的口风突变——统一变成了："老登你讲得太好了，以后我也要成为一个像你这样的人。"
+
+当然言归正传，还是说不要成为我，**要去成为优秀的你们自己**。
+
+在情圣那期里，我还发现一个非常令人头大的现象。我费了半天劲把你们骗进来，通过讲了一个我悲惨的爱情故事，告诉你们三大道理：
+
+1. **人狂必受挫**
+2. **细节决定成败**
+3. **君子之争，愿赌服输**
+
+而你们对这三个大道理熟视无睹，完全不放在心上。你们的关注点全都在——我到底有没有倒立跑那三圈。这对吗？
+
+## 十、新年寄语
+
+好，那么言归正传。以上所有的都是开玩笑，如果不慎戳到你们，不要往心里去。
+
+在这个第一次与你们一起度过的新春佳节，让我这个空巢老人感受到了前所未有的温暖与氛围。那么如果你在这个万家灯火之时，感到有一点孤独和落寞，希望这期视频也能够提醒你：**在这个世界上，有一个人会一直挂念着你们。** 登宝就不是宝吗？对不对？
+
+而如果此时此刻你正在温馨幸福的氛围里，在阖家团圆的喜气洋洋中，也希望这期视频能够给你锦上添花。请记住：
+
+> 在这个世界上，永远有比学习更重要的事情，有比成绩更宝贵的东西——那就是我们的快乐和幸福。
+
+那么新年的钟声马上就要敲响了，我们即将走进崭新的马年。不论你过去的一年是成功也好、失败也罢，请将它通通翻篇。新的一年，崭新的生活和学习即将开始。
+
+那么当我们此时此刻，让我们共同举杯，祝各位新的一年**马到成功，学业有成，前途似锦，新年快乐！**
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

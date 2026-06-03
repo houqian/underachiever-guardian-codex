@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>上课走神？一秒归位！</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 上课走神？一秒归位！
+
+> 学渣守护者 · 2025-10-30
+
+## 开场
+
+今天聊一个大家比较感兴趣的话题——**上课走神怎么破**？
+
+是不是大家都经历过那种突然一下想入非非、魂飞天外的感觉？然后等我们回过头来再听课的时候就跟不上了吧。那种感觉是不是很痛苦、很自责？
+
+首先我们要清楚一点——**这个和你的意志力差不差、自律没有任何关系**。我之前讲过，我说我们的大脑和我们的人是怎么样的？是不是趋利避害的？他是不是都想追求一个安逸休闲的环境？这就导致我们的专注度往往不能保持太长的时间。所以**走神开小差是人之天性**，非常正常。
+
+首先要意识到这个问题，不要去自责，觉得自己是一个懒惰的人、不专注的人，不要这样。
+
+## 一、前提：睡眠
+
+那么说到这个问题，首先我们要关心的——在谈任何的方法之前——我们要关心的是**睡眠问题**。这个是讲在一切的前面的。
+
+如果说你一天总共睡了一个小时的觉，你谈什么方法论都是没用的。
+
+我一天不是一天了，我曾经连续两天通宵，连续工作过 48 个小时。什么感觉？你跟我说的上一句话让我去干一件什么事情，我下一秒就能忘掉。我这边刚答应着你，再问我："啊？怎么了？"——我忘了，就这么简单。
+
+**如果我们的休息时间不够，讲什么都没有意义。** 这个是前提。
+
+那么在我们有足够的休息时间，并且没有其他干扰因素导致我们走神（比如说刚打完篮球情绪很激动，或者刚看到一个小学妹长得很漂亮，心里始终不能平静，这些因素都没有的情况下）干走神是吧，那么今天我们就从这个角度来讲一讲怎么去破这种最常见的走神。
+
+## 二、核心三个字：参与度
+
+首先上课集中不了注意力，三个字解这个问题，叫什么？叫**参与度**。
+
+记住这三个字——**你对这个课堂的参与度有多少，决定了你这堂课的专注程度有多少。**
+
+具体来讲参与度又可以拆成三个方面。
+
+### 1. 熟练度
+
+第一个叫**熟练度**。什么是熟练度？顾名思义——**你对这节课知识的掌握程度。讲着你越听不懂的东西越容易走神**，是不是个常识？
+
+我今天给你讲一讲小学的数学，你是不是觉得非常简单？你甚至想怎么样？你把我一把推下去，你上来讲，对不对？因为你全程都能听得懂。
+
+我今天给你讲讲大学的微积分，我一开口三个字你就听不懂。即便你很努力、很认真地想去跟、想去听，是不是还是听不懂？听不懂你就想走神，因为你的大脑感到非常的痛苦，他想要获得一些安逸，他就会想一些让自己快乐的事情，比如今天中午吃点啥。没错吧？是不是在听一些难点的时候经常会想到今中午要吃啥？这是人之常情。
+
+第一点，一会讲讲怎么破。
+
+### 2. 兴趣
+
+第二点什么呀？两个字——**兴趣**。
+
+当一个老师讲的一整节课晦涩难懂，且满堂灌，一点生机也没有，也不幽默，就是哐哐地念课本，你们对这门学科是不是非常的没有兴趣？是不是就容易想点有趣的东西？比如说"哎，今天晚上还有个宝箱没抽呢"，是这样吗？是不是大脑会自动去寻找有趣的东西？
+
+我举一个非常形象的例子。**初中生物学人体那块的时候，没一个走神了吧？** 我记得那个时候我们班学的最差的那个家伙都伸着脖子瞪着俩大眼搁那盯着，为啥？感兴趣。
+
+所以**你越不感兴趣的东西，你越容易走神**。这是第二个结论。
+
+### 3. 紧张度
+
+第三个叫什么？第三个非常有意思——**紧张度**。**你越紧张越不容易走神，你越轻松越容易走神。** 非常简单的道理嘛，对吧？
+
+我上高中那会儿数学课从不走神，不是因为他讲的有意思，也不是因为我数学成绩好、我的熟练度高，跟这都没关系。因为我的数学老师**非常喜欢随机抽人做题，上黑板做**。一时间人人自危，知道吗？谁敢听他上一句讲的什么？是不是你的紧张度极高？生怕人在家中坐，锅从天上来，然后不会上去丢人现眼还要挨一顿屁。是不是紧张感？
+
+所以你越紧张，你的精神就越集中，你就越不容易走神。
+
+我带了这么多一对一，从来没有一个走神的先例。为啥？因为我每一句话都是问句，我都等着他们给我答案，所以他们走不了神，能理解吧？
+
+我问"氢气和氧气点燃生成的是啥呀"，我不会跟他讲"氢气和氧气生成的是水，记住了吗"——我不会这么讲。我说"所以氢气氧气点燃生成的是什么"，我只有听到你告诉我"水"，我才会继续往下讲。我会问你"哎，是什么条件来着"——能理解吧？
+
+所以这个地方也给我们老师们一个启发：你在上课的时候一定不要总想着满堂灌，你满堂灌下面这些家伙们走神的可能性很大的。你要**经常突施冷箭，给他们来一点压力**。是不是这个参与度上来了，随时小命不保？那肯定注意力集中。
+
+就好像我现在随便抽一个人，我上一个话题讲的啥？告诉我，nice 暴龙，暴龙在不在？还有橙汁黑仔，我上一句话讲的什么？你们二位被我点到的时候什么感觉？对吧？给他毛卷笔毛呢来了吗？我这节课讲什么有没有感觉了？是不是有参与感了？
+
+刚才被点到名字的四个同学，即便我们隔着一个屏幕，你们的肾上腺是不是啪就上来了？能不能理解？所以**紧张度是课堂专注力、参与度的一个关键**。
+
+## 三、怎么根据三点增强专注度
+
+那么怎么去根据这三点来增强我们的专注度？这是我们今天主要讨论的问题。
+
+### 1. 熟练度——预习
+
+第一个**熟练度**的问题。昨天不是讲了错题吗？我说你们在没有把原先的知识搞定之前，不要贸然向前推进，说的就是这个事。
+
+为啥呀？你没有搞定以前的知识再往前赶，你新的课听不懂，听不懂就走神，走神继续听不懂——**恶性循环**。
+
+所以熟练度取决于你前面的基础知识掌握得怎么样，能不能顺理成章地跟着推过来。这个考察的是我们的什么？是不是**基础**？你要把你的基础打牢。
+
+说得再简单一点，怎么样？**把预习工作做好**。不用做得那么好，一定要按五步来——哪怕你在打铃前的一分钟夸夸夸翻上三页课本，大概知道这节课要讲个什么东西，你的熟练度就会蹭蹭往上涨，知道吗？**不是第一次见面很管用。**
+
+所谓的预习不见得是一步到位，你哪怕翻翻课本，你这节课的专注度都会有提高。这是关于熟练度。
+
+### 2. 兴趣——带着问题听课
+
+兴趣这是一个比较难以去实现的情况，因为大多数老师讲课都比较无聊，有时候这个不是你们能左右得了的。
+
+但是有一件事情我们能够把握。记住六个字，叫什么？我之前提过——**带着什么听课**？来寒冰射手回答这个问题，带着什么听课？怎么样寒冰射手，有感觉了吗？我之前是不是讲过——**带着问题听课**。
+
+就这六个字——**带着问题听课**。你对这堂课的兴趣会增加很多，因为你总想关注什么时候讲到我不会的那个点，而不是完全蒙着头不知道哪里是重点、不知道哪里对自己有用，那你自然就提不起兴趣了嘛。
+
+所以**即便我们没有办法产生对这门该死的学科的兴趣，我们依旧可以换一种方式，给自己得到一点兴趣**。你能不能理解这么干？
+
+### 3. 紧张度——盯老师眼睛
+
+最后一个**紧张度**。有些老师就比较温和，他就不喜欢提问，他就喜欢念 PPT，对吧？那我们有时候还觉得这样的老师挺好，我们自己比较安全。所以你就要逆着这个事情干，怎么干？
+
+教你们一个比较狠的招，这个我经常教给我一些比较社牛的学生让他们用——**盯住老师的眼睛**。
+
+如果你们是个猛人，如果你们胆大包天，又不想走神，盯住老师的眼睛，和老师产生**互动**，记住这两个字。你们互动得越频繁，他越盯着你干。那你都被盯着干了，不就跟上一对一一样了吗？一对一你走得了神吗？你稍微一走神你就被抓包了，对吧？
+
+特别是那些比较喜欢提问的老师，如果你察觉到自己将要走神了，或者你刚从走神的边缘拉回来盯住他，他一定会提问你，对吧？你知道，这就是**与虎谋皮，刀尖跳舞**——你敢有一丝懈怠吗？
+
+所以你们如果比较猛，就这么干，盯着它看。这个根据个人情况来。如果有一些女孩子比较害羞，主要从前两个方向来考虑；男孩子比较猛的、比较皮、比较想展现一下自己的存在感、同时兼顾课堂的参与度好好听课，这招非常棒。
+
+## 四、走神了不要内耗
+
+最后再强调一点——**当我们意识到自己已经走神了，不要去内耗，不要自责**，知道吗？
+
+我以前的时候上课走神很痛苦，后悔有一些知识点没听到，然后啪啪地扇自己。你猜怎么着？一节课啥也没听进去，光试着脸疼。那脸疼的这节课什么也不想听。
+
+**当你内耗的时候，你又在动你的念，你又在想——你既然想了与课堂无关的东西，你又在损失时间。这是一种变相的二次走神。**
+
+记住，**当你责怪自己的时候，这是一种二次走神**。所以已经走神了，回来提醒自己该投入到课堂里的就这样 OK 了，别再去责怪自己。
+
+我不讲了吗——一开始走神是人之常情，所以不要那么苛责自己。**没有不走神的人。**
+
+## 结语
+
+这是上课走神的几个要点。还是说回来——
+
+最重要的**保证好睡眠**，考虑好睡眠时长和质量，特别是上高中的；其次再去考虑你对基础知识的把握，这节课有没有好好预习；有没有带着问题听课；敢不敢去与老师进行强烈的互动？把课堂的参与度拉上来，自然就不走神了。管用。
+
+然后明天给你们讲一点比较感兴趣的——**出淤泥**那期。就是我们在一个恶劣的环境里面，不管是一个小组、一个班级、甚至一个学校，大家都不学习、都很嘈杂，在恶劣的环境里面如何能够保护好我们自己的初心，不让我们轻易的被环境带着走。这个问题是一个非常普遍现实的、我们生活中会常遇到的问题，我相信每个人都会经历过这样一个非常内耗的处境。所以明天借着周五这个晚上，我们就好好聊一聊出淤泥。
+
+那么别急别着急。笑脸妹来了吗？某节课讲的啥？这节课有哪几个要点？派大星，派大星能说出来几个？再点一个，清章鱼来没来？火影仔呢？风灵妹能不能说得出来这节课讲了几个要点？怎么样，感觉到了吗？
+
+对吧，所以如果你这节课什么也没记住，**就记住一招最绝了——每当你上课想要走神的时候，就去和这个老师产生强互动。**
+
+好了，我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

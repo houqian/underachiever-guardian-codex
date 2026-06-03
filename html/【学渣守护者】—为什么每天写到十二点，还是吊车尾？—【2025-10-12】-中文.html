@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>为什么每天写到十二点，还是吊车尾？</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 为什么每天写到十二点，还是吊车尾？
+
+> 学渣守护者 · 2025-10-12
+
+## 开场金句
+
+> 反正写完了也不能玩，那干脆就慢慢写呗——这个是我们当前很多同学效率低下的主要原因。
+>
+> 吃饭是不是好事？上厕所是不是好事？一边吃饭一边上厕所，结合起来效果如何呢？
+>
+> 惩罚性作业是最没有用的作业，一篇破文章你抄它 20 遍又能怎么样呢？
+>
+> 要学会变通，要学会为自己负责，真正实现"学习是给自己学的"。你要知道自己想要什么，而不是简单地去盲从、简单地去接受指令。
+
+## 一、开场：我当年罚站的故事
+
+还是讲一个我自己当年的故事。说到作业了，当年我是因为不写作业在班里罚站最多的，这个出勤频率甚至能够超过我的同桌——我们班的倒一。我们俩不相上下。
+
+我在这里不是要说这个不写作业或者罚站是一件多么光荣的事情，这都不是，这非常丢人。我是想说——**我们要明确作业的目的和我们自己的需求到底是什么**。
+
+不都讲吗？学习是给自己学的。那很多时候你到底知不知道自己想要什么、自己需要什么？这个很重要。
+
+那今天咱们讲一讲这个关于作业的一些方法。
+
+## 二、作业的目的：巩固旧知识，预习新知识
+
+首先我们要明确，写作业的目的是什么？为什么我们每天要有这么多的任务去完成？
+
+刚才我说的那句话其实本身就有问题——**作业它的目的不是一个要我们去完成的任务**。
+
+那么老师们给我们布置作业的目的是什么？非常简单，两句话：
+
+- **巩固旧知识**
+- **预习新知识**
+
+首先我们要明确的，这就是作业的目的和它的意义——是我们为什么每天要花这么多时间来写呢的根本目的。
+
+## 三、写作业的核心思路
+
+### 1. 超前意识
+
+总结起来，第一个叫**超前意识**。这个我相信很多同学都有耳闻——要有主动去完成作业的这么一个倾向。
+
+主动完成作业是为了什么？除了咱们讲的冠冕堂皇一点为了我们的学习，那是不是为了**省下更多时间可以用来干别的**？这个是超前意识的作用。
+
+### 2. 适度即可
+
+超前意识第二个是什么？**适度即可。**
+
+经过多年的实战，我发现咱们有时候这个作业写得比较拖拉、效率比较低，很大程度上不是因为我们自己不想好好写，是因为我们写完了之后，后面还有无数的任务在等着我们。
+
+不管这些任务是家长布置的也好、老师布置的也好，那是不是我们完成了作业并不代表我们就解放了？那既然是这样，干脆我们就拖拖拉拉，一直写到很晚——**反正写完了也不能玩，那干脆就慢慢写吧**。这个是我们当前很多同学效率低下的主要原因。
+
+这期视频如果有家长能够看到，我也希望咱们通过这件事情来理解为什么我们的孩子写作业效率会这么低下。你不要去给他布置什么额外的任务，你布置的任务也不一定精准、不一定适合他，只是凭借着你对他的想象来给他设置这些额外的工作，导致他本来应该写的作业效率很低，这个是得不偿失的。
+
+所以我强调了——**作业适度即可**。很多学习成绩非常好的孩子，他们只是每天单纯地把学校布置的任务非常准确、非常及时地完成就足够了，不需要有那么多其他的东西。
+
+## 四、效率：集中火力，短时间快速突击
+
+然后我们讲一下这个效率问题。我们首先要假定自己在写完作业之后就可以玩了，事实也确实是这样的。
+
+那么在写作业的这段时间里面，我希望大家能够做到**集中火力、短时间快速突击**。你不要去一边写作业一边干别的，这个一定会影响你的效率的，这是老生常谈了。
+
+我举一个非常不恰当的例子：我们都知道写作业是好事吧，玩是不是也是好事？那一边写作业一边玩是好事吗？一边写写点作业，一边听歌、一边和女朋友发发消息、或者一边打打游戏——两件事情什么都干不好。
+
+一个不恰当的例子——**吃饭是不是好事？上厕所是不是好事？一边吃饭一边上厕所，结合起来效果如何？**
+
+所以这个时间一省怎么样呢？我们要追求效率比，就不要想着去干别的了。那么作为回报，把作业写完之后，剩下的时间都会属于我们自己。你这样一来的话，大家的效率都会很高的。
+
+就好比，如果现在国家规定上班族每天只要完成了当天的工作任务，三点甚至两点就可以下班，你看看现在我们整个社会的效率会变成什么样子，你看看大家工作积不积极，效率一定会更高。
+
+这是我强调的——**时间—省**。
+
+## 五、作业的优先级：轻重缓急
+
+然后接下来作业这个东西也分一个轻重缓急。同样那么多的时间，你的优先级是什么样的？这里我的建议：
+
+### 1. 理科优先于文科
+
+这不是因为说我是一个教理科的所以我这么讲。我之前带过很多厌学的孩子，他们可能有很长一段时间不去上学了，但是回到学校呢，他们的语文甚至英语都不会有一个特别大的下滑，但是数学、物理、化学这种理科基本就没法看了。
+
+这说明个什么问题？
+
+文科作为一个长期积累的东西、或者考察我们素养的东西，偶尔落下一节两节不会有太大的影响。而理科呢，**可能你两天没去、两天的作业没有好好写，上课就听不懂了，甚至有时候可能上了高中一个走神，从此就断代了**，是不是有这种非常深刻的感受？
+
+所以作业的优先级，**理科是要大于文科的**。特别是数学，高中的数学、初四的数学这个强度都非常大的，所以优先级一定是放在前面了。
+
+当然不排除有个例。比如你是一个理科天才，你唯独英语特别差，那如果是这样的话，那你是不是应该拿出更多的时间来背背单词？不绝对，凡事无绝对。这里只是强调一个大致的普适性的情况——**理科要强于文科**。
+
+### 2. 新知识优先于旧知识
+
+第二个，**新的知识一定是要大过旧知识的**，这也是我在预习那章里讲过的——为什么有时候我们宁愿花一些时间来预习明天的新课，也可以把今天这种巩固的作业稍微搁置一下？
+
+新的知识要大于旧的知识，为什么？因为它决定了你第二天的听课效率，决定了你后面还能不能跟得上。这里我假定前提是咱们旧的知识都能跟上的情况下，**新知识要大于旧知识，预习任务要大于复习任务**。
+
+### 3. 弱势学科重于强势学科
+
+除了这两点之外，还有什么呢？针对我们个人的——**弱势学科要重于强势学科**。
+
+之前网上有一种说法，说要把这个长板发挥到极致，可以不用管这个弱项。我想问一下，这是中国吗？你还高不高考、中不中考啊？这里是中考。
+
+所以在中国这个无法评价的教育制度下，你要想去迎合这场应试考试，没有办法，你必须要做到所谓的全学科、全方面发展。那你就要去强化自己的短板，拿出更多的时间来分配给你的弱科。
+
+特别是初中阶段，初中阶段如果说你有明显的弱科，一定要单独拿出时间来侧重性地来强化它，要不然上了高中还过不过了？所以**不要去相信那些什么"把长板发挥到极致"，那是自杀式玩法**。
+
+然后这是作业的重要性顺序。还是说不绝对，根据你们每个人自己的情况自己进行微调。
+
+## 六、检查意识：不对答案等于没做
+
+然后我要强调非常重要的一点，叫**检查意识**。这一点我发现很多同学都没有什么？做完作业之后，尽可能地去**订正**。
+
+我一直说什么才算是做完题的一个节点？不是你把那最后一道题写完了，是你把最后一道题**订正完了**。拿笔记一句话：
+
+> **不对答案等于没做。**
+
+为啥？你不知道你做的题是正确还是错误。那么未来在考场上你再碰到它，你可能写的还是你之前的错误的答案。如果我们写完了作业不知道对错，那我们写作业的意义何在呢？我们怎么样才能去算是巩固了旧知识、预习了新知识呢？
+
+所以记住，再说一遍——**不对答案等于没做。作业写完的标志是订正完最后一道题。**
+
+现在这个搜题软件都非常的方便发达了，写完之后拿手机一拍基本上都出来了。当然这里也不能全依赖搜题软件，这个我用了一段时间发现上面的谬误还是非常多的，仅供参考。但最起码你能知道你大概都错在哪里。
+
+这是订正意识，这个非常重要，包括下一章我要讲的复习里面我也会特别强调这个地方——**一定要去订正**。
+
+有同学说，哎呀这个没事的，老师第二天上课我们老师会讲的。我们姑且不说有多少老师不会全讲，这很普遍，甚至还有根本不想作业的。就算是他讲，那么你在订正完了一遍之后带着目的性去听，和你直接蒙着头连正确与错误都不知道去听，那种效果能一样吗？
+
+所以这个订正啊，重中之重。
+
+这个大概就是一套完整的写作业的流程，到这里才算结束。
+
+## 七、进阶版本：学会给自己布置作业
+
+然后给大家说一个进阶版本，比较适合于一些比较有自己的思想主见、比较优秀的同学们；或者是基础差到没边——这个作业我现在看了，给我布置的作业我看着两眼一抹黑，啥也不懂，那怎么办？
+
+回到我视频一开头那句话——**我们要知道自己的需求是什么**。
+
+所以说进阶版本是什么？**学会给自己布置作业**，是自己。
+
+你哪节课听得懂、听不懂，哪一块知识点掌握的扎实与否，是不是你自己最了解？那么你就要针对性地给自己布置相关的训练。
+
+这个其实非常简单。我们现在这么多配套资料、这么多好的教辅书，上面有大量的题目，并且是根据知识点甚至根据难易程度给我们排好了。那我们去就自己的能力选择一些题目，训练、验证、对答案，包括看这个答案上的解析，完全可以的。
+
+我强调，如果你的进度和学校不匹配——你特别猛或者你特别惨——一定要学会去给自己布置作业。**宁愿学校的作业不写**，特别是基础比较薄弱、比较差的同学，往回走，找到自己的断层在哪，从那个地方下功夫，而不是像被拖着拽着一样，为了应付老师、为了第二天上课面上好看一点，在那里很痛苦的煎熬今天的作业，不要这么干。
+
+那有些同学说了，说如果我不写，我第二天被老师逮住，你这个是不是很没面子啊？
+
+我还是说了，**学习是给自己学的，面子算什么呢？**
+
+甚至我有很多学生大大方方地自己去后面站着了，老师问你为什么要去后面站着，说："不好意思，老师，昨天晚上我作业没写，我拿来去做了什么什么样的任务。"
+
+我相信如果这个老师是一个有师德、通情达理并且懂变通的老师，他自然会理解他，甚至会觉得你这个小伙子很有想法，你很有自己那一套学习的东西。
+
+**这个东西才叫学习——是给自己学的，而不是去为了应付任何人或者去完成什么样的任务。**
+
+这是非常重要的一个思路。否则的话你就会一直被吊在车尾后面，怎么追也追不上，而且欠的越来越多。
+
+## 八、惩罚性作业与水作业
+
+然后在这里我额外还想强调一个什么事情呢？有一种作业叫**惩罚性作业**。
+
+我相信一些比较调皮的男孩子应该都吃过这种苦头："来把这个这篇英语短文给我抄十遍。""把这篇古诗默写 20 遍。""把这张图给我画上 20 遍。"是不是有这样的情况？
+
+那么很多同学可能碍于老师的威严，或者是觉得这种任务比较简单，他去写这种惩罚性作业，把优先级排在最前面。**我认为这个是不可取的。**
+
+**惩罚性作业是最没有用的一种作业。** 我这里讲这话不怕得罪人，一篇破文章你抄它 20 遍又能怎么样呢？所以这种东西是不是应该放到最后面，放到我们这个作业排序的最后面。
+
+甚至怎么样？**我可以不写。**
+
+你跟老师讲："老师你要想惩罚我，可以换一种方式，比如说第二天我站着上一天课也可以。" 但是晚上的时间非常的宝贵，特别是上高中的这些家伙们。惩罚性作业你可以尽可能地想办法给他换成别的不浪费时间的那种惩罚。
+
+那个上课罚站是最好的办法吗——高中本来就困，站着听着还更精神，一举两得的好事啊。所以这种作业一定要酌情考虑。
+
+当然你要是说这个老师明天要看我没写他就把我枪毙了——OK，那就当我没说，那就当我刚才什么都没说。
+
+还有一种呢就比较水的，比如说做个手抄报、画个思维导图——这里不是说思维导图不好，只是说很多时候你们画出来那种也没什么太大意义。像这种比较水的作业，意思意思就行了，意思意思就可以了。
+
+## 九、效率为王：把它带到高中
+
+我们还是强调，什么叫**效率为王**？把这种思路带到高中，你会在这个分秒必争的环境里面如鱼得水。而如果我们还抱着完成任务、一板一眼的那种心态，初中还好，可能最多就写到 12 点吧，高中呢不过啦。
+
+这为什么很多孩子到了高中他那么痛苦？
+
+> 要学会变通，要学会为自己负责，真正的实现——学习是给自己学的。你要知道自己想要什么，而不是简单地去盲从、简单地去接受指令。
+
+这是我特别强调的、这么多年来我对作业这件事情的心得。
+
+## 结语
+
+那么下节课重点讲一下复习的策略——临场抱佛脚的秘密。
+
+那么我还是说，学习方法它是**一套系统**：从预习到听课、写作业、复习、考试，这是一套完整的系统。你不要单独拎出来一个去听。预习做不到位，听课就很痛苦；听课痛苦，作业写得就痛苦；作业写得很痛苦，考前就非常焦虑；考前一焦虑，考试就拉垮。这都一套的东西。
+
+所以为什么很多人说这个学了很多方法但用不出来？因为你没有形成一个自己的系统，没有去优化每一个步骤。
+
+我说了，你不需要多么高深的技术、多么专业的方法，**你只要把每一个科学的方法执行到一半，你就已经足够超过 90% 的人了**，你就能干掉绝大部分人了。
+
+**做永远比不做强**，记住这句话。
+
+好了，咱们下课。传说一键三连为猫神续杯，成绩就会像这杯水一样水涨船高。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>

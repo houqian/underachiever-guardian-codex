@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>受点打击就觉得天塌了，如何摆脱"灾难化想象"？</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/github.min.css">
+<style>
+:root { color-scheme: light; }
+body { margin: 0; background: #fafafa; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px 64px; }
+.topbar { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.95); backdrop-filter: blur(8px);
+          margin: 0 -16px; padding: 12px 24px; border-bottom: 1px solid #eee; font-size: 13px; }
+.topbar a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+.topbar a:hover { text-decoration: underline; }
+.topbar .sep { color: #ccc; margin-right: 16px; }
+.topbar .tocBtn { float: right; cursor: pointer; color: #6b7280; user-select: none; display: none; }
+body[data-toc="on"] .topbar .tocBtn { display: inline; }
+.topbar .tocBtn:hover { color: #1f2937; }
+.markdown-body { padding: 32px 24px; background: white; border: 1px solid #eee; border-radius: 8px; margin-top: 16px; }
+@media (max-width: 767px) { .markdown-body { padding: 18px; font-size: 15px; } }
+.markdown-body h1:first-child { margin-top: 0; }
+.markdown-body blockquote { color: #57606a; }
+.markdown-body code, .markdown-body pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.markdown-body :target { background-color: #fff8c5; padding-left: 8px; border-radius: 4px; }
+.footer { margin-top: 24px; padding: 16px; text-align: center; color: #999; font-size: 12px; }
+.footer a { color: #2563eb; text-decoration: none; }
+.mermaid { background: #fff; padding: 12px; border-radius: 6px; }
+
+/* ===== TOC 侧边栏 ===== */
+#tocSidebar {
+  position: fixed; top: 56px; right: 16px; width: 280px;
+  max-height: calc(100vh - 80px); overflow-y: auto;
+  background: white; border: 1px solid #e5e7eb; border-radius: 8px;
+  padding: 14px 16px; font-size: 12px; line-height: 1.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  z-index: 8; display: none;
+}
+body[data-toc="on"] #tocSidebar.open { display: block; }
+#tocSidebar .toc-title { font-weight: 600; font-size: 13px; color: #111; margin-bottom: 6px; display: flex; justify-content: space-between; }
+#tocSidebar .toc-title .toc-search { display:none; }
+#tocSidebar input.toc-q { width: 100%; padding: 4px 6px; margin-bottom: 8px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+#tocSidebar a { color: #374151; text-decoration: none; display: block; padding: 2px 4px; border-radius: 3px; }
+#tocSidebar a:hover { background: #f3f4f6; color: #2563eb; }
+#tocSidebar a.lvl-2 { font-weight: 700; color: #111; margin-top: 10px; }
+#tocSidebar a.lvl-3 { padding-left: 14px; font-weight: 500; color: #1f2937; }
+#tocSidebar a.lvl-4 { padding-left: 28px; font-size: 11px; color: #4b5563; }
+#tocSidebar a.active { background: #eef2ff; color: #2563eb; }
+#tocSidebar a.hidden { display: none; }
+.toc-toggle-handle {
+  position: fixed; top: 56px; right: 16px; z-index: 9;
+  background: #1f2937; color: white; padding: 6px 10px;
+  border-radius: 16px; font-size: 12px; cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none;
+  display: none;
+}
+body[data-toc="on"] .toc-toggle-handle { display: block; }
+body[data-toc="on"] #tocSidebar.open ~ .toc-toggle-handle { display: none; }
+@media (max-width: 1100px) {
+  #tocSidebar { width: 240px; }
+}
+@media (max-width: 800px) {
+  #tocSidebar { right: 8px; width: 220px; top: 80px; }
+}
+</style>
+</head>
+<body data-toc="on">
+<div class="wrap">
+  <div class="topbar"><a href="../concept_map.html">← 概念图</a>
+<a href="../mindmap.html">思维导图</a>
+<a href="../knowledge_map.html">知识地图</a>
+<span class="sep">|</span>
+<a href="../合集.html">合集</a><span class="tocBtn" id="tocBtn">☰ 目录</span></div>
+  <article class="markdown-body" id="content">正在渲染…</article>
+  <div class="footer">学渣守护者笔记 · <a href="../concept_map.html">返回概念图</a></div>
+</div>
+
+<nav id="tocSidebar" class="open">
+  <div class="toc-title">目录 <span id="tocClose" style="cursor:pointer;color:#9ca3af">×</span></div>
+  <input class="toc-q" type="search" placeholder="筛选标题…">
+  <div id="tocList"></div>
+</nav>
+<div class="toc-toggle-handle" id="tocHandle">☰ 目录</div>
+
+<script id="md-source" type="text/markdown"># 受点打击就觉得天塌了，如何摆脱"灾难化想象"？
+
+> 学渣守护者 · 2025-12-25
+
+## 开场
+
+很多时候让我们感到痛苦、焦虑的，往往不是这个事情本身，而是**我们的想法**。是不是经常喜欢没事自己吓唬自己？当你真正经历了这件事情之后，你会发现他原本没有那么可怕，只是在这之前你总是控制不了去给自己想象一些灾难性的后果，是这样吧？
+
+那么这个东西就是我们人性里面的**灾难化想象**——当出现一点意外的时候，我们就无限放大他的后果，最终导致我们的情绪崩溃。情绪一旦崩了，这个事情是不是一定也就做不好了？那么这才是真正让我们痛苦的根源。
+
+## 一、我的圣诞节故事
+
+今天是圣诞节，讲一个让我印象最深刻的圣诞节的故事。
+
+当我在你们这个年纪的时候，上初中考得还不错，班主任让我代表优秀的学生做一场演讲、分享一下学习经验，有学校的很多领导来听。当时年轻意气风发，给自己讲高兴了，于是就讲到了学校里面有太多没有必要的、过于繁杂的任务消耗着我们学生们的时间，讲到了这么一个比较敏感的话题。
+
+当然孩子们都很高兴嘛，但是我们班主任就很慌，等我讲说"你怎么能当着领导的面说这些东西呢"，于是就要求我去找我们的副校长。
+
+那个时候我心里是种什么感受？讲也讲嗨了，也冷静下来了，仔细一想，确实说得有点过火。**站在校长办公室门口半个小时，给自己脑补了 100 种死法**，就是不敢推开那个门进去，慌得要命。是不是陷入了极度的内耗？这个就是刚才讲的——是不是陷入了灾难化想象？
+
+你们猜一猜，我推开门之后还没有说话，我们的校长跟我说了什么？他跟我说："小伙子你说得很好。"
+
+你看，那在门口自我恐吓了半个小时，经历了 100 种痛苦的死法，那这是在干什么呢？是不是就是一种完全没有任何意义的内耗？
+
+那么很多时候我们是不是也在经历这样的情况？这是人之常情吧。
+
+为什么一定要放在圣诞节讲呢？就是让我印象最深刻的——大家都在互相写贺卡、送苹果、送礼物，而我站在办公室门口瑟瑟发抖。**这是我过得最深刻的一个圣诞节。**
+
+是不是有时候我们也会陷入到这样的情绪里，反而耽误了很多正事和让我们感到幸福美好的时刻？比如周天下午是不是可以放松地玩耍一会儿？但是因为对于某些过度的灾难化想象，会影响了你正常的休息。高中的家伙们本身就能休那么一会儿，就那一会儿脑子里全在那自我恐吓，是这样吗？
+
+## 二、学生时代常见的灾难化想象
+
+这种情况在学生时代出现的频率非常高，包括但不限于**考试考砸了、人际关系出了问题、在同学们面前出了丑**。我们是不是就开始了？怎么想？
+
+### 1. 考试失利
+
+从考试失利。最近刚月考了吧？发现"哎呀考得真差，学不扎实"，就会想"我期末怎么办，是不是一定要考砸了？所以期末就觉得没有希望了。期末考砸了，那这一年是不是就白干了？这个年就过不好了。"所以反过头来还剩几天就中考高考了，又开始数一数发现"来不及了，中考高考一定要考砸。""那中考高考考砸了，我连个考试都办不了，我的人生是何其的失败啊。"是这样吗？
+
+这是从一次小小的月考带出来的这么一串负面的情绪。如果你们现在正处在一个平静的状态，听起来可能会很滑稽，但是我相信很多家伙们考砸了的那一瞬间就是这么想的。
+
+### 2. 朋友闹别扭
+
+和朋友闹了别扭，或许只是给别人发了个消息没有及时地回你，或者是别人的一个神态、一个语气让你感到有点那么不对劲，好了，开始了——"觉得我们之间关系是不是变得更差了？那接下来是不是就要面对失去这段友谊这样一个悲惨的结果？那我连这一个朋友都处不好，我身边总共就没有几个朋友，是不是我面对被孤立的局面？我在学生时代人际关系都处理不好，那以后怎么办？我的人生好失败啊。"是这样吗？
+
+### 3. 公众出丑
+
+在公众面前出了丑，回答问题回答错了被老师当众点名批评了——"觉得我的光辉形象就没了。光辉形象没了，怎么办？我一定会被同学们、被身边的人一直记着这件事情，成为他们的一个笑柄、笑料，多少年之后他们还会拿这个出来笑话我、攻击我。"叫什么呀？是不是**我就社死了**？"那么我社死了之后，我这么小的年纪就社死了，以后呢？我的人生就失败了。"
+
+**殊途同归——最后都想象到人生失败里。** 有时候会不会有这样的想法，或轻或重蔓延到某一步上，现在里面走不出来？
+
+## 三、灾难化想象的原理
+
+为什么会这样？它的原理很简单，就讲一条，多了你们记不住。
+
+当人类在上古时期还是一个猿猴的时候，是不是面临着生存的挑战？那么前面这片草丛里到底是我们生存需要的食物还是趴着一只老虎，我们是不是要好好地判断一下？是不是要脑补一下、分析一下？这个就是**人类原始的自我保护本能**——给自己预警嘛。
+
+不能傻直直的什么也不想，啥事都往前冲，那有没有可能会付出代价？有没有可能扒开草丛后面是一只血盆大口的老虎？所以我们就会给自己一些这样的想象来保护自己，能理解吧？
+
+所以这叫**人之常情**。那么只不过我们在这些事情里面**过度地发挥了它的保护作用**，导致成了我们的什么？成了我们**行动的障碍**，是这样吧？
+
+## 四、黄金打断：写具体的事实
+
+那怎么破这个东西？非常简单。
+
+这个是不是像链条一样的东西？我们只需要在它蔓延到不可救药的情况下及时地做出打断，是不是就能及时地阻止它的蔓延？那么这个就叫**黄金打断**。
+
+### 第一招：从想到写
+
+黄金打断的技术，第一个我经常说什么——**你们总是想得那么多，但是手上呢啥事没干**。
+
+所以第一招怎么办？**从想到写**。**破掉情绪最快的办法就是把它写出来**，无数次提了吧。
+
+### 写什么：具体的事实
+
+那这种情况下具体写什么呢？从你的幻想写什么呀？**写具体的事实**。就这么简单的一个动作。
+
+什么叫具体的事实？具体的事实就是**抛开所有你想的这些没有发生的事情，只写这一个事儿，写他的客观情况**。
+
+什么叫客观情况？
+
+- **考试失利**：单纯地写出哪门科、哪个知识点扣了多少分。这是不是真实情况、已经发生了的、不带有任何一点你想象的成分的东西？是这样吗？
+- **和朋友闹了别扭**：就单纯地记录下具体发生的那件事情，他的神态、他的语言，或者你的神态、你的语言，不要有任何的想法。
+- **公然出丑**：就写下让你出丑的那件事情，多了一点都不要有，够不够清楚？
+
+记住，**写的内容是具体的事实**，想法是什么？不是。能明白吗？
+
+### 为什么管用：一招破一招
+
+为什么这么干管用？当我们停留在幻想的时候，幻想是一个什么样的东西？是一个**模糊的、看不清的，是一个被我们放大了的，而且是指向未来的**东西。那么这些东西让我们感受到了什么？**不确定感、没有安全感**吧？我们总是不喜欢遇到那些我们掌控不了的事情，所以就会恐惧、就会紧张。
+
+那么当我们写出具体的事实的时候呢，具体的事实说了什么事情？就是对着这个来的——
+
+> - **具体**是来办谁的？就来办这个**模糊**的。
+> - 它又是什么呢？又是**细小的、细微的**。细微的是来办谁的？不就是来办你这个**夸大**情绪的吗？
+> - 而他又是事实发生过来的，真实情况指的是哪里？指的是**当下**。是不是现在？现在是来办谁的？不就是来办**未来**的吗？
+
+这叫一个对一个，**一招破一招**。知道怎么分析事情了吧？知道怎么解决问题了吧？就这么简单。说一招破一招，写是不是也是来破想的？
+
+所以就这么简单——**当你遇到任何让你开始像病毒一样疯狂蔓延的情绪的时候，只要你察觉到了它的存在，它让你感到了不适，马上用起来。** 当你的情绪破掉之后，你自然就会知道该怎么办。
+
+能不能理解我？甚至都不需要教你们怎么办。**情绪散掉，你的理性被重新拉回来之后，你自然就知道该怎么办了。**
+
+## 五、配合畏难情绪那期
+
+那么这一期内容还可以再去参考另外一期视频。如果你有非常强烈的灾难化想象的倾向，那么把**畏难情绪**那期看完。
+
+**灾难化想象是畏难情绪里面比较严重的一种。** 那么这一期就具体地就它的解决方案给你们做一个比较详细的演示。
+
+所以如果你现在正处在一些这样的情绪里——不管是学业上、人际上，还是你最近确实出了一点小丑、受了一些批评——是不是马上实践起来？
+
+## 结语
+
+最后今天是圣诞节，圣诞节是一个洋节，很多家伙们可能对他有很强的排斥情绪。想告诉你们是什么呀？
+
+> 过节、过什么节不重要，过不过节也不重要。学会运用一些节点，在非常艰苦的环境下调整自己的情绪，这个很重要。
+
+所以最后，祝你们不仅是圣诞节快乐，**祝你们天天快乐**。好，我们下课。
+</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+(function () {
+  const raw = document.getElementById('md-source').textContent;
+  // 自定义渲染：把 ```mermaid ... ``` 渲染成 <div class="mermaid">
+  const renderer = new marked.Renderer();
+  const origCode = renderer.code.bind(renderer);
+  renderer.code = function(code, lang) {
+    if (lang === 'mermaid') {
+      return '<div class="mermaid">' + code + '</div>';
+    }
+    return origCode(code, lang);
+  };
+  marked.setOptions({ gfm: true, breaks: false, renderer: renderer });
+  const contentEl = document.getElementById('content');
+  contentEl.innerHTML = marked.parse(raw);
+
+  // 标题
+  const titleMatch = raw.match(/^#\s+(.+)\s*$/m);
+  if (titleMatch) { document.title = titleMatch[1]; }
+
+  // 段内链接：md/xxx.md / ../md/xxx.md → html 版
+  contentEl.querySelectorAll('a[href]').forEach(a => {
+    const h = a.getAttribute('href');
+    if (!h) return;
+    if (h.startsWith('../md/') && h.endsWith('.md')) {
+      a.setAttribute('href', '../html/' + h.slice(6, -3) + '.html');
+    } else if (h.startsWith('md/') && h.endsWith('.md')) {
+      a.setAttribute('href', 'html/' + h.slice(3, -3) + '.html');
+    }
+  });
+
+  // 启动 mermaid
+  if (window.mermaid) {
+    mermaid.initialize({ startOnLoad: false, theme: 'default', securityLevel: 'loose' });
+    mermaid.run({ querySelector: '.mermaid' }).catch(err => console.warn('mermaid render error:', err));
+  }
+
+  // ===== 构建 TOC（仅当 body[data-toc="on"]）=====
+  if (document.body.dataset.toc === 'on') {
+    const list = document.getElementById('tocList');
+    const headings = contentEl.querySelectorAll('h2, h3, h4');
+    let idx = 0;
+    headings.forEach(h => {
+      if (!h.id) { h.id = 'h-' + (++idx); }
+      const lvl = parseInt(h.tagName[1]);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.className = 'lvl-' + lvl;
+      a.textContent = h.textContent.trim();
+      a.dataset.txt = a.textContent.toLowerCase();
+      list.appendChild(a);
+    });
+
+    // 搜索
+    document.querySelector('.toc-q').addEventListener('input', e => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('a').forEach(a => {
+        a.classList.toggle('hidden', q !== '' && !a.dataset.txt.includes(q));
+      });
+    });
+
+    // 开关
+    const sidebar = document.getElementById('tocSidebar');
+    const btn = document.getElementById('tocBtn');
+    const handle = document.getElementById('tocHandle');
+    const closeBtn = document.getElementById('tocClose');
+    btn.onclick = () => sidebar.classList.toggle('open');
+    handle.onclick = () => sidebar.classList.add('open');
+    closeBtn.onclick = () => sidebar.classList.remove('open');
+
+    // 在小屏幕默认折叠
+    if (window.matchMedia('(max-width: 1100px)').matches) {
+      sidebar.classList.remove('open');
+    }
+
+    // 滚动联动：当前可见标题高亮
+    const items = Array.from(list.querySelectorAll('a'));
+    const idToItem = Object.fromEntries(items.map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        const a = idToItem[en.target.id];
+        if (!a) return;
+        if (en.isIntersecting) {
+          items.forEach(x => x.classList.remove('active'));
+          a.classList.add('active');
+          a.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    headings.forEach(h => observer.observe(h));
+  }
+})();
+</script>
+</body>
+</html>
